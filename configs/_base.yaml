@@ -1,0 +1,59 @@
+# Base configuration. Experiment configs `extends:` this file and override.
+#
+# Note: there is deliberately no `sched.end` key -- the schedule end is derived
+# from `optim.max_iters`, which removes the "LR never anneals" bug by design.
+run:
+  id: null
+  seed: 0
+  tags: []
+  out_dir: runs
+  device: auto              # auto | cuda | mps | cpu
+
+data:
+  root: null
+  manifest: artifacts/manifest.csv
+  class_map: artifacts/class_map.json
+  split:
+    name: standard          # standard | loco | leave_disease_out
+    fold: null              # required for loco / leave_disease_out
+  image_size: [512, 512]
+  num_workers: 4
+  sampler: shuffle          # shuffle | balanced
+
+model:
+  arch: deeplabv3plus       # unet | deeplabv3plus | segformer
+  encoder: resnet50
+  encoder_weights: imagenet
+  classes: auto             # derived from class_map
+
+loss:
+  name: ce_dice             # weighted CE + Dice: CE alone cannot see over-segmentation
+  class_weights: auto
+  class_weight_max_ratio: 15.0   # uncapped inverse frequency was 465x and caused it
+  ignore_index: 255
+  dice_weight: 0.5
+
+optim:
+  name: adamw
+  lr: 6.0e-5
+  weight_decay: 0.01
+  max_iters: 20000
+  batch_size: 8
+  grad_clip: 1.0
+  amp: true
+  eval_every: 1000
+  log_every: 50
+  checkpoint_every: 2000
+  sched:
+    type: poly
+    power: 0.9
+    warmup_iters: 1500
+
+aug:
+  rung: A2
+
+eval:
+  bootstrap_n: 1000
+  selection: training_domain_val
+  selection_metric: foreground_dice   # foreground_dice | miou | mdice
+  max_val_batches: null               # cap for smoke tests

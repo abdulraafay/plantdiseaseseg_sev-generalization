@@ -1,0 +1,51 @@
+run:
+  id: smoke_standard_unet
+  seed: 0
+  tags:
+  - smoke
+  out_dir: runs
+  device: auto
+data:
+  root: null
+  manifest: artifacts/manifest.csv
+  class_map: artifacts/class_map.json
+  split:
+    name: standard
+    fold: null
+  image_size:
+  - 128
+  - 128
+  num_workers: 0
+  sampler: shuffle
+model:
+  arch: unet
+  encoder: resnet34
+  encoder_weights: null
+  classes: auto
+loss:
+  name: ce
+  class_weights: none
+  ignore_index: 255
+  dice_weight: 0.0
+optim:
+  name: adamw
+  lr: 0.001
+  weight_decay: 0.01
+  max_iters: 20
+  batch_size: 2
+  grad_clip: 1.0
+  amp: false
+  eval_every: 10
+  log_every: 5
+  checkpoint_every: 10
+  sched:
+    type: poly
+    power: 0.9
+    warmup_iters: 0
+aug:
+  rung: A2
+eval:
+  bootstrap_n: 0
+  selection: training_domain_val
+  selection_metric: foreground_dice
+  max_val_batches: 2

@@ -1,0 +1,995 @@
+{
+  "min_images": 50,
+  "background_id": 0,
+  "ignore_index": 255,
+  "mask_value_offset": 1,
+  "num_diseases": 58,
+  "num_classes": 59,
+  "classes": [
+    {
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "index": 0,
+      "mask_value": 1,
+      "num_images": 62
+    },
+    {
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "index": 1,
+      "mask_value": 2,
+      "num_images": 73
+    },
+    {
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "index": 2,
+      "mask_value": 3,
+      "num_images": 98
+    },
+    {
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "index": 3,
+      "mask_value": 4,
+      "num_images": 166
+    },
+    {
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "index": 5,
+      "mask_value": 6,
+      "num_images": 110
+    },
+    {
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "index": 6,
+      "mask_value": 7,
+      "num_images": 73
+    },
+    {
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "index": 13,
+      "mask_value": 14,
+      "num_images": 72
+    },
+    {
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "index": 15,
+      "mask_value": 16,
+      "num_images": 80
+    },
+    {
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "index": 27,
+      "mask_value": 28,
+      "num_images": 88
+    },
+    {
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "index": 36,
+      "mask_value": 37,
+      "num_images": 66
+    },
+    {
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "index": 38,
+      "mask_value": 39,
+      "num_images": 321
+    },
+    {
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "index": 39,
+      "mask_value": 40,
+      "num_images": 93
+    },
+    {
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "index": 40,
+      "mask_value": 41,
+      "num_images": 64
+    },
+    {
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "index": 43,
+      "mask_value": 44,
+      "num_images": 107
+    },
+    {
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "index": 44,
+      "mask_value": 45,
+      "num_images": 76
+    },
+    {
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "index": 45,
+      "mask_value": 46,
+      "num_images": 92
+    },
+    {
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "index": 46,
+      "mask_value": 47,
+      "num_images": 120
+    },
+    {
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "index": 47,
+      "mask_value": 48,
+      "num_images": 131
+    },
+    {
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "index": 48,
+      "mask_value": 49,
+      "num_images": 148
+    },
+    {
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "index": 49,
+      "mask_value": 50,
+      "num_images": 80
+    },
+    {
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "index": 50,
+      "mask_value": 51,
+      "num_images": 144
+    },
+    {
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "index": 54,
+      "mask_value": 55,
+      "num_images": 78
+    },
+    {
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "index": 55,
+      "mask_value": 56,
+      "num_images": 80
+    },
+    {
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "index": 57,
+      "mask_value": 58,
+      "num_images": 53
+    },
+    {
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "index": 58,
+      "mask_value": 59,
+      "num_images": 87
+    },
+    {
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "index": 59,
+      "mask_value": 60,
+      "num_images": 209
+    },
+    {
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "index": 60,
+      "mask_value": 61,
+      "num_images": 63
+    },
+    {
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "index": 62,
+      "mask_value": 63,
+      "num_images": 53
+    },
+    {
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "index": 64,
+      "mask_value": 65,
+      "num_images": 57
+    },
+    {
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "index": 66,
+      "mask_value": 67,
+      "num_images": 90
+    },
+    {
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "index": 67,
+      "mask_value": 68,
+      "num_images": 121
+    },
+    {
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "index": 69,
+      "mask_value": 70,
+      "num_images": 53
+    },
+    {
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "index": 75,
+      "mask_value": 76,
+      "num_images": 60
+    },
+    {
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "index": 76,
+      "mask_value": 77,
+      "num_images": 76
+    },
+    {
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "index": 81,
+      "mask_value": 82,
+      "num_images": 50
+    },
+    {
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "index": 83,
+      "mask_value": 84,
+      "num_images": 59
+    },
+    {
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "index": 85,
+      "mask_value": 86,
+      "num_images": 71
+    },
+    {
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "index": 86,
+      "mask_value": 87,
+      "num_images": 140
+    },
+    {
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "index": 87,
+      "mask_value": 88,
+      "num_images": 88
+    },
+    {
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "index": 88,
+      "mask_value": 89,
+      "num_images": 63
+    },
+    {
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "index": 89,
+      "mask_value": 90,
+      "num_images": 136
+    },
+    {
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "index": 96,
+      "mask_value": 97,
+      "num_images": 87
+    },
+    {
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "index": 97,
+      "mask_value": 98,
+      "num_images": 145
+    },
+    {
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "index": 98,
+      "mask_value": 99,
+      "num_images": 117
+    },
+    {
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "index": 99,
+      "mask_value": 100,
+      "num_images": 102
+    },
+    {
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "index": 101,
+      "mask_value": 102,
+      "num_images": 92
+    },
+    {
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "index": 102,
+      "mask_value": 103,
+      "num_images": 60
+    },
+    {
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "index": 103,
+      "mask_value": 104,
+      "num_images": 80
+    },
+    {
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "index": 104,
+      "mask_value": 105,
+      "num_images": 202
+    },
+    {
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "index": 105,
+      "mask_value": 106,
+      "num_images": 72
+    },
+    {
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "index": 106,
+      "mask_value": 107,
+      "num_images": 129
+    },
+    {
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "index": 107,
+      "mask_value": 108,
+      "num_images": 175
+    },
+    {
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "index": 108,
+      "mask_value": 109,
+      "num_images": 126
+    },
+    {
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "index": 109,
+      "mask_value": 110,
+      "num_images": 84
+    },
+    {
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "index": 110,
+      "mask_value": 111,
+      "num_images": 212
+    },
+    {
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "index": 111,
+      "mask_value": 112,
+      "num_images": 54
+    },
+    {
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "index": 113,
+      "mask_value": 114,
+      "num_images": 124
+    },
+    {
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "index": 114,
+      "mask_value": 115,
+      "num_images": 56
+    }
+  ],
+  "excluded": [
+    {
+      "plant": "Banana",
+      "disease": "banana anthracnose",
+      "index": 4,
+      "mask_value": 5,
+      "num_images": 48
+    },
+    {
+      "plant": "Banana",
+      "disease": "banana cigar end rot",
+      "index": 7,
+      "mask_value": 8,
+      "num_images": 31
+    },
+    {
+      "plant": "Banana",
+      "disease": "banana cordana leaf spot",
+      "index": 8,
+      "mask_value": 9,
+      "num_images": 28
+    },
+    {
+      "plant": "Banana",
+      "disease": "banana panama disease",
+      "index": 9,
+      "mask_value": 10,
+      "num_images": 49
+    },
+    {
+      "plant": "Basil",
+      "disease": "basil downy mildew",
+      "index": 10,
+      "mask_value": 11,
+      "num_images": 41
+    },
+    {
+      "plant": "Bean",
+      "disease": "bean halo blight",
+      "index": 11,
+      "mask_value": 12,
+      "num_images": 34
+    },
+    {
+      "plant": "Bean",
+      "disease": "bean mosaic virus",
+      "index": 12,
+      "mask_value": 13,
+      "num_images": 33
+    },
+    {
+      "plant": "Bell pepper",
+      "disease": "bell pepper bacterial spot",
+      "index": 14,
+      "mask_value": 15,
+      "num_images": 47
+    },
+    {
+      "plant": "Bell pepper",
+      "disease": "bell pepper frogeye leaf spot",
+      "index": 16,
+      "mask_value": 17,
+      "num_images": 18
+    },
+    {
+      "plant": "Bell pepper",
+      "disease": "bell pepper powdery mildew",
+      "index": 17,
+      "mask_value": 18,
+      "num_images": 18
+    },
+    {
+      "plant": "Blueberry",
+      "disease": "blueberry anthracnose",
+      "index": 18,
+      "mask_value": 19,
+      "num_images": 26
+    },
+    {
+      "plant": "Blueberry",
+      "disease": "blueberry botrytis blight",
+      "index": 19,
+      "mask_value": 20,
+      "num_images": 19
+    },
+    {
+      "plant": "Blueberry",
+      "disease": "blueberry mummy berry",
+      "index": 20,
+      "mask_value": 21,
+      "num_images": 29
+    },
+    {
+      "plant": "Blueberry",
+      "disease": "blueberry rust",
+      "index": 21,
+      "mask_value": 22,
+      "num_images": 32
+    },
+    {
+      "plant": "Blueberry",
+      "disease": "blueberry scorch",
+      "index": 22,
+      "mask_value": 23,
+      "num_images": 32
+    },
+    {
+      "plant": "Broccoli",
+      "disease": "broccoli alternaria leaf spot",
+      "index": 23,
+      "mask_value": 24,
+      "num_images": 49
+    },
+    {
+      "plant": "Broccoli",
+      "disease": "broccoli downy mildew",
+      "index": 24,
+      "mask_value": 25,
+      "num_images": 22
+    },
+    {
+      "plant": "Broccoli",
+      "disease": "broccoli ring spot",
+      "index": 25,
+      "mask_value": 26,
+      "num_images": 8
+    },
+    {
+      "plant": "Cabbage",
+      "disease": "cabbage alternaria leaf spot",
+      "index": 26,
+      "mask_value": 27,
+      "num_images": 30
+    },
+    {
+      "plant": "Cabbage",
+      "disease": "cabbage downy mildew",
+      "index": 28,
+      "mask_value": 29,
+      "num_images": 48
+    },
+    {
+      "plant": "Carrot",
+      "disease": "carrot alternaria leaf blight",
+      "index": 29,
+      "mask_value": 30,
+      "num_images": 44
+    },
+    {
+      "plant": "Carrot",
+      "disease": "carrot cavity spot",
+      "index": 30,
+      "mask_value": 31,
+      "num_images": 42
+    },
+    {
+      "plant": "Carrot",
+      "disease": "carrot cercospora leaf blight",
+      "index": 31,
+      "mask_value": 32,
+      "num_images": 17
+    },
+    {
+      "plant": "Cauliflower",
+      "disease": "cauliflower alternaria leaf spot",
+      "index": 32,
+      "mask_value": 33,
+      "num_images": 23
+    },
+    {
+      "plant": "Cauliflower",
+      "disease": "cauliflower bacterial soft rot",
+      "index": 33,
+      "mask_value": 34,
+      "num_images": 18
+    },
+    {
+      "plant": "Celery",
+      "disease": "celery anthracnose",
+      "index": 34,
+      "mask_value": 35,
+      "num_images": 10
+    },
+    {
+      "plant": "Celery",
+      "disease": "celery early blight",
+      "index": 35,
+      "mask_value": 36,
+      "num_images": 28
+    },
+    {
+      "plant": "Cherry",
+      "disease": "cherry powdery mildew",
+      "index": 37,
+      "mask_value": 38,
+      "num_images": 25
+    },
+    {
+      "plant": "Coffee",
+      "disease": "coffee black rot",
+      "index": 41,
+      "mask_value": 42,
+      "num_images": 3
+    },
+    {
+      "plant": "Coffee",
+      "disease": "coffee brown eye spot",
+      "index": 42,
+      "mask_value": 43,
+      "num_images": 14
+    },
+    {
+      "plant": "Eggplant",
+      "disease": "eggplant cercospora leaf spot",
+      "index": 51,
+      "mask_value": 52,
+      "num_images": 35
+    },
+    {
+      "plant": "Eggplant",
+      "disease": "eggplant phomopsis fruit rot",
+      "index": 52,
+      "mask_value": 53,
+      "num_images": 32
+    },
+    {
+      "plant": "Eggplant",
+      "disease": "eggplant phytophthora blight",
+      "index": 53,
+      "mask_value": 54,
+      "num_images": 21
+    },
+    {
+      "plant": "Ginger",
+      "disease": "ginger leaf spot",
+      "index": 56,
+      "mask_value": 57,
+      "num_images": 22
+    },
+    {
+      "plant": "Grape",
+      "disease": "grapevine leafroll disease",
+      "index": 61,
+      "mask_value": 62,
+      "num_images": 32
+    },
+    {
+      "plant": "Lettuce",
+      "disease": "lettuce mosaic virus",
+      "index": 63,
+      "mask_value": 64,
+      "num_images": 22
+    },
+    {
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "index": 65,
+      "mask_value": 66,
+      "num_images": 10
+    },
+    {
+      "plant": "Peach",
+      "disease": "peach rust",
+      "index": 68,
+      "mask_value": 69,
+      "num_images": 5
+    },
+    {
+      "plant": "Plum",
+      "disease": "plum bacterial spot",
+      "index": 70,
+      "mask_value": 71,
+      "num_images": 10
+    },
+    {
+      "plant": "Plum",
+      "disease": "plum brown rot",
+      "index": 71,
+      "mask_value": 72,
+      "num_images": 38
+    },
+    {
+      "plant": "Plum",
+      "disease": "plum pocket disease",
+      "index": 72,
+      "mask_value": 73,
+      "num_images": 28
+    },
+    {
+      "plant": "Plum",
+      "disease": "plum pox virus",
+      "index": 73,
+      "mask_value": 74,
+      "num_images": 22
+    },
+    {
+      "plant": "Plum",
+      "disease": "plum rust",
+      "index": 74,
+      "mask_value": 75,
+      "num_images": 17
+    },
+    {
+      "plant": "Raspberry",
+      "disease": "raspberry fire blight",
+      "index": 77,
+      "mask_value": 78,
+      "num_images": 23
+    },
+    {
+      "plant": "Raspberry",
+      "disease": "raspberry gray mold",
+      "index": 78,
+      "mask_value": 79,
+      "num_images": 17
+    },
+    {
+      "plant": "Raspberry",
+      "disease": "raspberry leaf spot",
+      "index": 79,
+      "mask_value": 80,
+      "num_images": 11
+    },
+    {
+      "plant": "Raspberry",
+      "disease": "raspberry yellow rust",
+      "index": 80,
+      "mask_value": 81,
+      "num_images": 22
+    },
+    {
+      "plant": "Rice",
+      "disease": "rice sheath blight",
+      "index": 82,
+      "mask_value": 83,
+      "num_images": 49
+    },
+    {
+      "plant": "Soybean",
+      "disease": "soybean brown spot",
+      "index": 84,
+      "mask_value": 85,
+      "num_images": 48
+    },
+    {
+      "plant": "Strawberry",
+      "disease": "strawberry anthracnose",
+      "index": 90,
+      "mask_value": 91,
+      "num_images": 30
+    },
+    {
+      "plant": "Strawberry",
+      "disease": "strawberry leaf scorch",
+      "index": 91,
+      "mask_value": 92,
+      "num_images": 19
+    },
+    {
+      "plant": "Tobacco",
+      "disease": "tobacco blue mold",
+      "index": 92,
+      "mask_value": 93,
+      "num_images": 34
+    },
+    {
+      "plant": "Tobacco",
+      "disease": "tobacco brown spot",
+      "index": 93,
+      "mask_value": 94,
+      "num_images": 48
+    },
+    {
+      "plant": "Tobacco",
+      "disease": "tobacco frogeye leaf spot",
+      "index": 94,
+      "mask_value": 95,
+      "num_images": 17
+    },
+    {
+      "plant": "Tobacco",
+      "disease": "tobacco mosaic virus",
+      "index": 95,
+      "mask_value": 96,
+      "num_images": 29
+    },
+    {
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "index": 100,
+      "mask_value": 101,
+      "num_images": 41
+    },
+    {
+      "plant": "Zucchini",
+      "disease": "zucchini downy mildew",
+      "index": 112,
+      "mask_value": 113,
+      "num_images": 30
+    }
+  ],
+  "by_index": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "5": 5,
+    "6": 6,
+    "13": 7,
+    "15": 8,
+    "27": 9,
+    "36": 10,
+    "38": 11,
+    "39": 12,
+    "40": 13,
+    "43": 14,
+    "44": 15,
+    "45": 16,
+    "46": 17,
+    "47": 18,
+    "48": 19,
+    "49": 20,
+    "50": 21,
+    "54": 22,
+    "55": 23,
+    "57": 24,
+    "58": 25,
+    "59": 26,
+    "60": 27,
+    "62": 28,
+    "64": 29,
+    "66": 30,
+    "67": 31,
+    "69": 32,
+    "75": 33,
+    "76": 34,
+    "81": 35,
+    "83": 36,
+    "85": 37,
+    "86": 38,
+    "87": 39,
+    "88": 40,
+    "89": 41,
+    "96": 42,
+    "97": 43,
+    "98": 44,
+    "99": 45,
+    "101": 46,
+    "102": 47,
+    "103": 48,
+    "104": 49,
+    "105": 50,
+    "106": 51,
+    "107": 52,
+    "108": 53,
+    "109": 54,
+    "110": 55,
+    "111": 56,
+    "113": 57,
+    "114": 58
+  },
+  "by_mask_value": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "6": 5,
+    "7": 6,
+    "14": 7,
+    "16": 8,
+    "28": 9,
+    "37": 10,
+    "39": 11,
+    "40": 12,
+    "41": 13,
+    "44": 14,
+    "45": 15,
+    "46": 16,
+    "47": 17,
+    "48": 18,
+    "49": 19,
+    "50": 20,
+    "51": 21,
+    "55": 22,
+    "56": 23,
+    "58": 24,
+    "59": 25,
+    "60": 26,
+    "61": 27,
+    "63": 28,
+    "65": 29,
+    "67": 30,
+    "68": 31,
+    "70": 32,
+    "76": 33,
+    "77": 34,
+    "82": 35,
+    "84": 36,
+    "86": 37,
+    "87": 38,
+    "88": 39,
+    "89": 40,
+    "90": 41,
+    "97": 42,
+    "98": 43,
+    "99": 44,
+    "100": 45,
+    "102": 46,
+    "103": 47,
+    "104": 48,
+    "105": 49,
+    "106": 50,
+    "107": 51,
+    "108": 52,
+    "109": 53,
+    "110": 54,
+    "111": 55,
+    "112": 56,
+    "114": 57,
+    "115": 58
+  }
+}

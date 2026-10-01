@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "plantseg-xfer"
+version = "0.1.0"
+description = "Cross-crop generalisation of deep segmentation models for plant-disease localisation and severity proxying (MSc thesis)."
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+# heavy / torch stack: installed when we reach model training (M3+)
+torch = [
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "segmentation-models-pytorch>=0.3.4",
+    # SAM ViT-B image encoder (models/sam_lora.py) comes from timm, which is
+    # also pulled in transitively by smp; pinned explicitly as a direct dep.
+    "timm>=1.0",
+    "albumentations>=1.4",
+    "opencv-python-headless>=4.9",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plantseg_xfer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

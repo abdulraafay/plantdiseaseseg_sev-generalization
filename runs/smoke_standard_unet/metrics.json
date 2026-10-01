@@ -1,0 +1,71 @@
+{
+  "run_id": "smoke_standard_unet",
+  "device": "mps",
+  "amp": false,
+  "seed": 0,
+  "split": {
+    "name": "standard",
+    "fold": null
+  },
+  "model": {
+    "arch": "unet",
+    "encoder": "resnet34",
+    "encoder_weights": null
+  },
+  "loss": "ce",
+  "aug_rung": "A2",
+  "max_iters": 20,
+  "batch_size": 2,
+  "lr": 0.001,
+  "n_train": 4083,
+  "n_val": 632,
+  "best": {
+    "iteration": 20,
+    "score": 0.27565460775850076,
+    "selection_metric": "foreground_dice"
+  },
+  "history": [
+    {
+      "iteration": 10,
+      "loss": 3.663092851638794,
+      "lr": 0.0005358867312681466,
+      "selection_metric": "foreground_dice",
+      "score": 0.23837425723463473,
+      "foreground_dice": 0.23837425723463473,
+      "miou": 0.0011587070011073808,
+      "macc": 0.014484601321895654,
+      "mae": 0.8428497314453125,
+      "r2": -68.56783077278534
+    },
+    {
+      "iteration": 20,
+      "loss": 3.4583351612091064,
+      "lr": 0.0,
+      "selection_metric": "foreground_dice",
+      "score": 0.27565460775850076,
+      "foreground_dice": 0.27565460775850076,
+      "miou": 0.01150059540011488,
+      "macc": 0.2863169737027141,
+      "mae": 0.3194122314453125,
+      "r2": -11.485261528309572
+    }
+  ],
+  "final_val": {
+    "n_images": 4,
+    "num_classes": 59,
+    "miou": 0.01150059540011488,
+    "mdice": 0.01493071923524064,
+    "macc": 0.2863169737027141,
+    "aacc": 0.4970703125,
+    "n_classes_present": 47,
+    "foreground_iou": 0.15986043689319904,
+    "foreground_dice": 0.27565460775850076,
+    "foreground_precision": 0.17812109124099326,
+    "foreground_recall": 0.6092738205364697,
+    "mae": 0.3194122314453125,
+    "r2": -11.485261528309572,
+    "bias": 0.3194122314453125
+  },
+  "seconds": 3.6,
+  "out_dir": "/Users/abdulraafay/Documents/M. Sc. Project/Code/runs/smoke_standard_unet"
+}

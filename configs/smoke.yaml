@@ -1,0 +1,45 @@
+# Smoke test: proves the whole loop runs on the Mac in seconds.
+# Not a scientific run -- tiny, few iterations, no pretrained weights.
+extends: _base.yaml
+
+run:
+  id: smoke_standard_unet
+  seed: 0
+  device: auto
+  tags: [smoke]
+
+data:
+  image_size: [128, 128]
+  num_workers: 0
+  sampler: shuffle
+
+model:
+  arch: unet
+  encoder: resnet34
+  encoder_weights: null      # avoids downloading ImageNet weights
+  classes: auto
+
+loss:
+  name: ce
+  class_weights: none
+
+optim:
+  name: adamw
+  lr: 1.0e-3
+  max_iters: 20
+  batch_size: 2
+  amp: false
+  log_every: 5
+  eval_every: 10
+  checkpoint_every: 10
+  sched:
+    type: poly
+    power: 0.9
+    warmup_iters: 0        # a 20-iteration run must not spend all of it warming up
+
+aug:
+  rung: A2
+
+eval:
+  bootstrap_n: 0
+  max_val_batches: 2

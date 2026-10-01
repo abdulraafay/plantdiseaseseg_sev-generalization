@@ -1,0 +1,393 @@
+"""The experiment matrix: one declarative description of every training run.
+
+This module is the *single source of truth* for the study. It contains no
+training code; it only says which runs exist, which tier they belong to, and
+what each one is expected to cost. Three consumers read it:
+
+* ``scripts/06_make_configs.py`` materialises one YAML per run under
+  ``configs/generated/`` and writes the machine-readable plan;
+* ``scripts/cloud/run_matrix.sh`` executes a tier, skipping finished runs;
+* ``tests/test_experiments.py`` checks the matrix is internally consistent.
+
+Design rules encoded here:
+
+- **One factor at a time.** Every run inherits ``configs/_base.yaml`` (loss,
+  optimiser, lr, batch, ``max_iters``) and overrides only the factor under
+  test -- architecture, split, augmentation rung or transfer rung.
+- **Compute-matched.** ``max_iters`` is identical across conditions, so a
+  comparison is never confounded by a longer schedule.
+- **Nothing silently missing.** Conditions that are not implemented yet (A5
+  generative augmentation, T2 in-domain pretraining, SAM+LoRA, the shuffled
+  control split) are present as ``status="pending"`` with a reason, so the gap
+  is visible rather than forgotten.
+- **The cost model is explicit** so the budget can be checked before renting a
+  GPU, and so a cut can be made deliberately.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Iterable, Optional, Union
+
+from .data.splits import slug
+
+# ---------------------------------------------------------------------------
+# architectures
+# ---------------------------------------------------------------------------
+
+@dataclass(frozen=True)
+class Arch:
+    key: str
+    arch: str
+    encoder: str
+    tag: str            # short, filesystem-safe name used in run ids
+    t4_hours: float     # one full run at max_iters=20000, 512^2, batch 8, AMP
+
+
+ARCHS: dict[str, Arch] = {
+    "unet": Arch("unet", "unet", "resnet34", "unetr34", 2.2),
+    "dlv3": Arch("dlv3", "deeplabv3plus", "resnet50", "dlv3r50", 4.4),
+    "segb2": Arch("segb2", "segformer", "mit_b2", "segb2", 7.2),
+    # The PlantSeg paper's strongest architecture family (ConvNeXt-B: 89M params,
+    # 40.69% mIoU, vs 25.08% for the DeepLabV3+ we benchmark). The head is kept
+    # identical to the primary arm so the *backbone* is the only variable.
+    # Cost anchored on measured FLOPs: 208.9 vs DeepLabV3+'s 73.6 = 2.84x -> 12.5.
+    # (The UPerNet head would be 267.9 = 16.0 T4-h, and cannot run on Apple MPS
+    # at all: "adaptive pool MPS: input sizes must be divisible by output sizes".)
+    "cnxt": Arch("cnxt", "deeplabv3plus", "tu-convnext_base", "cnxtb", 12.5),
+    # not implemented in models/factory.py yet -- listed so the gap is explicit
+    "samb": Arch("samb", "sam", "vit_b", "samb", 8.3),
+}
+
+BASE_ITERS = 20_000
+
+# ---------------------------------------------------------------------------
+# folds
+# ---------------------------------------------------------------------------
+
+# the 14 crops with >= 2 qualifying diseases (the frozen LOCO scope)
+LOCO_FOLDS: list[str] = [
+    "Apple", "Banana", "Citrus", "Coffee", "Corn", "Cucumber", "Garlic",
+    "Grape", "Peach", "Potato", "Soybean", "Tomato", "Wheat", "Zucchini",
+]
+
+# 6 folds spanning small-to-large held-out test sets; used by the ladders
+# (augmentation, seeds, transformer) to keep those blocks affordable
+LOCO_SUBSET: list[str] = ["Apple", "Corn", "Grape", "Potato", "Soybean", "Tomato"]
+
+# 3 folds for the in-domain oracle control
+ORACLE_SUBSET: list[str] = ["Apple", "Tomato", "Wheat"]
+
+# leave-disease-out: isolates the *disease* effect inside a crop (crop stays in
+# training), which is the clean test the confounded leave-crop-out cannot make.
+# Names are the canonical ``crop::disease`` strings recorded in the split files.
+LDO_CORE: list[str] = [
+    "Apple::apple black rot",
+    "Corn::corn rust",
+    "Grape::grape black rot",
+    "Potato::potato late blight",
+    "Soybean::soybean rust",
+    "Tomato::tomato late blight",
+]
+LDO_EXTRA: list[str] = [
+    "Apple::apple scab",
+    "Corn::corn gray leaf spot",
+    "Grape::grape leaf spot",
+    "Potato::potato early blight",
+    "Soybean::soybean frog eye leaf spot",
+    "Tomato::tomato early blight",
+]
+
+# the key A0-vs-A2 comparison is repeated over 3 seeds on these folds
+SEED_FOLDS: list[str] = ["Apple", "Tomato"]
+SEEDS: list[int] = [0, 1, 2]
+
+
+def ldo_folds(split_dir=None) -> list[str]:
+    """All leave-disease-out folds, read from the *frozen* split files.
+
+    Reading the artifact rather than hard-coding 58 names means the plan can
+    never drift from the pre-registered splits.
+    """
+    from pathlib import Path
+    d = Path(split_dir) if split_dir else (
+        Path(__file__).resolve().parents[2] / "artifacts" / "splits" / "leave_disease_out")
+    files = sorted(d.glob("fold_*.json"))
+    if not files:
+        raise FileNotFoundError(
+            f"no leave-disease-out splits under {d}; run `make splits` first")
+    import json
+    return [json.loads(p.read_text(encoding="utf-8"))["fold"] for p in files]
+
+# ---------------------------------------------------------------------------
+# cost model
+# ---------------------------------------------------------------------------
+
+# A T4-hour is a *hardware-independent* compute unit so the budget does not
+# move when GPU prices change. 8 T4-hours ~ 1 H100-hour for this workload
+# (small batches, so well below the 15x theoretical FLOPS ratio).
+T4_PER_H100 = 8.0
+USD_PER_H100_HOUR = 2.79        # RunPod on-demand H100, Sept 2026; override with --usd-per-h100
+
+RUN_TIERS = ("core", "recommended", "full")
+TIER_ORDER = {"core": 0, "recommended": 1, "full": 2}
+
+
+@dataclass(frozen=True)
+class RunSpec:
+    run_id: str
+    exp: str                    # E1..E11, E4c, E4d, E5s
+    tier: str                   # the tier at which this run *enters*
+    arch_key: str
+    split_name: str             # standard | loco | leave_disease_out | oracle | shuffled
+    fold: Optional[str]
+    aug: str                    # A0..A5
+    transfer: str               # T0 | T1 | T2
+    seed: int
+    max_iters: int
+    status: str = "ready"       # ready | pending
+    reason: str = ""
+    note: str = ""
+
+    @property
+    def arch(self) -> Arch:
+        return ARCHS[self.arch_key]
+
+    @property
+    def t4_hours(self) -> float:
+        return self.arch.t4_hours * self.max_iters / BASE_ITERS
+
+    @property
+    def encoder_weights(self) -> Optional[str]:
+        return None if self.transfer == "T0" else "imagenet"
+
+    def as_dict(self) -> dict:
+        return {
+            "run_id": self.run_id, "exp": self.exp, "tier": self.tier,
+            "arch": self.arch.arch, "encoder": self.arch.encoder,
+            "split_name": self.split_name, "fold": self.fold,
+            "aug": self.aug, "transfer": self.transfer, "seed": self.seed,
+            "max_iters": self.max_iters, "status": self.status,
+            "t4_hours": round(self.t4_hours, 2),
+            "config": f"configs/generated/{self.run_id}.yaml",
+            "reason": self.reason, "note": self.note,
+        }
+
+
+def make_id(exp: str, arch_key: str, split_name: str, fold: Optional[str],
+            aug: str, transfer: str, seed: int) -> str:
+    """Filesystem-safe, sortable run id, e.g. ``E4_dlv3r50_loco-Apple_A2_T1_s0``."""
+    tag = ARCHS[arch_key].tag
+    if split_name == "standard":
+        split_tag = "std"
+    elif split_name in ("loco", "oracle"):
+        split_tag = f"{split_name}-{slug(fold)}"
+    elif split_name == "leave_disease_out":
+        split_tag = f"ldo-{slug(fold)}"
+    else:
+        split_tag = split_name
+    return f"{exp}_{tag}_{split_tag}_{aug}_{transfer}_s{seed}"
+
+
+# ---------------------------------------------------------------------------
+# the matrix
+# ---------------------------------------------------------------------------
+
+def plan() -> list[RunSpec]:
+    """Every run in the study, in execution order, tagged with its tier."""
+    runs: list[RunSpec] = []
+
+    def add(exp: str, tier: str, arch_key: str, split_name: str, fold: Optional[str],
+            aug: str, transfer: str, seed: int = 0, max_iters: int = BASE_ITERS,
+            status: str = "ready", reason: str = "", note: str = "") -> None:
+        runs.append(RunSpec(
+            run_id=make_id(exp, arch_key, split_name, fold, aug, transfer, seed),
+            exp=exp, tier=tier, arch_key=arch_key, split_name=split_name, fold=fold,
+            aug=aug, transfer=transfer, seed=seed, max_iters=max_iters,
+            status=status, reason=reason, note=note))
+
+    # ---- E1-E3: closed-set benchmark on the official split (RQ1, RQ2) -----
+    add("E1", "core", "unet", "standard", None, "A2", "T1", note="cheap CNN baseline")
+    add("E2", "core", "dlv3", "standard", None, "A2", "T1", note="reference CNN")
+    add("E3", "core", "segb2", "standard", None, "A2", "T1", note="transformer arm")
+
+    # ---- E4: leave-one-crop-out, the primary domain-shift protocol (RQ3) --
+    # runs before E12-E13 on purpose: this is the headline result, and a tier
+    # should deliver it early rather than after the expensive ConvNeXt arm
+    for crop in LOCO_FOLDS:
+        add("E4", "core", "dlv3", "loco", crop, "A2", "T1",
+            note="held-out crop; checkpoint chosen on training-domain val only")
+
+    # ---- E12-E13: the paper's best architecture family ---------------------
+    # Added after the proposal/paper alignment review. The PlantSeg paper's own
+    # best model is ConvNeXt-B at 40.69% mIoU; benchmarking generalisation only on
+    # its 25.08% DeepLabV3+ would invite the question of whether the conclusion is
+    # architecture-specific. Head held identical to the primary arm.
+    add("E12", "core", "cnxt", "standard", None, "A2", "T1",
+        note="paper's best family, controlled head: the backbone is the only variable")
+    for crop in LOCO_SUBSET:
+        add("E13", "core", "cnxt", "loco", crop, "A2", "T1",
+            note="does the paper's best architecture also generalise best?")
+
+    # ---- E4c: controls ------------------------------------------------
+    for crop in ORACLE_SUBSET:
+        add("E4c", "core", "dlv3", "oracle", crop, "A2", "T1",
+            note="in-domain upper bound (trains on the held-out crop)")
+    add("E4c", "core", "dlv3", "shuffled", None, "A2", "T1",
+        status="pending",
+        reason="requires a shuffled random split (needs a pre-registration amendment)",
+        note="control: a random split inflates scores; quantifies the gap to LOCO")
+
+    # ---- E5/E6: augmentation ladder on the LOCO subset (RQ3) --------------
+    for crop in LOCO_SUBSET:
+        add("E5", "core", "dlv3", "loco", crop, "A0", "T1", note="no augmentation")
+    for crop in LOCO_SUBSET:
+        add("E6", "recommended", "dlv3", "loco", crop, "A5", "T1",
+            status="pending", reason="A5 generative augmentation is not implemented")
+
+    # ---- E5s: seed replication of the key A0-vs-A2 comparison -------------
+    for crop in SEED_FOLDS:
+        for aug in ("A0", "A2"):
+            for seed in SEEDS[1:]:
+                add("E5s", "core", "dlv3", "loco", crop, aug, "T1", seed=seed,
+                    note="replicate of the A0/A2 pair (seed 0 comes from E4/E5)")
+    for crop in [c for c in LOCO_FOLDS if c not in SEED_FOLDS]:
+        for aug in ("A0", "A2"):
+            for seed in SEEDS[1:]:
+                add("E5s", "full", "dlv3", "loco", crop, aug, "T1", seed=seed,
+                    note="replicate on the remaining folds: tightens the variance estimate")
+
+    # ---- E7/E8: transfer ladder (RQ3) -------------------------------------
+    add("E7", "core", "dlv3", "standard", None, "A2", "T0",
+        note="random init: how much does ImageNet pretraining buy?")
+    add("E8", "full", "dlv3", "standard", None, "A2", "T2",
+        status="pending", reason="needs a PlantVillage/PlantDoc pretraining stage")
+
+    # ---- E9: uncertainty / referral (RQ4) ---------------------------------
+    # Evaluation-only: MC-dropout and ensemble scoring run on the E4 checkpoints,
+    # so this block adds *zero* training cost. Recorded in the plan notes.
+
+    # ---- E10: transformer on the LOCO subset ------------------------------
+    for crop in LOCO_SUBSET:
+        add("E10", "recommended", "segb2", "loco", crop, "A2", "T1",
+            note="does a transformer generalise better across crops?")
+    for crop in [c for c in LOCO_FOLDS if c not in LOCO_SUBSET]:
+        add("E10", "full", "segb2", "loco", crop, "A2", "T1",
+            note="transformer on the remaining folds")
+    for crop in LOCO_SUBSET:
+        add("E10", "full", "segb2", "loco", crop, "A0", "T1",
+            note="transformer without augmentation")
+
+    # ---- E11: SAM-B + LoRA ------------------------------------------------
+    # Committed, not optional: the proposal's Objective 3 names "a SAM-based
+    # model" alongside U-Net / DeepLabV3+ / SegFormer, and this arm carries the
+    # RQ4 uncertainty/referral story. It is cheap to *run* (~8 T4-h); the gating
+    # item is implementing it (smp has no SAM), which is why it sits in
+    # `recommended` rather than `core` -- core stays achievable if SAM slips.
+    add("E11", "recommended", "samb", "standard", None, "A2", "T1",
+        status="pending", reason="SAM + LoRA is not implemented in models/factory.py",
+        note="committed (proposal Objective 3); largest remaining implementation job")
+
+    # ---- E4d: leave-disease-out, the unconfounded disease-shift test ------
+    for fold in LDO_CORE:
+        add("E4d", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
+            note="disease held out, crop still trained on")
+    for fold in LDO_EXTRA:
+        add("E4d", "recommended", "dlv3", "leave_disease_out", fold, "A2", "T1",
+            note="disease held out, crop still trained on")
+    already = set(LDO_CORE) | set(LDO_EXTRA)
+    for fold in [f for f in ldo_folds() if f not in already]:
+        add("E4d", "full", "dlv3", "leave_disease_out", fold, "A2", "T1",
+            note="the complete leave-disease-out sweep")
+
+    return runs
+
+
+def parse_exps(exp: Optional[Union[str, Iterable[str]]]) -> Optional[set[str]]:
+    """Normalise an experiment filter to a set of exact ids.
+
+    Accepts a single id, a comma-separated string ("E1,E2,E3") or any iterable.
+    Matching is always *exact*, so "E1" never picks up E12/E13.
+    """
+    if exp is None:
+        return None
+    if isinstance(exp, str):
+        ids = [part.strip() for part in exp.split(",")]
+    else:
+        ids = [str(part).strip() for part in exp]
+    ids = [i for i in ids if i]
+    return set(ids) or None
+
+
+def select(runs: list[RunSpec], tier: Optional[str] = None,
+           exp: Optional[Union[str, Iterable[str]]] = None,
+           status: Optional[str] = None) -> list[RunSpec]:
+    """Filter by tier (cumulative), experiment id(s) and/or status.
+
+    ``exp`` may be one id or several (``"E1,E2,E3"`` or ``["E1", "E2"]``).
+    """
+    out = list(runs)
+    if tier:
+        if tier not in TIER_ORDER:
+            raise ValueError(f"tier must be one of {RUN_TIERS}, got {tier!r}")
+        limit = TIER_ORDER[tier]
+        out = [r for r in out if TIER_ORDER[r.tier] <= limit]
+    exps = parse_exps(exp)
+    if exps:
+        out = [r for r in out if r.exp in exps]
+    if status:
+        out = [r for r in out if r.status == status]
+    return out
+
+
+def budget(runs: Optional[list[RunSpec]] = None,
+           usd_per_h100: float = USD_PER_H100_HOUR) -> dict:
+    """Per-tier run counts and cost, plus the cumulative totals."""
+    runs = plan() if runs is None else runs
+    per_tier: dict[str, dict] = {}
+    for tier in RUN_TIERS:
+        sel = select(runs, tier=tier)
+        ready = [r for r in sel if r.status == "ready"]
+        t4 = sum(r.t4_hours for r in ready)
+        per_tier[tier] = {
+            "runs": len(sel),
+            "ready": len(ready),
+            "pending": len(sel) - len(ready),
+            "t4_hours": round(t4, 1),
+            "h100_hours": round(t4 / T4_PER_H100, 1),
+            "usd": round(t4 / T4_PER_H100 * usd_per_h100, 2),
+        }
+    return {
+        "assumptions": {
+            "unit": "T4-GPU-hours at max_iters=20000, 512^2, batch 8, AMP",
+            "t4_per_h100": T4_PER_H100,
+            "usd_per_h100_hour": usd_per_h100,
+        },
+        "per_tier": per_tier,
+        "pending": [{"run_id": r.run_id, "exp": r.exp, "reason": r.reason}
+                    for r in runs if r.status == "pending"],
+    }
+
+
+def config_dict(spec: RunSpec, base: str = "../_base.yaml") -> dict:
+    """The YAML body for one run: inherits everything except the factor under test."""
+    return {
+        "extends": base,
+        "run": {
+            "id": spec.run_id,
+            "seed": spec.seed,
+            "device": "auto",
+            "tags": [spec.exp, spec.tier, spec.aug, spec.transfer, spec.split_name],
+        },
+        "data": {
+            "split": {"name": spec.split_name, "fold": spec.fold},
+            "num_workers": 8,           # cloud pods have plenty of CPU
+        },
+        "model": {
+            "arch": spec.arch.arch,
+            "encoder": spec.arch.encoder,
+            "encoder_weights": spec.encoder_weights,
+            "classes": "auto",
+        },
+        "aug": {"rung": spec.aug},
+        "optim": {"max_iters": spec.max_iters},
+    }

@@ -1,0 +1,53 @@
+# ---- data: never commit (CC BY-NC, large, external) ----
+plantseg/
+
+# ---- model binaries: large and regenerable from the run recipe ----
+# GitHub hard-rejects any file over 100 MB, and E12's ckpt_last.pt alone is
+# 1.07 GB (89 M params + Adam state). These are backed up outside git.
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mlmodel
+*.mlpackage
+*.safetensors
+*.engine
+
+# ---- archives ----
+*.tar
+*.tar.gz
+*.zip
+
+# ---- run outputs: keep the small, human-readable results; drop the weights ----
+# config.resolved.yaml, env.json, status.json, history.jsonl, eval_*.json and
+# _logs/*.log are ~1.5 MB in total and ARE the study's output, so they are
+# versioned on purpose. Only the checkpoints are excluded.
+runs/**/ckpt_*
+runs/**/*.pt
+# rsync writes in-flight transfers as ".<name>.XXXXXX"; *.pt does not match
+# those, so a commit during a sync could capture a truncated checkpoint.
+runs/**/.*
+
+# ---- cloud scratch (written by scripts/cloud/bootstrap.sh) ----
+.cloud_env
+
+# ---- python ----
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# ---- derived-data caches (safe to delete; recomputed on demand) ----
+.cache/
+
+# ---- os / editor ----
+.DS_Store
+._*
+*.swp
+
+# NOTE: artifacts/ IS committed on purpose -- it holds the frozen
+# class_map.json, manifest.csv, splits/ and preregistration.json, i.e. the
+# pre-registration of the study, plus experiments/plan.json (the generated run
+# matrix + compute budget). docs/PlantSeg_Reference.pdf is also committed.
