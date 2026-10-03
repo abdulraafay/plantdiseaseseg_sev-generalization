@@ -1,0 +1,1637 @@
+{
+  "run_id": "E2_dlv3r50_std_A2_T1_s0",
+  "split": {
+    "name": "oracle",
+    "fold": "Corn"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "mps",
+  "metrics": {
+    "n_images": 84,
+    "num_classes": 59,
+    "miou": 0.08731351397622135,
+    "mdice": 0.10640666254846991,
+    "macc": 0.7378128331130501,
+    "aacc": 0.8659386861891973,
+    "n_classes_present": 35,
+    "foreground_iou": 0.6727023932730427,
+    "foreground_dice": 0.8043300421860932,
+    "foreground_precision": 0.7717860917669982,
+    "foreground_recall": 0.8397393831170151,
+    "mae": 0.06839011964343843,
+    "r2": 0.6991957593126491,
+    "bias": 0.020625023614792598,
+    "per_class": {
+      "iou": [
+        0.8808558629480466,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.41551508926354597,
+        0.4850180116039898,
+        0.5345162155866142,
+        0.7400678097655502,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9366542969086386,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.5870867677994548,
+        0.6532149883894198,
+        0.6966576307990067,
+        0.8506195052999274,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9240401703891377,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.5015873667571632,
+        0.7634548645705969,
+        0.6062836256073266,
+        0.8936981382410265,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        16861873,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        974255,
+        627301,
+        2293453,
+        1263214,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Corn",
+          "n": 84,
+          "mae": 0.06839,
+          "mae_norm": 0.291953,
+          "mean_gt": 0.234251,
+          "mean_pred": 0.254876,
+          "bias": 0.020625
+        }
+      ],
+      "disease": [
+        {
+          "name": "corn gray leaf spot",
+          "n": 17,
+          "mae": 0.101426,
+          "mae_norm": 0.463942,
+          "mean_gt": 0.218617,
+          "mean_pred": 0.190686,
+          "bias": -0.027931
+        },
+        {
+          "name": "corn northern leaf blight",
+          "n": 18,
+          "mae": 0.050631,
+          "mae_norm": 0.380849,
+          "mean_gt": 0.132942,
+          "mean_pred": 0.183573,
+          "bias": 0.050631
+        },
+        {
+          "name": "corn rust",
+          "n": 23,
+          "mae": 0.087919,
+          "mae_norm": 0.231132,
+          "mean_gt": 0.380384,
+          "mean_pred": 0.406028,
+          "bias": 0.025644
+        },
+        {
+          "name": "corn smut",
+          "n": 26,
+          "mae": 0.041809,
+          "mae_norm": 0.225585,
+          "mean_gt": 0.185338,
+          "mean_pred": 0.212498,
+          "bias": 0.02716
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.8040607911505665,
+      "lo": 0.7678171524525564,
+      "hi": 0.835586514511495,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.09817174067937427,
+      "lo": 0.08489786214181218,
+      "hi": 0.11550260033681808,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.06830252670106435,
+      "lo": 0.05281053838275728,
+      "hi": 0.08707625979468936,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 17,
+      "iou": 0.41551508926354597,
+      "dice": 0.5870867677994548,
+      "recall": 0.5015873667571632,
+      "pixels": 974255
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 18,
+      "iou": 0.4850180116039898,
+      "dice": 0.6532149883894198,
+      "recall": 0.7634548645705969,
+      "pixels": 627301
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 23,
+      "iou": 0.5345162155866142,
+      "dice": 0.6966576307990067,
+      "recall": 0.6062836256073266,
+      "pixels": 2293453
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 26,
+      "iou": 0.7400678097655502,
+      "dice": 0.8506195052999274,
+      "recall": 0.8936981382410265,
+      "pixels": 1263214
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "corn_gray_leaf_spot_31.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.075363,
+      "pred_sev": 0.034119
+    },
+    {
+      "name": "corn_gray_leaf_spot_35.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.146637,
+      "pred_sev": 0.123959
+    },
+    {
+      "name": "corn_gray_leaf_spot_42.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.54932,
+      "pred_sev": 0.375267
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0014.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.038982,
+      "pred_sev": 0.015663
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0015.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.040771,
+      "pred_sev": 0.120945
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0020.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.387096,
+      "pred_sev": 0.281208
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0024.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.305519,
+      "pred_sev": 0.213757
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0035.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.213333,
+      "pred_sev": 0.375919
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0047.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.078026,
+      "pred_sev": 0.134174
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0053.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.098576,
+      "pred_sev": 0.102371
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0061.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.166119,
+      "pred_sev": 0.29649
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0066.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.047653,
+      "pred_sev": 0.053886
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0074.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.072281,
+      "pred_sev": 0.060272
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0081.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.786514,
+      "pred_sev": 0.562344
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0089.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.42659,
+      "pred_sev": 0.082691
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0145.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.131367,
+      "pred_sev": 0.316761
+    },
+    {
+      "name": "corn_gray_leaf_spot_google_0270.jpg",
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "gt_sev": 0.15234,
+      "pred_sev": 0.091831
+    },
+    {
+      "name": "corn_northern_leaf_blight_101.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.119331,
+      "pred_sev": 0.17635
+    },
+    {
+      "name": "corn_northern_leaf_blight_14.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.026573,
+      "pred_sev": 0.048752
+    },
+    {
+      "name": "corn_northern_leaf_blight_2.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.12505,
+      "pred_sev": 0.13966
+    },
+    {
+      "name": "corn_northern_leaf_blight_30.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.251369,
+      "pred_sev": 0.316002
+    },
+    {
+      "name": "corn_northern_leaf_blight_33.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.14864,
+      "pred_sev": 0.34473
+    },
+    {
+      "name": "corn_northern_leaf_blight_37.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.315624,
+      "pred_sev": 0.327347
+    },
+    {
+      "name": "corn_northern_leaf_blight_49.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.314751,
+      "pred_sev": 0.333672
+    },
+    {
+      "name": "corn_northern_leaf_blight_53.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.076092,
+      "pred_sev": 0.091511
+    },
+    {
+      "name": "corn_northern_leaf_blight_62.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.094791,
+      "pred_sev": 0.11599
+    },
+    {
+      "name": "corn_northern_leaf_blight_69.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.107857,
+      "pred_sev": 0.173016
+    },
+    {
+      "name": "corn_northern_leaf_blight_81.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.068043,
+      "pred_sev": 0.119259
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0000.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.077358,
+      "pred_sev": 0.103291
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0012.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.278431,
+      "pred_sev": 0.31501
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0018.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.037037,
+      "pred_sev": 0.047176
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0042.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.123085,
+      "pred_sev": 0.190338
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0064.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.042046,
+      "pred_sev": 0.076569
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0069.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.117382,
+      "pred_sev": 0.144093
+    },
+    {
+      "name": "corn_northern_leaf_blight_google_0101.jpg",
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "gt_sev": 0.069504,
+      "pred_sev": 0.241558
+    },
+    {
+      "name": "corn_rust_1.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.580032,
+      "pred_sev": 0.627697
+    },
+    {
+      "name": "corn_rust_10.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.322887,
+      "pred_sev": 0.320824
+    },
+    {
+      "name": "corn_rust_15.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.278496,
+      "pred_sev": 0.34425
+    },
+    {
+      "name": "corn_rust_2.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.313938,
+      "pred_sev": 0.275902
+    },
+    {
+      "name": "corn_rust_27.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.133728,
+      "pred_sev": 0.189194
+    },
+    {
+      "name": "corn_rust_42.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.308163,
+      "pred_sev": 0.366158
+    },
+    {
+      "name": "corn_rust_60.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.055969,
+      "pred_sev": 0.039978
+    },
+    {
+      "name": "corn_rust_69.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.101852,
+      "pred_sev": 0.138088
+    },
+    {
+      "name": "corn_rust_74.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.118507,
+      "pred_sev": 0.214657
+    },
+    {
+      "name": "corn_rust_80.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.809364,
+      "pred_sev": 0.844017
+    },
+    {
+      "name": "corn_rust_82.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.544895,
+      "pred_sev": 0.670395
+    },
+    {
+      "name": "corn_rust_google_0000.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.776043,
+      "pred_sev": 0.678379
+    },
+    {
+      "name": "corn_rust_google_0037.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.541164,
+      "pred_sev": 0.483154
+    },
+    {
+      "name": "corn_rust_google_0059.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.36853,
+      "pred_sev": 0.67334
+    },
+    {
+      "name": "corn_rust_google_0071.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.793461,
+      "pred_sev": 0.33033
+    },
+    {
+      "name": "corn_rust_google_0078.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.177948,
+      "pred_sev": 0.225075
+    },
+    {
+      "name": "corn_rust_google_0094.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.41901,
+      "pred_sev": 0.673233
+    },
+    {
+      "name": "corn_rust_google_0097.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.159893,
+      "pred_sev": 0.229931
+    },
+    {
+      "name": "corn_rust_google_0132.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.285538,
+      "pred_sev": 0.283203
+    },
+    {
+      "name": "corn_rust_google_0152.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.202263,
+      "pred_sev": 0.163334
+    },
+    {
+      "name": "corn_rust_google_0156.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.281128,
+      "pred_sev": 0.335213
+    },
+    {
+      "name": "corn_rust_google_0196.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.496822,
+      "pred_sev": 0.533848
+    },
+    {
+      "name": "corn_rust_google_0211.jpg",
+      "plant": "Corn",
+      "disease": "corn rust",
+      "gt_sev": 0.679195,
+      "pred_sev": 0.698444
+    },
+    {
+      "name": "corn_smut_13.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.267982,
+      "pred_sev": 0.251293
+    },
+    {
+      "name": "corn_smut_16.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.043159,
+      "pred_sev": 0.056118
+    },
+    {
+      "name": "corn_smut_17.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.031464,
+      "pred_sev": 0.029625
+    },
+    {
+      "name": "corn_smut_224.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.203167,
+      "pred_sev": 0.261398
+    },
+    {
+      "name": "corn_smut_85.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.160881,
+      "pred_sev": 0.057976
+    },
+    {
+      "name": "corn_smut_google_0001.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.29734,
+      "pred_sev": 0.294975
+    },
+    {
+      "name": "corn_smut_google_0002.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.18396,
+      "pred_sev": 0.235996
+    },
+    {
+      "name": "corn_smut_google_0012.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.076904,
+      "pred_sev": 0.140331
+    },
+    {
+      "name": "corn_smut_google_0013.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.264912,
+      "pred_sev": 0.3396
+    },
+    {
+      "name": "corn_smut_google_0023.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.36412,
+      "pred_sev": 0.421852
+    },
+    {
+      "name": "corn_smut_google_0024.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.078117,
+      "pred_sev": 0.105297
+    },
+    {
+      "name": "corn_smut_google_0025.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.388908,
+      "pred_sev": 0.454166
+    },
+    {
+      "name": "corn_smut_google_0046.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.185242,
+      "pred_sev": 0.227737
+    },
+    {
+      "name": "corn_smut_google_0049.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.100327,
+      "pred_sev": 0.10976
+    },
+    {
+      "name": "corn_smut_google_0059.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.068153,
+      "pred_sev": 0.092297
+    },
+    {
+      "name": "corn_smut_google_0063.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.253319,
+      "pred_sev": 0.290905
+    },
+    {
+      "name": "corn_smut_google_0079.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.219841,
+      "pred_sev": 0.254299
+    },
+    {
+      "name": "corn_smut_google_0081.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.22958,
+      "pred_sev": 0.253922
+    },
+    {
+      "name": "corn_smut_google_0090.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.081402,
+      "pred_sev": 0.117512
+    },
+    {
+      "name": "corn_smut_google_0099.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.216457,
+      "pred_sev": 0.298813
+    },
+    {
+      "name": "corn_smut_google_0101.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.108788,
+      "pred_sev": 0.042145
+    },
+    {
+      "name": "corn_smut_google_0118.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.315472,
+      "pred_sev": 0.349781
+    },
+    {
+      "name": "corn_smut_google_0124.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.164989,
+      "pred_sev": 0.17934
+    },
+    {
+      "name": "corn_smut_google_0132.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.079834,
+      "pred_sev": 0.107922
+    },
+    {
+      "name": "corn_smut_google_0169.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.187828,
+      "pred_sev": 0.261978
+    },
+    {
+      "name": "corn_smut_google_0194.jpg",
+      "plant": "Corn",
+      "disease": "corn smut",
+      "gt_sev": 0.246632,
+      "pred_sev": 0.289902
+    }
+  ]
+}

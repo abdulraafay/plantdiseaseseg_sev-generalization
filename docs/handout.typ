@@ -1,7 +1,7 @@
 // Supervisor one-page handout — PlantSeg-Xfer
 // Build:  bash docs/build_handout.sh
-#set page(paper: "a4", margin: (x: 15mm, y: 13mm), fill: white)
-#set text(font: "Helvetica", size: 8.8pt)
+#set page(paper: "a4", margin: (x: 14mm, y: 12mm), fill: white)
+#set text(font: "Helvetica", size: 8.6pt)
 #set par(leading: 0.5em)
 
 #let accent = rgb("#2F5C99")
@@ -11,43 +11,73 @@
 
 #align(center)[
   #text(size: 15pt, weight: "bold", fill: accent)[Cross-Crop Generalisation of Disease Severity Estimation]
-  #v(0.04in)
+  #v(0.03in)
   #text(size: 9pt, fill: muted)[PlantSeg-Xfer --- one-page summary · 3 October 2026]
 ]
-#v(0.10in)
+#v(0.07in)
 
-#block(fill: rgb("#EEF3F9"), inset: 8pt, radius: 3pt, width: 100%)[
-  *Finding.* Cross-crop generalisation preserves lesion detection but breaks severity *calibration* --- systematically, and in a crop-dependent way. On a crop the model has never seen, it still finds disease, but it can no longer say how severe it is. A stronger backbone improves the *ranking*; it does not fix the *directional bias*.
+#block(fill: rgb("#EEF3F9"), inset: 7pt, radius: 3pt, width: 100%)[
+  *Finding.* On a crop the model has never seen, it still *finds* disease, but it can no longer say *how bad* it is. The error is systematic (always the same direction) and depends on the crop. A stronger model improves the *ordering* of severities, but not the systematic under-reporting.
 ]
 
-#v(0.12in)
+#v(0.09in)
+#h[The experiments, in plain words]
 #grid(
-  columns: (1fr, 1fr),
-  gutter: 14pt,
+  columns: (1fr, 1fr), gutter: 12pt,
+  [#table(columns: (auto, 1fr, auto), inset: 3pt, align: (left, left, left),
+    [*ID*], [*What it does*], [*Status*],
+    [E1--E3, E12], [four models on the same crops], [done],
+    [E4], [hold out one whole crop (14)], [done],
+    [E13], [same, stronger model (9)], [done],
+    [E4c], [oracle control, no training], [done],
+    [E4d], [hold out one disease], [*running*],
+  )],
+  [#table(columns: (auto, 1fr, auto), inset: 3pt, align: (left, left, left),
+    [*ID*], [*What it does*], [*Status*],
+    [E5], [test random image changes], [next],
+    [E7], [pretrained vs from scratch], [next],
+    [E8], [pretrain on plant images], [next],
+    [E9], [model flags unsure cases], [next],
+    [], [], [],
+  )],
+)
+
+#v(0.09in)
+#h[RQ1 & RQ2 --- in-domain (four models, 1,153 test images)]
+#table(
+  columns: (auto, auto, auto, auto, auto), inset: 3.4pt,
+  align: (left, right, right, right, right),
+  [*model*], [*fg Dice*], [*mIoU*], [*MAE*], [*R²*],
+  [U-Net / R34],        [0.738], [0.314], [0.076], [0.662],
+  [DeepLabV3+ / R50],   [0.771], [0.405], [0.076], [0.648],
+  [SegFormer / MiT-B2], [0.808], [0.470], [0.066], [0.706],
+  [ConvNeXt-B],         [0.813], [0.492], [0.055], [0.784],
+)
+#text(size: 8.2pt, fill: muted)[Finding the disease (RQ1) and estimating its severity (RQ2) both work when the crop was seen in training.]
+
+#v(0.09in)
+#grid(
+  columns: (1fr, 1fr), gutter: 14pt,
   [
-    #h[In-domain vs LOCO]
+    #h[Cross-crop (RQ3): same crops vs new crop]
     #table(
       columns: (1.5fr, auto, auto, auto), inset: 4pt,
       align: (left, right, right, right),
       [*split*], [*fg Dice*], [*MAE*], [*R²*],
-      [in-domain (E2)], [0.771], [0.076], [0.648],
-      [LOCO (E4, 14 folds)], [0.654], [0.103], [*0.128*],
-      [LOCO (E13, 9 folds)], [0.715], [0.085], [*0.347*],
+      [same crops (E2)], [0.771], [0.076], [0.648],
+      [new crop (E4, 14)], [0.654], [0.103], [*0.128*],
+      [new crop (E13, 9)], [0.715], [0.085], [*0.347*],
     )
     #v(0.05in)
-    #text(size: 8.3pt, fill: muted)[A stronger backbone halves the severity loss (R² 0.13 → 0.35) but does not close it. Severity ranking, not segmentation, is what collapses.]
-    #v(0.12in)
-    #h[Findings]
-    - *Bimodal.* On DeepLabV3+/R50, R² spans −0.71 to +0.76; *4 of 14 crops are negative* (worse than the mean).
-    - *Rescued by capacity.* ConvNeXt-B turns *all four* negative folds positive; LOCO R² 0.13 → 0.35 (9 shared crops).
-    - *Not fixed by capacity.* The *directional* bias does not shrink --- on Wheat it worsens (−0.05 → −0.08).
-    - *Mechanistic.* Precision/recall asymmetry predicts the bias sign in *23/23* folds (r = +0.95).
-    - *Architecture-invariant.* Which classes are hard is stable across four architectures (ρ = 0.88–0.89).
+    - *Crop-dependent.* 4 of 14 crops are worse than guessing the average (Garlic, Zucchini, Wheat, Grape).
+    - *Clear cause.* Whether the model over- or under-reports is predicted by how it segments; held in 23 of 23 runs.
+    - *Stronger model.* ConvNeXt-B fixes all four failing crops, but not the systematic under-reporting.
+    - *Controls.* Zucchini and Grape are just hard crops; disease-only shift is much milder (R² 0.45 vs 0.13).
   ],
   [
-    #h[Per-crop LOCO (DeepLabV3+/R50)]
+    #h[Per-crop, new-crop test (DeepLabV3+/R50)]
     #table(
-      columns: (auto, auto, auto, auto), inset: 3.4pt,
+      columns: (auto, auto, auto, auto), inset: 3.2pt,
       align: (left, right, right, right),
       [*crop*], [*Dice*], [*R²*], [*bias*],
       [Cucumber], [0.740], [0.35], [+0.04],
@@ -65,26 +95,18 @@
       [Banana], [0.573], [0.17], [−0.13],
       [Wheat], [0.542], [#text(fill: red)[−0.30]], [−0.05],
     )
-    #v(0.05in)
-    #text(size: 8.3pt, fill: muted)[Red = severity output worse than the crop mean. Note Wheat: the *largest* held-out crop, and the worst segmented. Under ConvNeXt-B (E13) all four red crops turn positive.]
+    #text(size: 8.2pt, fill: muted)[Red = worse than the crop average. Under ConvNeXt-B (E13) all four red crops turn positive.]
   ],
 )
 
-#v(0.10in)
+#v(0.09in)
 #h[What I would not yet claim]
-- *Two backbones, not a model zoo.* LOCO covers DeepLabV3+/R50 (14 folds) and ConvNeXt-B (9 folds), and both agree; SegFormer and SAM remain in-domain only.
-- *No oracle control yet.* E4c (train *on* the held-out crop) separates "distribution shift" from "intrinsically hard crop".
-- *One seed* for the main sweep; E5s replicates the key comparison over three seeds.
-- *Known reporting bug:* per-class mIoU is meaningless on LOCO (unseen classes dilute it); foreground and severity metrics are unaffected.
+- *Two models, not many.* The new-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree. SegFormer and the SAM model are only tested on known crops.
+- *One run per crop.* The crop-to-crop spread could be partly random; repeats are deferred.
+- *Known reporting bug:* per-class mIoU is meaningless in the new-crop test (unseen classes dilute it); the other metrics are unaffected.
 
-#v(0.10in)
-#h[Next steps and decisions]
-#grid(
-  columns: (1fr, 1fr), gutter: 14pt,
-  [*Queued (Core):* E4c oracle · E5 / E5s · E4d leave-one-disease-out · E7.],
-  [
-    + Priority now that E13 is complete: oracle control, or the augmentation / seed ladders?
-    + Scope: Core sufficient, or commit to Recommended (E10 SegFormer, E11 SAM-B + LoRA)?
-    + Approve the pre-registration amendment for the shuffled-split control?
-  ],
-)
+#v(0.09in)
+#h[Plan]
+- *Running:* the disease hold-out (LDO) --- one disease removed at a time, its crop still seen.
+- *Next, in order:* E5 (do random image changes help?) → E7 (pretrained vs from scratch) → E8 (pretrain on plant images) → E9 (model flags its own unsure cases).
+- For E9 we will retrain E4 (the main model) and run E9 on it.

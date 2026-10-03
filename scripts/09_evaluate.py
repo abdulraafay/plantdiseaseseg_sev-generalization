@@ -48,7 +48,9 @@ HEADLINE = ("n_images", "foreground_dice", "foreground_iou", "miou", "mdice",
 
 def evaluate_run(run_dir: str | Path, *, which: str = "test", device: str | None = None,
                  bootstrap_n: int | None = None, data_root=None, manifest_path=None,
-                 class_map_path=None, split_dir=None, save: bool = True) -> dict:
+                 class_map_path=None, split_dir=None, save: bool = True,
+                 split_name: str | None = None, split_fold: str | None = None,
+                 out_path: str | Path | None = None) -> dict:
     run_dir = Path(run_dir)
     cfg = load_config(run_dir / "config.resolved.yaml")
     dev = resolve_device(device or cfg.run.device)
@@ -62,11 +64,13 @@ def evaluate_run(run_dir: str | Path, *, which: str = "test", device: str | None
     class_map = load_class_map(class_map_path)
     lut = remap_lut(class_map)
     num_classes = int(class_map["num_classes"])
-    split = load_split(split_file(split_dir, cfg.data.split.name, cfg.data.split.fold))
+    split_name = split_name if split_name is not None else cfg.data.split.name
+    split_fold = split_fold if split_fold is not None else cfg.data.split.fold
+    split = load_split(split_file(split_dir, split_name, split_fold))
 
     paths = split[which]
     if not paths:
-        raise ValueError(f"{cfg.run.id}: split {cfg.data.split.name}/{cfg.data.split.fold} "
+        raise ValueError(f"{cfg.run.id}: split {split_name}/{split_fold} "
                          f"has no {which} images")
 
     mean, std = encoder_preprocessing(cfg.model.encoder, cfg.model.encoder_weights or "imagenet")
@@ -126,7 +130,7 @@ def evaluate_run(run_dir: str | Path, *, which: str = "test", device: str | None
 
     record = {
         "run_id": cfg.run.id,
-        "split": {"name": cfg.data.split.name, "fold": cfg.data.split.fold},
+        "split": {"name": split_name, "fold": split_fold},
         "which": which,
         "model": {"arch": cfg.model.arch, "encoder": cfg.model.encoder},
         "checkpoint": ckpt.name,
@@ -144,8 +148,9 @@ def evaluate_run(run_dir: str | Path, *, which: str = "test", device: str | None
         ],
     }
     if save:
-        (run_dir / f"eval_{which}.json").write_text(json.dumps(record, indent=2) + "\n",
-                                                    encoding="utf-8")
+        target = Path(out_path) if out_path else run_dir / f"eval_{which}.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(record, indent=2) + "\n", encoding="utf-8")
     return record
 
 

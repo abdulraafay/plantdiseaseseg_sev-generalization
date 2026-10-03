@@ -1,0 +1,1631 @@
+{
+  "run_id": "E4d_dlv3r50_ldo-Grape_grape_black_rot_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Grape::grape black rot"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 87,
+    "num_classes": 59,
+    "miou": 0.020260852665678394,
+    "mdice": 0.02142330794891878,
+    "macc": 0.463585422797155,
+    "aacc": 0.8057847297054598,
+    "n_classes_present": 44,
+    "foreground_iou": 0.4949376616480515,
+    "foreground_dice": 0.662151572397235,
+    "foreground_precision": 0.6029683248858293,
+    "foreground_recall": 0.734217324161638,
+    "mae": 0.0594048774105379,
+    "r2": 0.22672261377511393,
+    "bias": 0.028497761693494075,
+    "per_class": {
+      "iou": [
+        0.8914775172898493,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9426255497524263,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.92717084559431,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        19820675,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2985853,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Grape",
+          "n": 87,
+          "mae": 0.059405,
+          "mae_norm": 0.453746,
+          "mean_gt": 0.130921,
+          "mean_pred": 0.159419,
+          "bias": 0.028498
+        }
+      ],
+      "disease": [
+        {
+          "name": "grape black rot",
+          "n": 87,
+          "mae": 0.059405,
+          "mae_norm": 0.453746,
+          "mean_gt": 0.130921,
+          "mean_pred": 0.159419,
+          "bias": 0.028498
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6606901123717452,
+      "lo": 0.6101139505805165,
+      "hi": 0.7066451390429669,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.022643766890806452,
+      "lo": 0.02058729461284496,
+      "hi": 0.02537397783808236,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.059821795671835716,
+      "lo": 0.04531010046772573,
+      "hi": 0.07580188882761989,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 0,
+      "n_eval": 87,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 2985853
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "grape_black_rot_12.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.121014,
+      "pred_sev": 0.082016
+    },
+    {
+      "name": "grape_black_rot_216.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.009148,
+      "pred_sev": 0.000221
+    },
+    {
+      "name": "grape_black_rot_23.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.169174,
+      "pred_sev": 0.316971
+    },
+    {
+      "name": "grape_black_rot_3.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.194462,
+      "pred_sev": 0.276535
+    },
+    {
+      "name": "grape_black_rot_33.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.116066,
+      "pred_sev": 0.061787
+    },
+    {
+      "name": "grape_black_rot_google_0003.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.257446,
+      "pred_sev": 0.22406
+    },
+    {
+      "name": "grape_black_rot_google_0011.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.24638,
+      "pred_sev": 0.077587
+    },
+    {
+      "name": "grape_black_rot_google_0013.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.060593,
+      "pred_sev": 0.17646
+    },
+    {
+      "name": "grape_black_rot_google_0018.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.318531,
+      "pred_sev": 0.429382
+    },
+    {
+      "name": "grape_black_rot_google_0040.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.157001,
+      "pred_sev": 0.271935
+    },
+    {
+      "name": "grape_black_rot_google_0050.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.518044,
+      "pred_sev": 0.516415
+    },
+    {
+      "name": "grape_black_rot_google_0052.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.068672,
+      "pred_sev": 0.233704
+    },
+    {
+      "name": "grape_black_rot_google_0066.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.031639,
+      "pred_sev": 0.02393
+    },
+    {
+      "name": "grape_black_rot_google_0081.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.101456,
+      "pred_sev": 0.108791
+    },
+    {
+      "name": "grape_black_rot_google_0096.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.026577,
+      "pred_sev": 0.037659
+    },
+    {
+      "name": "grape_black_rot_google_0097.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.085499,
+      "pred_sev": 0.059261
+    },
+    {
+      "name": "grape_black_rot_google_0233.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.025558,
+      "pred_sev": 0.038822
+    },
+    {
+      "name": "grape_black_rot_google_0320.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.276451,
+      "pred_sev": 0.194176
+    },
+    {
+      "name": "grape_black_rot_1.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.095325,
+      "pred_sev": 0.110004
+    },
+    {
+      "name": "grape_black_rot_10.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.04356,
+      "pred_sev": 0.077866
+    },
+    {
+      "name": "grape_black_rot_13.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.036098,
+      "pred_sev": 0.03257
+    },
+    {
+      "name": "grape_black_rot_149.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.184521,
+      "pred_sev": 0.15855
+    },
+    {
+      "name": "grape_black_rot_15.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.106663,
+      "pred_sev": 0.148972
+    },
+    {
+      "name": "grape_black_rot_152.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.211437,
+      "pred_sev": 0.153111
+    },
+    {
+      "name": "grape_black_rot_170.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.064354,
+      "pred_sev": 0.040668
+    },
+    {
+      "name": "grape_black_rot_176.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.090939,
+      "pred_sev": 0.361923
+    },
+    {
+      "name": "grape_black_rot_18.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.017593,
+      "pred_sev": 0.021072
+    },
+    {
+      "name": "grape_black_rot_191.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.021206,
+      "pred_sev": 0.043682
+    },
+    {
+      "name": "grape_black_rot_2.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.246151,
+      "pred_sev": 0.258636
+    },
+    {
+      "name": "grape_black_rot_25.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.03101,
+      "pred_sev": 0.084297
+    },
+    {
+      "name": "grape_black_rot_29.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.067986,
+      "pred_sev": 0.065693
+    },
+    {
+      "name": "grape_black_rot_37.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.029381,
+      "pred_sev": 0.050686
+    },
+    {
+      "name": "grape_black_rot_40.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.323483,
+      "pred_sev": 0.303146
+    },
+    {
+      "name": "grape_black_rot_45.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.213882,
+      "pred_sev": 0.238434
+    },
+    {
+      "name": "grape_black_rot_49.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.048359,
+      "pred_sev": 0.038937
+    },
+    {
+      "name": "grape_black_rot_5.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.186134,
+      "pred_sev": 0.156242
+    },
+    {
+      "name": "grape_black_rot_50.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.383495,
+      "pred_sev": 0.38792
+    },
+    {
+      "name": "grape_black_rot_6.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.131729,
+      "pred_sev": 0.105495
+    },
+    {
+      "name": "grape_black_rot_68.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.149609,
+      "pred_sev": 0.379852
+    },
+    {
+      "name": "grape_black_rot_7.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.110634,
+      "pred_sev": 0.157726
+    },
+    {
+      "name": "grape_black_rot_8.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.111774,
+      "pred_sev": 0.253872
+    },
+    {
+      "name": "grape_black_rot_9.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.052113,
+      "pred_sev": 0.226978
+    },
+    {
+      "name": "grape_black_rot_google_0000.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.131939,
+      "pred_sev": 0.506084
+    },
+    {
+      "name": "grape_black_rot_google_0001.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.02845,
+      "pred_sev": 0.056725
+    },
+    {
+      "name": "grape_black_rot_google_0007.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.054333,
+      "pred_sev": 0.057426
+    },
+    {
+      "name": "grape_black_rot_google_0010.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.319725,
+      "pred_sev": 0.333031
+    },
+    {
+      "name": "grape_black_rot_google_0019.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.057838,
+      "pred_sev": 0.10128
+    },
+    {
+      "name": "grape_black_rot_google_0021.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.388271,
+      "pred_sev": 0.495449
+    },
+    {
+      "name": "grape_black_rot_google_0024.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.17205,
+      "pred_sev": 0.276592
+    },
+    {
+      "name": "grape_black_rot_google_0027.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.072979,
+      "pred_sev": 0.075665
+    },
+    {
+      "name": "grape_black_rot_google_0028.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.021393,
+      "pred_sev": 0.019398
+    },
+    {
+      "name": "grape_black_rot_google_0029.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.041565,
+      "pred_sev": 0.026276
+    },
+    {
+      "name": "grape_black_rot_google_0039.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.043171,
+      "pred_sev": 0.050987
+    },
+    {
+      "name": "grape_black_rot_google_0046.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.01255,
+      "pred_sev": 0.010551
+    },
+    {
+      "name": "grape_black_rot_google_0049.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.288895,
+      "pred_sev": 0.105862
+    },
+    {
+      "name": "grape_black_rot_google_0067.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.110153,
+      "pred_sev": 0.181812
+    },
+    {
+      "name": "grape_black_rot_google_0071.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.262524,
+      "pred_sev": 0.275578
+    },
+    {
+      "name": "grape_black_rot_google_0072.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.165176,
+      "pred_sev": 0.329449
+    },
+    {
+      "name": "grape_black_rot_google_0077.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.017509,
+      "pred_sev": 0.045925
+    },
+    {
+      "name": "grape_black_rot_google_0080.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.064079,
+      "pred_sev": 0.444199
+    },
+    {
+      "name": "grape_black_rot_google_0084.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.262474,
+      "pred_sev": 0.212532
+    },
+    {
+      "name": "grape_black_rot_google_0089.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.181767,
+      "pred_sev": 0.160137
+    },
+    {
+      "name": "grape_black_rot_google_0095.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.090248,
+      "pred_sev": 0.084499
+    },
+    {
+      "name": "grape_black_rot_google_0123.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.223972,
+      "pred_sev": 0.294655
+    },
+    {
+      "name": "grape_black_rot_google_0124.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.004173,
+      "pred_sev": 0.011963
+    },
+    {
+      "name": "grape_black_rot_google_0130.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.096554,
+      "pred_sev": 0.226017
+    },
+    {
+      "name": "grape_black_rot_google_0132.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.085899,
+      "pred_sev": 0.117462
+    },
+    {
+      "name": "grape_black_rot_google_0149.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.087288,
+      "pred_sev": 0.122795
+    },
+    {
+      "name": "grape_black_rot_google_0204.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.11504,
+      "pred_sev": 0.130199
+    },
+    {
+      "name": "grape_black_rot_google_0209.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.003582,
+      "pred_sev": 0.015896
+    },
+    {
+      "name": "grape_black_rot_google_0223.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.397949,
+      "pred_sev": 0.285126
+    },
+    {
+      "name": "grape_black_rot_google_0237.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.084763,
+      "pred_sev": 0.091305
+    },
+    {
+      "name": "grape_black_rot_google_0260.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.013752,
+      "pred_sev": 0.070015
+    },
+    {
+      "name": "grape_black_rot_google_0262.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.234425,
+      "pred_sev": 0.284714
+    },
+    {
+      "name": "grape_black_rot_google_0330.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.041569,
+      "pred_sev": 0.083149
+    },
+    {
+      "name": "grape_black_rot_google_0332.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.038876,
+      "pred_sev": 0.021049
+    },
+    {
+      "name": "grape_black_rot_google_0356.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.099751,
+      "pred_sev": 0.093739
+    },
+    {
+      "name": "grape_black_rot_141.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.289295,
+      "pred_sev": 0.261963
+    },
+    {
+      "name": "grape_black_rot_171.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.04504,
+      "pred_sev": 0.098572
+    },
+    {
+      "name": "grape_black_rot_21.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.165848,
+      "pred_sev": 0.003422
+    },
+    {
+      "name": "grape_black_rot_google_0005.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.303402,
+      "pred_sev": 0.208
+    },
+    {
+      "name": "grape_black_rot_google_0009.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.20697,
+      "pred_sev": 0.189064
+    },
+    {
+      "name": "grape_black_rot_google_0064.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.03587,
+      "pred_sev": 0.088608
+    },
+    {
+      "name": "grape_black_rot_google_0075.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.031013,
+      "pred_sev": 0.02784
+    },
+    {
+      "name": "grape_black_rot_google_0087.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.049637,
+      "pred_sev": 0.079933
+    },
+    {
+      "name": "grape_black_rot_google_0101.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.089581,
+      "pred_sev": 0.109695
+    },
+    {
+      "name": "grape_black_rot_google_0111.jpg",
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "gt_sev": 0.117641,
+      "pred_sev": 0.118748
+    }
+  ]
+}

@@ -110,7 +110,7 @@ This document is your *single source of truth* for the project. It is written so
 ]
 
 #callout("Revision history", [
-  *Edition 8 (current)* --- the cross-crop study is written up from real results. Part VII gains the leave-one-crop-out (LOCO) results: *E4* (DeepLabV3+/R50, all 14 folds) and *E13* (ConvNeXt-B, all 9 folds). The headline: cross-crop shift preserves lesion *detection* but breaks severity *calibration*, and the per-fold severity bias is predicted almost exactly by the model's precision/recall asymmetry (Pearson r = +0.946; sign agreement 23 of 23 folds). A stronger backbone narrows the generalisation gap and *rescues all four* of the primary backbone's negative-R2 folds, but does not fix the directional bias --- and can worsen it. This edition also records the loss actually used (`ce_dice`, class weights capped at 15x, Dice weight 0.5) in the Parameter Reference, and corrects the LOCO fold diagram (14 folds, not 16).\
+  *Edition 8 (current)* --- the cross-crop study is written up from real results. Part VII gains the leave-one-crop-out (LOCO) results: *E4* (DeepLabV3+/R50, all 14 folds) and *E13* (ConvNeXt-B, all 9 folds). The headline: cross-crop shift preserves lesion *detection* but breaks severity *calibration*, and the per-fold severity bias is predicted almost exactly by the model's precision/recall asymmetry (Pearson r = +0.946; sign agreement 23 of 23 folds). A stronger backbone narrows the generalisation gap and *rescues all four* of the primary backbone's negative-R2 folds, but does not fix the directional bias --- and can worsen it. This edition also records the loss actually used (`ce_dice`, class weights capped at 15x, Dice weight 0.5) in the Parameter Reference, and corrects the LOCO fold diagram (14 folds, not 16). The in-domain oracle control is now computed for *all 14 crops* by re-scoring the in-domain checkpoint (no training), separating two failure modes: Zucchini and Grape are intrinsically hard (in-domain R2 <= 0) while Garlic and Wheat are shift-driven; the E4c oracle entries are marked evaluation-only in the plan.\
   *Edition 7* --- architecture alignment reviewed against the proposal and all twelve quoted papers. The plan was already proposal-exact (U-Net, DeepLabV3+, SegFormer, SAM), but two gaps against the *papers* were closed: E12--E13 add the PlantSeg paper's best architecture family (ConvNeXt-B, 40.69% mIoU, against 25.08% for the DeepLabV3+ we benchmark) with a controlled head, and E11 (SAM-B + LoRA) moved from the top tier into *core* because Objective 3 names it. Measured additions: ConvNeXt-B is 208.9 GFLOPs (2.84x the primary arm, 12.5 T4-h/run) and is a cloud-only arm --- 164 s/iter on MPS. Declarations added for the lighter variants (26.7M vs the paper's 44M) and for U-Net not being a paper baseline.\
   *Edition 6* --- the cost model was audited against measurements instead of assumptions: exact FLOPs per architecture (counted by torch), measured checkpoint sizes (the best checkpoint is now weights-only, 102 MB instead of 306 MB), measured loading rates, and a new benchmark (`scripts/08_measure.py`) that times the production training step on any machine and projects each tier's hours and cost -- run it on the pod before renting. RunPod prices were checked against the published September 2026 rates.\
   *Edition 5* --- the experiment matrix is now *generated from code* rather than described in prose: 170 runs across three cumulative tiers, with a cost model, a pending-list for the unimplemented arms, and a RunPod execution workflow (`docs/cloud.md`). Also fixes two real gaps found while generating configs: the `oracle` split was implemented but rejected by the config validator, and leave-disease-out fold names were not slugged consistently (which had silently scheduled 12 folds twice).\
@@ -533,7 +533,7 @@ In held-out groups the disease *name* is unknown to the model. Separate the two 
 *Controls* are cheap extra runs that make the generalisation claims credible:
 
 - *Shuffled-split control*: same data, same model, but a *random* (non-grouped) split. It should score far higher than LOCO; the difference quantifies how much of a random-split benchmark score is crop/disease *memorisation* rather than disease understanding.
-- *In-domain oracle* (run on 2--3 folds): a model that also trains on the held-out crop. It bounds the achievable score for that crop, making the LOCO gap interpretable ("of the 20 Dice points available in-domain, the grouped model recovers 12").
+- *In-domain oracle*: a model that also trains on the held-out crop, bounding the achievable score and making the LOCO gap interpretable ("of the 20 Dice points available in-domain, the grouped model recovers 12"). Because the oracle split's train/val are identical to the standard split's, the control needs *no training*: it is the in-domain checkpoint re-scored on each crop's test portion, and it is computed for *all 14 crops* by `scripts/12_oracle.py`.
 
 *Calibrated expectations:*
 
@@ -752,7 +752,7 @@ Train on the GPU; do inference and evaluation locally:
   [E12], [ConvNeXt-B + DLv3+ head], [standard], [A2], [T1], [1], [must (paper alignment)],
   [E13], [ConvNeXt-B + DLv3+ head], [LOCO: 6-fold subset + 3 rescue folds], [A2], [T1], [9], [must (paper alignment)],
   [E4], [DeepLabV3+], [LOCO-14], [A2], [T1], [14], [must],
-  [E4c], [DeepLabV3+], [oracle (3) + shuffled control], [A2], [T1], [4], [must (control)],
+  [E4c], [DeepLabV3+], [oracle (eval-only) + shuffled control], [A2], [T1], [4], [must (control)],
   [E4d], [DeepLabV3+], [leave-disease-out], [A2], [T1], [58], [high],
   [E5], [DeepLabV3+], [LOCO subset (6)], [A0], [T1], [6], [must],
   [E5s], [DeepLabV3+], [LOCO seed folds], [A0/A2], [T1], [56], [high],
@@ -811,18 +811,18 @@ The matrix is *generated*, not hand-written. `src/plantseg_xfer/experiments.py` 
 
 #tbl(columns: (auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*Tier*], [*Runs*], [*T4-hours*], [*H100-hours*], [*USD*]),
-  [core], [52], [306], [38], [107],
-  [recommended], [71], [376], [47], [131],
-  [full], [180], [890], [111], [310],
+  [core], [52], [293], [37], [102],
+  [recommended], [71], [362], [45], [126],
+  [full], [180], [877], [110], [306],
 )
 
-A *T4-hour* is a hardware-independent compute unit: one run at `max_iters=20000`, 512², batch 8, AMP. The USD column assumes 8 T4-hours per H100-hour at USD 2.79 per H100-hour (H100 PCIe on RunPod was 1.99--2.89 USD/hour in Sept 2026) and is meant to be overridden (`--usd-per-h100`) rather than trusted. Nine runs are *pending* (A5 generative augmentation, T2 in-domain pretraining, SAM+LoRA, and the shuffled control split); they are listed in the plan rather than quietly dropped, so the gap is visible.
+A *T4-hour* is a hardware-independent compute unit: one run at `max_iters=20000`, 512², batch 8, AMP. The USD column assumes 8 T4-hours per H100-hour at USD 2.79 per H100-hour (H100 PCIe on RunPod was 1.99--2.89 USD/hour in Sept 2026) and is meant to be overridden (`--usd-per-h100`) rather than trusted. Twelve plan entries are *pending*: nine not-yet-implemented (A5 generative augmentation, T2 in-domain pretraining, SAM+LoRA, and the shuffled control split) plus three *evaluation-only* oracle entries, which are scored by re-running the in-domain checkpoint rather than trained (see Part VII). They are listed in the plan rather than quietly dropped, so the gap is visible.
 
 #callout("What is measured vs. what is assumed (audited 2026-10-01)", [
   The tier table above rests on per-run constants that are *planning priors*, not measurements. `scripts/08_measure.py` was built to keep them honest, and it measures the trainer's own step function. What it established:\
   *FLOPs per forward image, counted exactly by torch:* U-Net 66.9, DeepLabV3+ 73.6, SegFormer 50.6, ConvNeXt-B 208.9 GFLOPs. SegFormer is the *cheapest* in raw compute, so its larger constant is the least trustworthy number in the model; ConvNeXt-B is the dearest, at 2.84x the primary arm.\
   *ConvNeXt-B (E12--E13) is a cloud-only arm.* It runs on CUDA, but on the Mac it measured *164 s/iter* against DeepLabV3+'s 1.4 --- roughly a hundredfold penalty, an MPS kernel-path problem with ConvNeXt's depthwise convolutions and layer norm, not something a smaller batch fixes. The UPerNet-head variant cannot run on MPS at all. Local inference and export therefore cover the primary arm; the ConvNeXt arm is benchmarked in the cloud. This is why the head was chosen to match the primary arm rather than mmseg's usual UPerNet pairing.
-  *Checkpoints (measured):* best 93--102 MB (weights only), last 280--306 MB (with optimiser state). Core is about 17 GB of checkpoints, Full about 66 GB.\
+  *Checkpoints (measured):* best 93--102 MB for the primary arm (weights only), but 353 MB for ConvNeXt-B (89M parameters); last 280--306 MB (with optimiser state). Core is about 17 GB of checkpoints, Full about 66 GB.\
   *Data loading is not the bottleneck:* 3.7 ms per image for A2 with 8 workers (0.03 s per batch) against 1.4 s/iter of compute; evaluation adds only about 2% to a run, and the one-time startup (class weights) is 28 s.\
   *The MacBook is not a benchmark:* a fanless Air throttles -- SegFormer measured 10.5 and then 4.0 s/iter in two consecutive runs. CUDA numbers must be measured on the pod, not inferred from the Mac.
 ])
@@ -1167,6 +1167,38 @@ But the bias does *not* systematically shrink --- on the 9 shared folds the mean
 
 #ka[
   The two failures are decoupled. *Ranking* (R2, and the correlation behind it) is a capacity problem that a stronger backbone can fix. *Directional bias* is an error-asymmetry problem that a stronger backbone need not fix, and can worsen. This is exactly why bias must be reported beside R2 --- R2 is blind to the sign of the error.
+]
+
+== Finding 8 --- the in-domain oracle separates shift from intrinsic difficulty
+
+The LOCO result says severity fails on an unseen crop; it does not say whether the crop is *hard* or merely *unseen*. The in-domain oracle answers that: it trains on every crop (including the held-out one) and scores the same test images, so the oracle-vs-LOCO gap is the part of the failure caused by the crop being unseen. Because the oracle split's train/val are identical to the standard split's, the control needs no training --- it is the in-domain checkpoint re-scored on each crop's test portion (`scripts/12_oracle.py`, all 14 crops).
+
+#tbl(columns: (auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 4pt,
+  table.header([*Crop*], [*n*], [*in-domain R2*], [*LOCO R2*], [*gap*]),
+  [Apple],    [82],  [0.783],    [0.639],   [0.144],
+  [Banana],   [71],  [0.773],    [0.236],   [0.536],
+  [Citrus],   [82],  [0.446],    [0.402],   [0.044],
+  [Coffee],   [35],  [0.863],    [0.855],   [0.007],
+  [Corn],     [84],  [0.699],    [0.479],   [0.221],
+  [Cucumber], [76],  [0.299],    [0.336],   [-0.037],
+  [Garlic],   [31],  [0.136],    [-0.502],  [*0.638*],
+  [Grape],    [74],  [*-0.118*], [-0.481],  [0.363],
+  [Peach],    [59],  [0.781],    [0.603],   [0.178],
+  [Potato],   [27],  [0.817],    [0.733],   [0.084],
+  [Soybean],  [91],  [0.746],    [0.401],   [0.345],
+  [Tomato],   [125], [0.412],    [0.243],   [0.168],
+  [Wheat],    [192], [0.379],    [-0.339],  [*0.718*],
+  [Zucchini], [52],  [*-0.242*], [-0.940],  [*0.698*],
+)
+
+#ka[
+  Two crops are *intrinsically hard*: *Zucchini* (in-domain R2 -0.24) and *Grape* (-0.12) score at or below the "predict the crop mean" line even when the crop is in training. Their LOCO failure is not shift --- the severity signal itself is weak. *Garlic* (+0.14) and *Wheat* (+0.38) have positive in-domain ceilings and collapse only under LOCO: theirs is a genuine shift failure. The other ten crops are learnable in-domain and degrade gracefully.
+]
+
+This sharpens Finding 7. ConvNeXt's "rescue" of Zucchini (+0.002) and Grape (+0.114) merely reached a near-zero intrinsic ceiling --- capacity cannot create a signal that is not in the data. Its gains on Garlic (+0.228) and Wheat (+0.072) closed a real shift gap. The two failure modes are therefore distinct, and only one is fixable by a better backbone.
+
+#warn[
+  Grape is test-set-sensitive: its in-domain R2 is +0.25 on the in-domain baseline's train-eligible test subset but -0.12 on the full oracle test portion (n = 74). Report it with its n and a bootstrap CI rather than as a hard verdict.
 ]
 
 = Appendix A --- Glossary

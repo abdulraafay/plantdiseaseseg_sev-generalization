@@ -498,11 +498,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E4c_dlv3r50_oracle-Apple_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "in-domain upper bound (trains on the held-out crop)"
+      "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard",
+      "note": "in-domain upper bound, no training needed"
     },
     {
       "run_id": "E4c_dlv3r50_oracle-Tomato_A2_T1_s0",
@@ -516,11 +516,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E4c_dlv3r50_oracle-Tomato_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "in-domain upper bound (trains on the held-out crop)"
+      "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard",
+      "note": "in-domain upper bound, no training needed"
     },
     {
       "run_id": "E4c_dlv3r50_oracle-Wheat_A2_T1_s0",
@@ -534,11 +534,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E4c_dlv3r50_oracle-Wheat_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "in-domain upper bound (trains on the held-out crop)"
+      "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard",
+      "note": "in-domain upper bound, no training needed"
     },
     {
       "run_id": "E4c_dlv3r50_shuffled_A2_T1_s0",
@@ -3250,30 +3250,45 @@
     "per_tier": {
       "core": {
         "runs": 52,
-        "ready": 51,
-        "pending": 1,
-        "t4_hours": 306.0,
-        "h100_hours": 38.2,
-        "usd": 106.72
+        "ready": 48,
+        "pending": 4,
+        "t4_hours": 292.8,
+        "h100_hours": 36.6,
+        "usd": 102.11
       },
       "recommended": {
         "runs": 71,
-        "ready": 63,
-        "pending": 8,
-        "t4_hours": 375.6,
-        "h100_hours": 46.9,
-        "usd": 130.99
+        "ready": 60,
+        "pending": 11,
+        "t4_hours": 362.4,
+        "h100_hours": 45.3,
+        "usd": 126.39
       },
       "full": {
         "runs": 180,
-        "ready": 171,
-        "pending": 9,
-        "t4_hours": 890.0,
-        "h100_hours": 111.2,
-        "usd": 310.39
+        "ready": 168,
+        "pending": 12,
+        "t4_hours": 876.8,
+        "h100_hours": 109.6,
+        "usd": 305.78
       }
     },
     "pending": [
+      {
+        "run_id": "E4c_dlv3r50_oracle-Apple_A2_T1_s0",
+        "exp": "E4c",
+        "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard"
+      },
+      {
+        "run_id": "E4c_dlv3r50_oracle-Tomato_A2_T1_s0",
+        "exp": "E4c",
+        "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard"
+      },
+      {
+        "run_id": "E4c_dlv3r50_oracle-Wheat_A2_T1_s0",
+        "exp": "E4c",
+        "reason": "evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard"
+      },
       {
         "run_id": "E4c_dlv3r50_shuffled_A2_T1_s0",
         "exp": "E4c",

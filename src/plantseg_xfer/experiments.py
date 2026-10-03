@@ -240,9 +240,19 @@ def plan() -> list[RunSpec]:
             note="extension: does ConvNeXt rescue a negative-R2 fold?")
 
     # ---- E4c: controls ------------------------------------------------
+    # The oracle control is *evaluation-only*. The `oracle` split trains on every
+    # crop, so its train/val are identical to the `standard` split's -- an oracle
+    # training run would merely reproduce the in-domain baseline. The control is
+    # produced instead by re-scoring the in-domain checkpoint on each crop's
+    # oracle test set (scripts/12_oracle.py, all 14 crops). These entries are
+    # marked pending so run_matrix.sh never trains them; they stay in the plan so
+    # the control is visible rather than silently dropped.
     for crop in ORACLE_SUBSET:
         add("E4c", "core", "dlv3", "oracle", crop, "A2", "T1",
-            note="in-domain upper bound (trains on the held-out crop)")
+            status="pending",
+            reason="evaluation-only: re-score the in-domain checkpoint "
+                   "(scripts/12_oracle.py); oracle train/val == standard",
+            note="in-domain upper bound, no training needed")
     add("E4c", "core", "dlv3", "shuffled", None, "A2", "T1",
         status="pending",
         reason="requires a shuffled random split (needs a pre-registration amendment)",

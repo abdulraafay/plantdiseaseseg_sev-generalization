@@ -1,0 +1,19 @@
+{
+  "run_id": "E5_dlv3r50_loco-Apple_A0_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7953950832390538,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2643.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 586,
+    "foreground_dice": 0.7949203459513047,
+    "miou": 0.46758945786245976,
+    "macc": 0.6296781840279738,
+    "mae": 0.05996164445584138,
+    "r2": 0.7174491220037424
+  }
+}
