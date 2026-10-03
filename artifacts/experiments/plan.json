@@ -433,6 +433,60 @@
       "note": "does the paper's best architecture also generalise best?"
     },
     {
+      "run_id": "E13_cnxtb_loco-Wheat_A2_T1_s0",
+      "exp": "E13",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "tu-convnext_base",
+      "split_name": "loco",
+      "fold": "Wheat",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 12.5,
+      "config": "configs/generated/E13_cnxtb_loco-Wheat_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "extension: does ConvNeXt rescue a negative-R2 fold?"
+    },
+    {
+      "run_id": "E13_cnxtb_loco-Zucchini_A2_T1_s0",
+      "exp": "E13",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "tu-convnext_base",
+      "split_name": "loco",
+      "fold": "Zucchini",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 12.5,
+      "config": "configs/generated/E13_cnxtb_loco-Zucchini_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "extension: does ConvNeXt rescue a negative-R2 fold?"
+    },
+    {
+      "run_id": "E13_cnxtb_loco-Garlic_A2_T1_s0",
+      "exp": "E13",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "tu-convnext_base",
+      "split_name": "loco",
+      "fold": "Garlic",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 12.5,
+      "config": "configs/generated/E13_cnxtb_loco-Garlic_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "extension: does ConvNeXt rescue a negative-R2 fold?"
+    },
+    {
       "run_id": "E4c_dlv3r50_oracle-Apple_A2_T1_s0",
       "exp": "E4c",
       "tier": "core",
@@ -3195,28 +3249,28 @@
     },
     "per_tier": {
       "core": {
-        "runs": 49,
-        "ready": 48,
+        "runs": 52,
+        "ready": 51,
         "pending": 1,
-        "t4_hours": 268.5,
-        "h100_hours": 33.6,
-        "usd": 93.64
+        "t4_hours": 306.0,
+        "h100_hours": 38.2,
+        "usd": 106.72
       },
       "recommended": {
-        "runs": 68,
-        "ready": 60,
+        "runs": 71,
+        "ready": 63,
         "pending": 8,
-        "t4_hours": 338.1,
-        "h100_hours": 42.3,
-        "usd": 117.91
+        "t4_hours": 375.6,
+        "h100_hours": 46.9,
+        "usd": 130.99
       },
       "full": {
-        "runs": 177,
-        "ready": 168,
+        "runs": 180,
+        "ready": 171,
         "pending": 9,
-        "t4_hours": 852.5,
-        "h100_hours": 106.6,
-        "usd": 297.31
+        "t4_hours": 890.0,
+        "h100_hours": 111.2,
+        "usd": 310.39
       }
     },
     "pending": [

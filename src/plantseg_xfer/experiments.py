@@ -74,6 +74,13 @@ LOCO_FOLDS: list[str] = [
 # (augmentation, seeds, transformer) to keep those blocks affordable
 LOCO_SUBSET: list[str] = ["Apple", "Corn", "Grape", "Potato", "Soybean", "Tomato"]
 
+# E13 extension (added 2026-10-02, after the interim Grape result). LOCO_SUBSET
+# happens to contain only one of the four folds whose severity R² was NEGATIVE
+# on the primary backbone, so it cannot tell whether ConvNeXt *rescues* failures
+# or merely lifts folds that already worked. These three folds are the remaining
+# negative-R² folds. Same experiment, same recipe; only the held-out crop differs.
+E13_EXTRA: list[str] = ["Wheat", "Zucchini", "Garlic"]
+
 # 3 folds for the in-domain oracle control
 ORACLE_SUBSET: list[str] = ["Apple", "Tomato", "Wheat"]
 
@@ -227,6 +234,10 @@ def plan() -> list[RunSpec]:
     for crop in LOCO_SUBSET:
         add("E13", "core", "cnxt", "loco", crop, "A2", "T1",
             note="does the paper's best architecture also generalise best?")
+    # extension: the folds that failed on the primary backbone (see E13_EXTRA)
+    for crop in E13_EXTRA:
+        add("E13", "core", "cnxt", "loco", crop, "A2", "T1",
+            note="extension: does ConvNeXt rescue a negative-R2 fold?")
 
     # ---- E4c: controls ------------------------------------------------
     for crop in ORACLE_SUBSET:

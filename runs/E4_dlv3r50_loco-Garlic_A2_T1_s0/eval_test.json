@@ -1,0 +1,2137 @@
+{
+  "run_id": "E4_dlv3r50_loco-Garlic_A2_T1_s0",
+  "split": {
+    "name": "loco",
+    "fold": "Garlic"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 158,
+    "num_classes": 59,
+    "miou": 0.02297617412312584,
+    "mdice": 0.02423556571261614,
+    "macc": 0.3104072685934328,
+    "aacc": 0.8315616800815244,
+    "n_classes_present": 39,
+    "foreground_iou": 0.4274032628085266,
+    "foreground_dice": 0.5988542606629292,
+    "foreground_precision": 0.539628606180993,
+    "foreground_recall": 0.6726829817430535,
+    "mae": 0.07552245900600771,
+    "r2": -0.7051025033093834,
+    "bias": 0.02638775789285008,
+    "per_class": {
+      "iou": [
+        0.8960707908019079,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9451870627920295,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9312218057802985,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        36986083,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1768535,
+        2664134,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Garlic",
+          "n": 158,
+          "mae": 0.075522,
+          "mae_norm": 0.70568,
+          "mean_gt": 0.107021,
+          "mean_pred": 0.133409,
+          "bias": 0.026388
+        }
+      ],
+      "disease": [
+        {
+          "name": "garlic leaf blight",
+          "n": 78,
+          "mae": 0.071452,
+          "mae_norm": 0.826109,
+          "mean_gt": 0.086493,
+          "mean_pred": 0.087895,
+          "bias": 0.001403
+        },
+        {
+          "name": "garlic rust",
+          "n": 80,
+          "mae": 0.079491,
+          "mae_norm": 0.625736,
+          "mean_gt": 0.127036,
+          "mean_pred": 0.177784,
+          "bias": 0.050748
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.5978003761118152,
+      "lo": 0.5422476671015496,
+      "hi": 0.6464242221575535,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.025614564285761858,
+      "lo": 0.02318932017810225,
+      "hi": 0.02901903268672414,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.0757511636999589,
+      "lo": 0.06096663716473157,
+      "hi": 0.09203596899781046,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 0,
+      "n_eval": 78,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 1768535
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 0,
+      "n_eval": 80,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 2664134
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "garlic_leaf_blight_140.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.167576,
+      "pred_sev": 0.088924
+    },
+    {
+      "name": "garlic_leaf_blight_163.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.062473,
+      "pred_sev": 0.015217
+    },
+    {
+      "name": "garlic_leaf_blight_19.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.012413,
+      "pred_sev": 0.06321
+    },
+    {
+      "name": "garlic_leaf_blight_3.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.018452,
+      "pred_sev": 0.076115
+    },
+    {
+      "name": "garlic_leaf_blight_35.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.35091,
+      "pred_sev": 0.012833
+    },
+    {
+      "name": "garlic_leaf_blight_38.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.185726,
+      "pred_sev": 0.147995
+    },
+    {
+      "name": "garlic_leaf_blight_46.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.038158,
+      "pred_sev": 0.013241
+    },
+    {
+      "name": "garlic_leaf_blight_55.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.048317,
+      "pred_sev": 0.012897
+    },
+    {
+      "name": "garlic_leaf_blight_58.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.075661,
+      "pred_sev": 0.018158
+    },
+    {
+      "name": "garlic_leaf_blight_google_0004.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.048393,
+      "pred_sev": 0.034256
+    },
+    {
+      "name": "garlic_leaf_blight_google_0103.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.062511,
+      "pred_sev": 0.003391
+    },
+    {
+      "name": "garlic_leaf_blight_google_0210.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.069149,
+      "pred_sev": 0.012299
+    },
+    {
+      "name": "garlic_leaf_blight_google_0295.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.06591,
+      "pred_sev": 0.005836
+    },
+    {
+      "name": "garlic_rust_159.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.233768,
+      "pred_sev": 0.501633
+    },
+    {
+      "name": "garlic_rust_18.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.149269,
+      "pred_sev": 0.408287
+    },
+    {
+      "name": "garlic_rust_184.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.120918,
+      "pred_sev": 0.299816
+    },
+    {
+      "name": "garlic_rust_185.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.146145,
+      "pred_sev": 0.231533
+    },
+    {
+      "name": "garlic_rust_20.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.420673,
+      "pred_sev": 0.573868
+    },
+    {
+      "name": "garlic_rust_261.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.047684,
+      "pred_sev": 0.091793
+    },
+    {
+      "name": "garlic_rust_29.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.121555,
+      "pred_sev": 0.293427
+    },
+    {
+      "name": "garlic_rust_30.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.017414,
+      "pred_sev": 0.037861
+    },
+    {
+      "name": "garlic_rust_43.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.115364,
+      "pred_sev": 0.08477
+    },
+    {
+      "name": "garlic_rust_56.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.056034,
+      "pred_sev": 0.04604
+    },
+    {
+      "name": "garlic_rust_69.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.038982,
+      "pred_sev": 0.080128
+    },
+    {
+      "name": "garlic_rust_80.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.001568,
+      "pred_sev": 0.083584
+    },
+    {
+      "name": "garlic_rust_83.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.122093,
+      "pred_sev": 0.10405
+    },
+    {
+      "name": "garlic_rust_89.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.066452,
+      "pred_sev": 0.290745
+    },
+    {
+      "name": "garlic_rust_98.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.060364,
+      "pred_sev": 0.196064
+    },
+    {
+      "name": "garlic_rust_google_0015.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.275333,
+      "pred_sev": 0.314938
+    },
+    {
+      "name": "garlic_rust_google_0049.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.244553,
+      "pred_sev": 0.288704
+    },
+    {
+      "name": "garlic_rust_google_0318.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.293266,
+      "pred_sev": 0.091671
+    },
+    {
+      "name": "garlic_leaf_blight_1.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.045013,
+      "pred_sev": 0.015862
+    },
+    {
+      "name": "garlic_leaf_blight_10.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.041676,
+      "pred_sev": 0.049366
+    },
+    {
+      "name": "garlic_leaf_blight_101.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.083675,
+      "pred_sev": 0.024174
+    },
+    {
+      "name": "garlic_leaf_blight_103.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.138382,
+      "pred_sev": 0.120564
+    },
+    {
+      "name": "garlic_leaf_blight_11.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.044247,
+      "pred_sev": 0.078281
+    },
+    {
+      "name": "garlic_leaf_blight_119.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.030762,
+      "pred_sev": 0.007992
+    },
+    {
+      "name": "garlic_leaf_blight_134.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.073124,
+      "pred_sev": 0.151066
+    },
+    {
+      "name": "garlic_leaf_blight_136.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.140221,
+      "pred_sev": 0.142292
+    },
+    {
+      "name": "garlic_leaf_blight_138.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.050182,
+      "pred_sev": 0.024273
+    },
+    {
+      "name": "garlic_leaf_blight_14.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.010281,
+      "pred_sev": 0.039108
+    },
+    {
+      "name": "garlic_leaf_blight_143.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.291035,
+      "pred_sev": 0.200325
+    },
+    {
+      "name": "garlic_leaf_blight_145.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.165287,
+      "pred_sev": 0.091599
+    },
+    {
+      "name": "garlic_leaf_blight_146.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.072033,
+      "pred_sev": 0.077248
+    },
+    {
+      "name": "garlic_leaf_blight_162.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.067944,
+      "pred_sev": 0.048748
+    },
+    {
+      "name": "garlic_leaf_blight_2.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.036652,
+      "pred_sev": 0.004017
+    },
+    {
+      "name": "garlic_leaf_blight_20.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.096458,
+      "pred_sev": 0.01326
+    },
+    {
+      "name": "garlic_leaf_blight_21.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.056446,
+      "pred_sev": 0.005375
+    },
+    {
+      "name": "garlic_leaf_blight_22.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.059155,
+      "pred_sev": 2.3e-05
+    },
+    {
+      "name": "garlic_leaf_blight_23.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.099064,
+      "pred_sev": 0.052067
+    },
+    {
+      "name": "garlic_leaf_blight_24.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.040264,
+      "pred_sev": 0.900944
+    },
+    {
+      "name": "garlic_leaf_blight_29.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.106308,
+      "pred_sev": 0.114193
+    },
+    {
+      "name": "garlic_leaf_blight_4.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.034748,
+      "pred_sev": 0.477711
+    },
+    {
+      "name": "garlic_leaf_blight_40.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.062675,
+      "pred_sev": 0.008106
+    },
+    {
+      "name": "garlic_leaf_blight_42.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.026798,
+      "pred_sev": 0.00106
+    },
+    {
+      "name": "garlic_leaf_blight_43.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.191704,
+      "pred_sev": 0.177917
+    },
+    {
+      "name": "garlic_leaf_blight_44.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.173138,
+      "pred_sev": 0.118984
+    },
+    {
+      "name": "garlic_leaf_blight_47.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.076588,
+      "pred_sev": 0.000134
+    },
+    {
+      "name": "garlic_leaf_blight_5.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.05109,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "garlic_leaf_blight_54.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.135635,
+      "pred_sev": 0.025829
+    },
+    {
+      "name": "garlic_leaf_blight_57.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.01577,
+      "pred_sev": 0.005085
+    },
+    {
+      "name": "garlic_leaf_blight_59.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.007107,
+      "pred_sev": 0.001991
+    },
+    {
+      "name": "garlic_leaf_blight_6.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.038807,
+      "pred_sev": 0.011543
+    },
+    {
+      "name": "garlic_leaf_blight_64.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.02652,
+      "pred_sev": 0.185322
+    },
+    {
+      "name": "garlic_leaf_blight_70.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.042717,
+      "pred_sev": 0.014374
+    },
+    {
+      "name": "garlic_leaf_blight_73.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.040741,
+      "pred_sev": 0.02282
+    },
+    {
+      "name": "garlic_leaf_blight_74.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.036217,
+      "pred_sev": 0.039463
+    },
+    {
+      "name": "garlic_leaf_blight_76.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.069626,
+      "pred_sev": 0.092953
+    },
+    {
+      "name": "garlic_leaf_blight_8.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.149441,
+      "pred_sev": 0.038704
+    },
+    {
+      "name": "garlic_leaf_blight_82.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.092712,
+      "pred_sev": 0.079273
+    },
+    {
+      "name": "garlic_leaf_blight_9.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.050781,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "garlic_leaf_blight_92.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.076317,
+      "pred_sev": 0.017113
+    },
+    {
+      "name": "garlic_leaf_blight_google_0002.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.140865,
+      "pred_sev": 0.074608
+    },
+    {
+      "name": "garlic_leaf_blight_google_0006.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.009151,
+      "pred_sev": 0.066372
+    },
+    {
+      "name": "garlic_leaf_blight_google_0009.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.039406,
+      "pred_sev": 0.056435
+    },
+    {
+      "name": "garlic_leaf_blight_google_0011.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.008724,
+      "pred_sev": 0.015705
+    },
+    {
+      "name": "garlic_leaf_blight_google_0013.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.126614,
+      "pred_sev": 0.308655
+    },
+    {
+      "name": "garlic_leaf_blight_google_0018.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.146534,
+      "pred_sev": 0.030369
+    },
+    {
+      "name": "garlic_leaf_blight_google_0027.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.040668,
+      "pred_sev": 0.010696
+    },
+    {
+      "name": "garlic_leaf_blight_google_0032.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.181747,
+      "pred_sev": 0.319893
+    },
+    {
+      "name": "garlic_leaf_blight_google_0052.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.050941,
+      "pred_sev": 0.038006
+    },
+    {
+      "name": "garlic_leaf_blight_google_0061.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.034653,
+      "pred_sev": 0.350803
+    },
+    {
+      "name": "garlic_leaf_blight_google_0080.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.43763,
+      "pred_sev": 0.326134
+    },
+    {
+      "name": "garlic_leaf_blight_google_0114.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.041046,
+      "pred_sev": 0.188362
+    },
+    {
+      "name": "garlic_leaf_blight_google_0132.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.077831,
+      "pred_sev": 0.031013
+    },
+    {
+      "name": "garlic_leaf_blight_google_0153.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.114956,
+      "pred_sev": 0.208172
+    },
+    {
+      "name": "garlic_leaf_blight_google_0161.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.02042,
+      "pred_sev": 0.091064
+    },
+    {
+      "name": "garlic_leaf_blight_google_0198.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.026489,
+      "pred_sev": 0.008644
+    },
+    {
+      "name": "garlic_rust_1.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.044479,
+      "pred_sev": 0.051746
+    },
+    {
+      "name": "garlic_rust_10.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.055069,
+      "pred_sev": 0.055878
+    },
+    {
+      "name": "garlic_rust_100.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.019806,
+      "pred_sev": 0.054207
+    },
+    {
+      "name": "garlic_rust_102.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.003628,
+      "pred_sev": 0.001129
+    },
+    {
+      "name": "garlic_rust_103.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.131367,
+      "pred_sev": 0.157173
+    },
+    {
+      "name": "garlic_rust_13.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.122017,
+      "pred_sev": 0.319523
+    },
+    {
+      "name": "garlic_rust_14.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.033184,
+      "pred_sev": 0.039825
+    },
+    {
+      "name": "garlic_rust_158.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.035839,
+      "pred_sev": 0.028706
+    },
+    {
+      "name": "garlic_rust_178.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.079926,
+      "pred_sev": 0.044582
+    },
+    {
+      "name": "garlic_rust_180.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.027603,
+      "pred_sev": 0.025364
+    },
+    {
+      "name": "garlic_rust_189.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.311474,
+      "pred_sev": 0.360558
+    },
+    {
+      "name": "garlic_rust_195.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.139492,
+      "pred_sev": 0.080334
+    },
+    {
+      "name": "garlic_rust_2.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.214043,
+      "pred_sev": 0.46167
+    },
+    {
+      "name": "garlic_rust_201.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.113117,
+      "pred_sev": 0.258163
+    },
+    {
+      "name": "garlic_rust_205.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.163193,
+      "pred_sev": 0.047348
+    },
+    {
+      "name": "garlic_rust_207.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.188992,
+      "pred_sev": 0.230145
+    },
+    {
+      "name": "garlic_rust_21.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.114758,
+      "pred_sev": 0.274883
+    },
+    {
+      "name": "garlic_rust_224.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.146755,
+      "pred_sev": 0.248188
+    },
+    {
+      "name": "garlic_rust_234.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.113052,
+      "pred_sev": 0.168312
+    },
+    {
+      "name": "garlic_rust_246.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.264782,
+      "pred_sev": 0.442825
+    },
+    {
+      "name": "garlic_rust_28.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.269001,
+      "pred_sev": 0.446758
+    },
+    {
+      "name": "garlic_rust_294.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.343601,
+      "pred_sev": 0.389545
+    },
+    {
+      "name": "garlic_rust_31.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.219173,
+      "pred_sev": 0.261894
+    },
+    {
+      "name": "garlic_rust_312.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.06332,
+      "pred_sev": 0.220028
+    },
+    {
+      "name": "garlic_rust_330.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.210915,
+      "pred_sev": 0.109657
+    },
+    {
+      "name": "garlic_rust_335.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.089172,
+      "pred_sev": 0.082912
+    },
+    {
+      "name": "garlic_rust_34.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.08567,
+      "pred_sev": 0.119106
+    },
+    {
+      "name": "garlic_rust_35.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.270451,
+      "pred_sev": 0.449795
+    },
+    {
+      "name": "garlic_rust_38.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.238888,
+      "pred_sev": 0.162273
+    },
+    {
+      "name": "garlic_rust_4.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.039036,
+      "pred_sev": 0.095314
+    },
+    {
+      "name": "garlic_rust_40.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.06366,
+      "pred_sev": 0.16412
+    },
+    {
+      "name": "garlic_rust_42.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.486229,
+      "pred_sev": 0.629601
+    },
+    {
+      "name": "garlic_rust_48.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.210049,
+      "pred_sev": 0.166473
+    },
+    {
+      "name": "garlic_rust_5.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.035728,
+      "pred_sev": 0.026134
+    },
+    {
+      "name": "garlic_rust_50.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.026241,
+      "pred_sev": 0.014263
+    },
+    {
+      "name": "garlic_rust_51.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.035934,
+      "pred_sev": 0.030811
+    },
+    {
+      "name": "garlic_rust_58.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.123241,
+      "pred_sev": 0.145851
+    },
+    {
+      "name": "garlic_rust_60.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.015583,
+      "pred_sev": 0.016438
+    },
+    {
+      "name": "garlic_rust_63.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.068542,
+      "pred_sev": 0.050659
+    },
+    {
+      "name": "garlic_rust_65.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.011127,
+      "pred_sev": 0.013405
+    },
+    {
+      "name": "garlic_rust_66.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.026344,
+      "pred_sev": 0.108639
+    },
+    {
+      "name": "garlic_rust_72.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.241936,
+      "pred_sev": 0.2104
+    },
+    {
+      "name": "garlic_rust_74.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.184551,
+      "pred_sev": 0.275826
+    },
+    {
+      "name": "garlic_rust_76.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.12085,
+      "pred_sev": 0.154068
+    },
+    {
+      "name": "garlic_rust_94.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.07996,
+      "pred_sev": 0.013096
+    },
+    {
+      "name": "garlic_rust_97.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.175968,
+      "pred_sev": 0.107552
+    },
+    {
+      "name": "garlic_rust_google_0001.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.05389,
+      "pred_sev": 0.126862
+    },
+    {
+      "name": "garlic_rust_google_0025.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.050411,
+      "pred_sev": 0.062206
+    },
+    {
+      "name": "garlic_rust_google_0088.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.018181,
+      "pred_sev": 0.022469
+    },
+    {
+      "name": "garlic_rust_google_0090.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.107342,
+      "pred_sev": 0.260227
+    },
+    {
+      "name": "garlic_rust_google_0094.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.335938,
+      "pred_sev": 0.352116
+    },
+    {
+      "name": "garlic_rust_google_0189.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.129826,
+      "pred_sev": 0.172302
+    },
+    {
+      "name": "garlic_rust_google_0216.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.31356,
+      "pred_sev": 0.573334
+    },
+    {
+      "name": "garlic_leaf_blight_27.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.054367,
+      "pred_sev": 0.011662
+    },
+    {
+      "name": "garlic_leaf_blight_30.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.075462,
+      "pred_sev": 0.035851
+    },
+    {
+      "name": "garlic_leaf_blight_7.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.112309,
+      "pred_sev": 0.029751
+    },
+    {
+      "name": "garlic_leaf_blight_google_0007.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.325497,
+      "pred_sev": 0.344921
+    },
+    {
+      "name": "garlic_leaf_blight_google_0040.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.091057,
+      "pred_sev": 0.109993
+    },
+    {
+      "name": "garlic_leaf_blight_google_0065.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.146091,
+      "pred_sev": 0.137836
+    },
+    {
+      "name": "garlic_leaf_blight_google_0222.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.069008,
+      "pred_sev": 0.042297
+    },
+    {
+      "name": "garlic_leaf_blight_google_0315.jpg",
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "gt_sev": 0.021969,
+      "pred_sev": 0.035069
+    },
+    {
+      "name": "garlic_rust_153.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.023891,
+      "pred_sev": 0.016762
+    },
+    {
+      "name": "garlic_rust_156.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.255245,
+      "pred_sev": 0.106068
+    },
+    {
+      "name": "garlic_rust_187.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.042316,
+      "pred_sev": 0.035465
+    },
+    {
+      "name": "garlic_rust_71.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.072174,
+      "pred_sev": 0.023018
+    },
+    {
+      "name": "garlic_rust_73.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.030167,
+      "pred_sev": 0.388485
+    },
+    {
+      "name": "garlic_rust_88.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.008545,
+      "pred_sev": 0.001331
+    },
+    {
+      "name": "garlic_rust_9.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.058361,
+      "pred_sev": 0.050777
+    },
+    {
+      "name": "garlic_rust_91.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.054867,
+      "pred_sev": 0.053818
+    },
+    {
+      "name": "garlic_rust_google_0003.jpg",
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "gt_sev": 0.018967,
+      "pred_sev": 0.143391
+    }
+  ]
+}

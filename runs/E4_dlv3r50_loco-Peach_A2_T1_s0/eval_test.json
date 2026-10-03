@@ -1,0 +1,3011 @@
+{
+  "run_id": "E4_dlv3r50_loco-Peach_A2_T1_s0",
+  "split": {
+    "name": "loco",
+    "fold": "Peach"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 18000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 279,
+    "num_classes": 59,
+    "miou": 0.015334637263538198,
+    "mdice": 0.016232205496799653,
+    "macc": 0.24315140115026257,
+    "aacc": 0.7970131153182255,
+    "n_classes_present": 58,
+    "foreground_iou": 0.5205497698028296,
+    "foreground_dice": 0.6846862630091084,
+    "foreground_precision": 0.834742418692431,
+    "foreground_recall": 0.5803589506534287,
+    "mae": 0.0778866702937738,
+    "r2": 0.4025908571698863,
+    "bias": -0.05867079594656558,
+    "per_class": {
+      "iou": [
+        0.8894089612852155,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9414679188143799,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9726056046010503,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        59057299,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5237428,
+        5078255,
+        2695418,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Peach",
+          "n": 279,
+          "mae": 0.077887,
+          "mae_norm": 0.404555,
+          "mean_gt": 0.192524,
+          "mean_pred": 0.133854,
+          "bias": -0.058671
+        }
+      ],
+      "disease": [
+        {
+          "name": "peach anthracnose",
+          "n": 10,
+          "mae": 0.066187,
+          "mae_norm": 0.313655,
+          "mean_gt": 0.211017,
+          "mean_pred": 0.207202,
+          "bias": -0.003815
+        },
+        {
+          "name": "peach brown rot",
+          "n": 90,
+          "mae": 0.049931,
+          "mae_norm": 0.224925,
+          "mean_gt": 0.221991,
+          "mean_pred": 0.202482,
+          "bias": -0.019509
+        },
+        {
+          "name": "peach leaf curl",
+          "n": 121,
+          "mae": 0.104236,
+          "mae_norm": 0.651073,
+          "mean_gt": 0.160099,
+          "mean_pred": 0.060499,
+          "bias": -0.0996
+        },
+        {
+          "name": "peach rust",
+          "n": 5,
+          "mae": 0.183931,
+          "mae_norm": 0.466664,
+          "mean_gt": 0.39414,
+          "mean_pred": 0.210209,
+          "bias": -0.183931
+        },
+        {
+          "name": "peach scab",
+          "n": 53,
+          "mae": 0.057405,
+          "mae_norm": 0.295894,
+          "mean_gt": 0.194004,
+          "mean_pred": 0.16374,
+          "bias": -0.030263
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6847561109713822,
+      "lo": 0.6490396355730736,
+      "hi": 0.7171006767734895,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.015754907893105723,
+      "lo": 0.015211405665912182,
+      "hi": 0.016467928222903796,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.07790017582609661,
+      "lo": 0.06768001946069861,
+      "hi": 0.0877138551418072,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 0,
+      "n_eval": 90,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 5237428
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 0,
+      "n_eval": 121,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 5078255
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 0,
+      "n_eval": 53,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 2695418
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "peach_anthracnose_Bing_0002.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.10532,
+      "pred_sev": 0.089008
+    },
+    {
+      "name": "peach_anthracnose_Bing_0013.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.189022,
+      "pred_sev": 0.392948
+    },
+    {
+      "name": "peach_brown_rot_Bing_0000.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.312359,
+      "pred_sev": 0.245384
+    },
+    {
+      "name": "peach_brown_rot_Bing_0009.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.091282,
+      "pred_sev": 0.048035
+    },
+    {
+      "name": "peach_brown_rot_Bing_0011.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.253643,
+      "pred_sev": 0.224869
+    },
+    {
+      "name": "peach_brown_rot_Bing_0040.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.373867,
+      "pred_sev": 0.294815
+    },
+    {
+      "name": "peach_brown_rot_Bing_0067.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.802299,
+      "pred_sev": 0.792511
+    },
+    {
+      "name": "peach_brown_rot_Bing_0092.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.163307,
+      "pred_sev": 0.169868
+    },
+    {
+      "name": "peach_brown_rot_Bing_0098.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.293312,
+      "pred_sev": 0.334003
+    },
+    {
+      "name": "peach_brown_rot_Bing_0114.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.235558,
+      "pred_sev": 0.245342
+    },
+    {
+      "name": "peach_brown_rot_Bing_0124.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.076141,
+      "pred_sev": 0.068317
+    },
+    {
+      "name": "peach_brown_rot_Bing_0141.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.29319,
+      "pred_sev": 0.272648
+    },
+    {
+      "name": "peach_brown_rot_Bing_0155.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.172813,
+      "pred_sev": 0.122425
+    },
+    {
+      "name": "peach_brown_rot_Bing_0185.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.334187,
+      "pred_sev": 0.434322
+    },
+    {
+      "name": "peach_brown_rot_Bing_0191.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.157131,
+      "pred_sev": 0.165157
+    },
+    {
+      "name": "peach_brown_rot_Bing_0201.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.284863,
+      "pred_sev": 0.174259
+    },
+    {
+      "name": "peach_brown_rot_Bing_0206.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.163288,
+      "pred_sev": 0.140068
+    },
+    {
+      "name": "peach_brown_rot_Bing_0216.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.029919,
+      "pred_sev": 0.05653
+    },
+    {
+      "name": "peach_brown_rot_Bing_0269.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.118912,
+      "pred_sev": 0.137367
+    },
+    {
+      "name": "peach_brown_rot_Google_0249.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.133171,
+      "pred_sev": 0.134754
+    },
+    {
+      "name": "peach_brown_rot_Google_0268.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.058105,
+      "pred_sev": 0.044621
+    },
+    {
+      "name": "peach_leaf_curl_2.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.069031,
+      "pred_sev": 0.010021
+    },
+    {
+      "name": "peach_leaf_curl_34.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.040588,
+      "pred_sev": 0.020615
+    },
+    {
+      "name": "peach_leaf_curl_35.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.232826,
+      "pred_sev": 0.211575
+    },
+    {
+      "name": "peach_leaf_curl_48.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.06728,
+      "pred_sev": 0.007076
+    },
+    {
+      "name": "peach_leaf_curl_49.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.106472,
+      "pred_sev": 0.071671
+    },
+    {
+      "name": "peach_leaf_curl_6.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.06551,
+      "pred_sev": 0.034855
+    },
+    {
+      "name": "peach_leaf_curl_google_0011.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.055588,
+      "pred_sev": 0.032085
+    },
+    {
+      "name": "peach_leaf_curl_google_0020.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.100533,
+      "pred_sev": 0.018604
+    },
+    {
+      "name": "peach_leaf_curl_google_0035.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.169472,
+      "pred_sev": 0.029633
+    },
+    {
+      "name": "peach_leaf_curl_google_0063.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.243126,
+      "pred_sev": 0.057411
+    },
+    {
+      "name": "peach_leaf_curl_google_0064.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.185493,
+      "pred_sev": 0.090706
+    },
+    {
+      "name": "peach_leaf_curl_google_0069.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.044819,
+      "pred_sev": 0.022884
+    },
+    {
+      "name": "peach_leaf_curl_google_0071.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.082211,
+      "pred_sev": 0.011433
+    },
+    {
+      "name": "peach_leaf_curl_google_0074.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.07082,
+      "pred_sev": 0.023125
+    },
+    {
+      "name": "peach_leaf_curl_google_0085.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.059929,
+      "pred_sev": 0.028046
+    },
+    {
+      "name": "peach_leaf_curl_google_0093.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.119812,
+      "pred_sev": 0.081841
+    },
+    {
+      "name": "peach_leaf_curl_google_0099.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.109779,
+      "pred_sev": 0.026638
+    },
+    {
+      "name": "peach_leaf_curl_google_0112.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.105408,
+      "pred_sev": 0.033733
+    },
+    {
+      "name": "peach_leaf_curl_google_0149.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.211926,
+      "pred_sev": 0.112282
+    },
+    {
+      "name": "peach_leaf_curl_google_0164.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.040489,
+      "pred_sev": 0.00732
+    },
+    {
+      "name": "peach_leaf_curl_google_0173.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.268143,
+      "pred_sev": 0.154858
+    },
+    {
+      "name": "peach_leaf_curl_google_0181.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.075996,
+      "pred_sev": 0.021515
+    },
+    {
+      "name": "peach_leaf_curl_google_0198.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.168262,
+      "pred_sev": 0.056141
+    },
+    {
+      "name": "peach_leaf_curl_google_0199.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.012714,
+      "pred_sev": 0.020424
+    },
+    {
+      "name": "peach_leaf_curl_google_0207.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.439137,
+      "pred_sev": 0.131165
+    },
+    {
+      "name": "peach_leaf_curl_google_0252.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.27618,
+      "pred_sev": 0.051537
+    },
+    {
+      "name": "peach_leaf_curl_google_0269.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.094902,
+      "pred_sev": 0.071693
+    },
+    {
+      "name": "peach_rust_Bing_0001.jpg",
+      "plant": "Peach",
+      "disease": "peach rust",
+      "gt_sev": 0.449039,
+      "pred_sev": 0.367939
+    },
+    {
+      "name": "peach_scab_Bing_0007.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.100643,
+      "pred_sev": 0.215179
+    },
+    {
+      "name": "peach_scab_Bing_0038.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.051197,
+      "pred_sev": 0.04781
+    },
+    {
+      "name": "peach_scab_Bing_0046.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.38765,
+      "pred_sev": 0.315502
+    },
+    {
+      "name": "peach_scab_Bing_0054.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.133137,
+      "pred_sev": 0.065453
+    },
+    {
+      "name": "peach_scab_Bing_0070.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.240078,
+      "pred_sev": 0.093048
+    },
+    {
+      "name": "peach_scab_Bing_0083.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.247902,
+      "pred_sev": 0.225914
+    },
+    {
+      "name": "peach_scab_Bing_0086.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.039127,
+      "pred_sev": 0.03656
+    },
+    {
+      "name": "peach_scab_Bing_0110.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.263275,
+      "pred_sev": 0.152519
+    },
+    {
+      "name": "peach_scab_Bing_0136.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.028496,
+      "pred_sev": 0.00034
+    },
+    {
+      "name": "peach_scab_Bing_0176.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.054657,
+      "pred_sev": 0.065022
+    },
+    {
+      "name": "peach_anthracnose_Bing_0001.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.024635,
+      "pred_sev": 0.021595
+    },
+    {
+      "name": "peach_anthracnose_Bing_0011.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.072525,
+      "pred_sev": 0.180454
+    },
+    {
+      "name": "peach_anthracnose_Bing_0027.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.070545,
+      "pred_sev": 0.051781
+    },
+    {
+      "name": "peach_anthracnose_Bing_0113.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.214901,
+      "pred_sev": 0.138023
+    },
+    {
+      "name": "peach_anthracnose_Google_0001.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.022354,
+      "pred_sev": 0.020264
+    },
+    {
+      "name": "peach_anthracnose_Google_0016.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.788506,
+      "pred_sev": 0.609173
+    },
+    {
+      "name": "peach_brown_rot_Bing_0001.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.051964,
+      "pred_sev": 0.066704
+    },
+    {
+      "name": "peach_brown_rot_Bing_0003.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.038277,
+      "pred_sev": 0.019146
+    },
+    {
+      "name": "peach_brown_rot_Bing_0004.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.376202,
+      "pred_sev": 0.304909
+    },
+    {
+      "name": "peach_brown_rot_Bing_0006.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.178772,
+      "pred_sev": 0.169685
+    },
+    {
+      "name": "peach_brown_rot_Bing_0016.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.398201,
+      "pred_sev": 0.266903
+    },
+    {
+      "name": "peach_brown_rot_Bing_0023.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.300507,
+      "pred_sev": 0.300343
+    },
+    {
+      "name": "peach_brown_rot_Bing_0026.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.228931,
+      "pred_sev": 0.186237
+    },
+    {
+      "name": "peach_brown_rot_Bing_0028.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.171459,
+      "pred_sev": 0.187885
+    },
+    {
+      "name": "peach_brown_rot_Bing_0029.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.239967,
+      "pred_sev": 0.266315
+    },
+    {
+      "name": "peach_brown_rot_Bing_0031.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.194836,
+      "pred_sev": 0.218777
+    },
+    {
+      "name": "peach_brown_rot_Bing_0032.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.225204,
+      "pred_sev": 0.231369
+    },
+    {
+      "name": "peach_brown_rot_Bing_0033.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.409451,
+      "pred_sev": 0.185371
+    },
+    {
+      "name": "peach_brown_rot_Bing_0038.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.066196,
+      "pred_sev": 0.056667
+    },
+    {
+      "name": "peach_brown_rot_Bing_0045.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.320671,
+      "pred_sev": 0.282661
+    },
+    {
+      "name": "peach_brown_rot_Bing_0052.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.231709,
+      "pred_sev": 0.251617
+    },
+    {
+      "name": "peach_brown_rot_Bing_0055.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.045586,
+      "pred_sev": 0.041817
+    },
+    {
+      "name": "peach_brown_rot_Bing_0056.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.271221,
+      "pred_sev": 0.140301
+    },
+    {
+      "name": "peach_brown_rot_Bing_0068.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.333405,
+      "pred_sev": 0.338367
+    },
+    {
+      "name": "peach_brown_rot_Bing_0070.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.050259,
+      "pred_sev": 0.044785
+    },
+    {
+      "name": "peach_brown_rot_Bing_0073.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.124367,
+      "pred_sev": 0.163338
+    },
+    {
+      "name": "peach_brown_rot_Bing_0077.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.124798,
+      "pred_sev": 0.019104
+    },
+    {
+      "name": "peach_brown_rot_Bing_0083.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.141502,
+      "pred_sev": 0.250942
+    },
+    {
+      "name": "peach_brown_rot_Bing_0090.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.163403,
+      "pred_sev": 0.198219
+    },
+    {
+      "name": "peach_brown_rot_Bing_0104.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.094826,
+      "pred_sev": 0.122726
+    },
+    {
+      "name": "peach_brown_rot_Bing_0107.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.808517,
+      "pred_sev": 0.613846
+    },
+    {
+      "name": "peach_brown_rot_Bing_0108.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.425739,
+      "pred_sev": 0.312778
+    },
+    {
+      "name": "peach_brown_rot_Bing_0109.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.172813,
+      "pred_sev": 0.156517
+    },
+    {
+      "name": "peach_brown_rot_Bing_0116.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.06654,
+      "pred_sev": 0.106499
+    },
+    {
+      "name": "peach_brown_rot_Bing_0128.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.167961,
+      "pred_sev": 0.194881
+    },
+    {
+      "name": "peach_brown_rot_Bing_0129.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.274769,
+      "pred_sev": 0.115753
+    },
+    {
+      "name": "peach_brown_rot_Bing_0134.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.24202,
+      "pred_sev": 0.236855
+    },
+    {
+      "name": "peach_brown_rot_Bing_0136.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.349155,
+      "pred_sev": 0.37849
+    },
+    {
+      "name": "peach_brown_rot_Bing_0147.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.014439,
+      "pred_sev": 0.035805
+    },
+    {
+      "name": "peach_brown_rot_Bing_0166.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.143131,
+      "pred_sev": 0.097836
+    },
+    {
+      "name": "peach_brown_rot_Bing_0169.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.093781,
+      "pred_sev": 0.087841
+    },
+    {
+      "name": "peach_brown_rot_Bing_0175.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.303738,
+      "pred_sev": 0.254879
+    },
+    {
+      "name": "peach_brown_rot_Bing_0196.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.418823,
+      "pred_sev": 0.42318
+    },
+    {
+      "name": "peach_brown_rot_Bing_0197.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.142437,
+      "pred_sev": 0.111893
+    },
+    {
+      "name": "peach_brown_rot_Bing_0203.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.292702,
+      "pred_sev": 0.244297
+    },
+    {
+      "name": "peach_brown_rot_Bing_0204.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.036648,
+      "pred_sev": 0.12273
+    },
+    {
+      "name": "peach_brown_rot_Bing_0210.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.19149,
+      "pred_sev": 0.269287
+    },
+    {
+      "name": "peach_brown_rot_Bing_0212.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.050179,
+      "pred_sev": 0.021072
+    },
+    {
+      "name": "peach_brown_rot_Bing_0213.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.538567,
+      "pred_sev": 0.593533
+    },
+    {
+      "name": "peach_brown_rot_Bing_0215.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.091888,
+      "pred_sev": 0.0256
+    },
+    {
+      "name": "peach_brown_rot_Bing_0232.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.212017,
+      "pred_sev": 0.14793
+    },
+    {
+      "name": "peach_brown_rot_Bing_0237.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.409176,
+      "pred_sev": 0.42012
+    },
+    {
+      "name": "peach_brown_rot_Bing_0246.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.244686,
+      "pred_sev": 0.258839
+    },
+    {
+      "name": "peach_brown_rot_Bing_0247.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.232098,
+      "pred_sev": 0.240734
+    },
+    {
+      "name": "peach_brown_rot_Bing_0248.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.165951,
+      "pred_sev": 0.146233
+    },
+    {
+      "name": "peach_brown_rot_Bing_0255.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.702713,
+      "pred_sev": 0.265003
+    },
+    {
+      "name": "peach_brown_rot_Bing_0256.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.171989,
+      "pred_sev": 0.28923
+    },
+    {
+      "name": "peach_brown_rot_Bing_0266.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.178116,
+      "pred_sev": 0.166279
+    },
+    {
+      "name": "peach_brown_rot_Bing_0267.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.043892,
+      "pred_sev": 0.036987
+    },
+    {
+      "name": "peach_brown_rot_Bing_0287.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.166145,
+      "pred_sev": 0.178505
+    },
+    {
+      "name": "peach_brown_rot_Bing_0319.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.624439,
+      "pred_sev": 0.600971
+    },
+    {
+      "name": "peach_brown_rot_Bing_0341.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.379906,
+      "pred_sev": 0.28307
+    },
+    {
+      "name": "peach_brown_rot_Google_0018.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.090347,
+      "pred_sev": 0.135624
+    },
+    {
+      "name": "peach_brown_rot_Google_0103.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.04422,
+      "pred_sev": 0.049477
+    },
+    {
+      "name": "peach_brown_rot_Google_0161.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.2635,
+      "pred_sev": 0.278557
+    },
+    {
+      "name": "peach_brown_rot_Google_0235.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.334324,
+      "pred_sev": 0.148956
+    },
+    {
+      "name": "peach_brown_rot_Google_0289.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.068573,
+      "pred_sev": 0.088066
+    },
+    {
+      "name": "peach_brown_rot_Google_0363.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.047817,
+      "pred_sev": 0.051235
+    },
+    {
+      "name": "peach_brown_rot_Google_0371.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.014305,
+      "pred_sev": 0.090782
+    },
+    {
+      "name": "peach_leaf_curl_1.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.054241,
+      "pred_sev": 0.033566
+    },
+    {
+      "name": "peach_leaf_curl_11.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.047028,
+      "pred_sev": 0.014744
+    },
+    {
+      "name": "peach_leaf_curl_12.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.07835,
+      "pred_sev": 0.028442
+    },
+    {
+      "name": "peach_leaf_curl_16.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.0965,
+      "pred_sev": 0.04591
+    },
+    {
+      "name": "peach_leaf_curl_17.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.035278,
+      "pred_sev": 0.019745
+    },
+    {
+      "name": "peach_leaf_curl_18.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.014626,
+      "pred_sev": 0.01535
+    },
+    {
+      "name": "peach_leaf_curl_20.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.031837,
+      "pred_sev": 0.065197
+    },
+    {
+      "name": "peach_leaf_curl_23.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.133064,
+      "pred_sev": 0.032131
+    },
+    {
+      "name": "peach_leaf_curl_24.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.069771,
+      "pred_sev": 0.051647
+    },
+    {
+      "name": "peach_leaf_curl_25.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.122581,
+      "pred_sev": 0.013454
+    },
+    {
+      "name": "peach_leaf_curl_28.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.346996,
+      "pred_sev": 0.023983
+    },
+    {
+      "name": "peach_leaf_curl_3.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.096184,
+      "pred_sev": 0.015186
+    },
+    {
+      "name": "peach_leaf_curl_30.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.165192,
+      "pred_sev": 0.021709
+    },
+    {
+      "name": "peach_leaf_curl_31.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.041389,
+      "pred_sev": 0.057465
+    },
+    {
+      "name": "peach_leaf_curl_33.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.568401,
+      "pred_sev": 0.079372
+    },
+    {
+      "name": "peach_leaf_curl_4.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.08638,
+      "pred_sev": 0.027294
+    },
+    {
+      "name": "peach_leaf_curl_41.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.409561,
+      "pred_sev": 0.038551
+    },
+    {
+      "name": "peach_leaf_curl_42.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.021351,
+      "pred_sev": 0.033016
+    },
+    {
+      "name": "peach_leaf_curl_43.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.126125,
+      "pred_sev": 0.023399
+    },
+    {
+      "name": "peach_leaf_curl_50.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.228329,
+      "pred_sev": 0.091347
+    },
+    {
+      "name": "peach_leaf_curl_52.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.114967,
+      "pred_sev": 0.062199
+    },
+    {
+      "name": "peach_leaf_curl_7.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.110008,
+      "pred_sev": 0.014877
+    },
+    {
+      "name": "peach_leaf_curl_google_0003.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.177143,
+      "pred_sev": 0.161205
+    },
+    {
+      "name": "peach_leaf_curl_google_0007.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.218708,
+      "pred_sev": 0.086239
+    },
+    {
+      "name": "peach_leaf_curl_google_0008.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.347454,
+      "pred_sev": 0.200336
+    },
+    {
+      "name": "peach_leaf_curl_google_0009.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.248249,
+      "pred_sev": 0.025974
+    },
+    {
+      "name": "peach_leaf_curl_google_0012.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.096294,
+      "pred_sev": 0.048286
+    },
+    {
+      "name": "peach_leaf_curl_google_0013.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.130928,
+      "pred_sev": 0.037498
+    },
+    {
+      "name": "peach_leaf_curl_google_0015.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.383423,
+      "pred_sev": 0.080505
+    },
+    {
+      "name": "peach_leaf_curl_google_0019.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.032345,
+      "pred_sev": 0.012806
+    },
+    {
+      "name": "peach_leaf_curl_google_0021.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.461197,
+      "pred_sev": 0.009151
+    },
+    {
+      "name": "peach_leaf_curl_google_0026.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.057816,
+      "pred_sev": 0.018391
+    },
+    {
+      "name": "peach_leaf_curl_google_0032.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.164555,
+      "pred_sev": 0.053413
+    },
+    {
+      "name": "peach_leaf_curl_google_0033.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.310188,
+      "pred_sev": 0.122646
+    },
+    {
+      "name": "peach_leaf_curl_google_0037.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.131603,
+      "pred_sev": 0.069614
+    },
+    {
+      "name": "peach_leaf_curl_google_0038.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.333164,
+      "pred_sev": 0.139946
+    },
+    {
+      "name": "peach_leaf_curl_google_0039.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.044651,
+      "pred_sev": 0.046898
+    },
+    {
+      "name": "peach_leaf_curl_google_0040.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.172306,
+      "pred_sev": 0.022728
+    },
+    {
+      "name": "peach_leaf_curl_google_0041.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.09024,
+      "pred_sev": 0.015057
+    },
+    {
+      "name": "peach_leaf_curl_google_0046.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.428078,
+      "pred_sev": 0.294537
+    },
+    {
+      "name": "peach_leaf_curl_google_0047.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.444653,
+      "pred_sev": 0.029144
+    },
+    {
+      "name": "peach_leaf_curl_google_0055.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.117771,
+      "pred_sev": 0.096115
+    },
+    {
+      "name": "peach_leaf_curl_google_0058.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.116119,
+      "pred_sev": 0.233952
+    },
+    {
+      "name": "peach_leaf_curl_google_0059.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.054832,
+      "pred_sev": 0.019566
+    },
+    {
+      "name": "peach_leaf_curl_google_0067.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.312668,
+      "pred_sev": 0.105885
+    },
+    {
+      "name": "peach_leaf_curl_google_0079.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.43853,
+      "pred_sev": 0.040085
+    },
+    {
+      "name": "peach_leaf_curl_google_0087.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.313633,
+      "pred_sev": 0.084122
+    },
+    {
+      "name": "peach_leaf_curl_google_0088.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.09903,
+      "pred_sev": 0.004341
+    },
+    {
+      "name": "peach_leaf_curl_google_0090.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.128532,
+      "pred_sev": 0.037014
+    },
+    {
+      "name": "peach_leaf_curl_google_0092.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.32938,
+      "pred_sev": 0.099606
+    },
+    {
+      "name": "peach_leaf_curl_google_0097.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.075165,
+      "pred_sev": 0.014973
+    },
+    {
+      "name": "peach_leaf_curl_google_0100.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.146042,
+      "pred_sev": 0.090263
+    },
+    {
+      "name": "peach_leaf_curl_google_0101.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.199158,
+      "pred_sev": 0.012215
+    },
+    {
+      "name": "peach_leaf_curl_google_0108.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.162773,
+      "pred_sev": 0.136253
+    },
+    {
+      "name": "peach_leaf_curl_google_0110.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.195866,
+      "pred_sev": 0.146629
+    },
+    {
+      "name": "peach_leaf_curl_google_0117.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.036583,
+      "pred_sev": 0.029663
+    },
+    {
+      "name": "peach_leaf_curl_google_0119.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.188393,
+      "pred_sev": 0.033875
+    },
+    {
+      "name": "peach_leaf_curl_google_0121.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.16169,
+      "pred_sev": 0.078789
+    },
+    {
+      "name": "peach_leaf_curl_google_0123.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.029957,
+      "pred_sev": 0.016384
+    },
+    {
+      "name": "peach_leaf_curl_google_0124.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.163719,
+      "pred_sev": 0.067272
+    },
+    {
+      "name": "peach_leaf_curl_google_0125.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.398193,
+      "pred_sev": 0.049374
+    },
+    {
+      "name": "peach_leaf_curl_google_0131.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.074017,
+      "pred_sev": 0.004341
+    },
+    {
+      "name": "peach_leaf_curl_google_0136.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.115261,
+      "pred_sev": 0.026241
+    },
+    {
+      "name": "peach_leaf_curl_google_0138.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.053135,
+      "pred_sev": 0.025097
+    },
+    {
+      "name": "peach_leaf_curl_google_0145.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.089836,
+      "pred_sev": 0.021507
+    },
+    {
+      "name": "peach_leaf_curl_google_0150.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.075909,
+      "pred_sev": 0.004135
+    },
+    {
+      "name": "peach_leaf_curl_google_0152.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.04805,
+      "pred_sev": 0.100166
+    },
+    {
+      "name": "peach_leaf_curl_google_0155.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.039803,
+      "pred_sev": 0.006432
+    },
+    {
+      "name": "peach_leaf_curl_google_0160.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.140236,
+      "pred_sev": 0.099854
+    },
+    {
+      "name": "peach_leaf_curl_google_0163.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.288765,
+      "pred_sev": 0.1991
+    },
+    {
+      "name": "peach_leaf_curl_google_0179.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.2509,
+      "pred_sev": 0.133408
+    },
+    {
+      "name": "peach_leaf_curl_google_0191.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.028053,
+      "pred_sev": 0.002438
+    },
+    {
+      "name": "peach_leaf_curl_google_0195.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.215286,
+      "pred_sev": 0.09882
+    },
+    {
+      "name": "peach_leaf_curl_google_0197.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.172832,
+      "pred_sev": 0.072823
+    },
+    {
+      "name": "peach_leaf_curl_google_0239.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.163715,
+      "pred_sev": 0.033207
+    },
+    {
+      "name": "peach_leaf_curl_google_0247.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.029949,
+      "pred_sev": 0.066845
+    },
+    {
+      "name": "peach_leaf_curl_google_0255.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.015076,
+      "pred_sev": 0.016953
+    },
+    {
+      "name": "peach_leaf_curl_google_0260.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.262947,
+      "pred_sev": 0.087978
+    },
+    {
+      "name": "peach_leaf_curl_google_0336.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.061291,
+      "pred_sev": 0.001945
+    },
+    {
+      "name": "peach_rust_Bing_0010.jpg",
+      "plant": "Peach",
+      "disease": "peach rust",
+      "gt_sev": 0.245972,
+      "pred_sev": 0.027649
+    },
+    {
+      "name": "peach_rust_Bing_0015.jpg",
+      "plant": "Peach",
+      "disease": "peach rust",
+      "gt_sev": 0.665154,
+      "pred_sev": 0.339413
+    },
+    {
+      "name": "peach_rust_Bing_0019.jpg",
+      "plant": "Peach",
+      "disease": "peach rust",
+      "gt_sev": 0.223534,
+      "pred_sev": 0.032658
+    },
+    {
+      "name": "peach_rust_Bing_0020.jpg",
+      "plant": "Peach",
+      "disease": "peach rust",
+      "gt_sev": 0.387001,
+      "pred_sev": 0.283386
+    },
+    {
+      "name": "peach_scab_Bing_0000.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.275486,
+      "pred_sev": 0.278088
+    },
+    {
+      "name": "peach_scab_Bing_0003.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.105885,
+      "pred_sev": 0.074669
+    },
+    {
+      "name": "peach_scab_Bing_0004.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.239166,
+      "pred_sev": 0.224762
+    },
+    {
+      "name": "peach_scab_Bing_0006.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.316517,
+      "pred_sev": 0.100822
+    },
+    {
+      "name": "peach_scab_Bing_0008.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.205593,
+      "pred_sev": 0.18185
+    },
+    {
+      "name": "peach_scab_Bing_0012.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.091728,
+      "pred_sev": 0.124714
+    },
+    {
+      "name": "peach_scab_Bing_0013.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.04546,
+      "pred_sev": 0.020779
+    },
+    {
+      "name": "peach_scab_Bing_0022.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.094173,
+      "pred_sev": 0.024536
+    },
+    {
+      "name": "peach_scab_Bing_0024.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.091049,
+      "pred_sev": 0.142647
+    },
+    {
+      "name": "peach_scab_Bing_0026.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.404881,
+      "pred_sev": 0.306702
+    },
+    {
+      "name": "peach_scab_Bing_0029.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.133438,
+      "pred_sev": 0.162292
+    },
+    {
+      "name": "peach_scab_Bing_0036.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.332535,
+      "pred_sev": 0.090469
+    },
+    {
+      "name": "peach_scab_Bing_0043.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.033176,
+      "pred_sev": 0.012753
+    },
+    {
+      "name": "peach_scab_Bing_0051.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.518791,
+      "pred_sev": 0.605843
+    },
+    {
+      "name": "peach_scab_Bing_0062.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.135521,
+      "pred_sev": 0.091122
+    },
+    {
+      "name": "peach_scab_Bing_0071.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.135036,
+      "pred_sev": 0.102505
+    },
+    {
+      "name": "peach_scab_Bing_0072.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.442204,
+      "pred_sev": 0.396179
+    },
+    {
+      "name": "peach_scab_Bing_0075.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.546005,
+      "pred_sev": 0.495705
+    },
+    {
+      "name": "peach_scab_Bing_0076.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.118298,
+      "pred_sev": 0.081154
+    },
+    {
+      "name": "peach_scab_Bing_0079.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.086617,
+      "pred_sev": 0.038383
+    },
+    {
+      "name": "peach_scab_Bing_0084.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.344776,
+      "pred_sev": 0.368328
+    },
+    {
+      "name": "peach_scab_Bing_0093.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.150356,
+      "pred_sev": 0.268604
+    },
+    {
+      "name": "peach_scab_Bing_0094.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.220291,
+      "pred_sev": 0.089588
+    },
+    {
+      "name": "peach_scab_Bing_0106.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.079243,
+      "pred_sev": 0.015312
+    },
+    {
+      "name": "peach_scab_Bing_0108.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.262222,
+      "pred_sev": 0.261501
+    },
+    {
+      "name": "peach_scab_Bing_0112.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.181927,
+      "pred_sev": 0.286762
+    },
+    {
+      "name": "peach_scab_Bing_0118.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.264759,
+      "pred_sev": 0.274303
+    },
+    {
+      "name": "peach_scab_Bing_0123.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.148209,
+      "pred_sev": 0.098152
+    },
+    {
+      "name": "peach_scab_Bing_0124.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.017204,
+      "pred_sev": 0.004093
+    },
+    {
+      "name": "peach_scab_Bing_0126.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.087284,
+      "pred_sev": 0.088974
+    },
+    {
+      "name": "peach_scab_Bing_0127.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.222614,
+      "pred_sev": 0.171539
+    },
+    {
+      "name": "peach_scab_Bing_0129.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.364269,
+      "pred_sev": 0.242489
+    },
+    {
+      "name": "peach_scab_Bing_0143.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.227829,
+      "pred_sev": 0.07156
+    },
+    {
+      "name": "peach_scab_Bing_0246.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.44614,
+      "pred_sev": 0.541718
+    },
+    {
+      "name": "peach_scab_Bing_0253.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.08754,
+      "pred_sev": 0.052204
+    },
+    {
+      "name": "peach_scab_Google_0087.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.375137,
+      "pred_sev": 0.412941
+    },
+    {
+      "name": "peach_scab_Google_0148.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.047421,
+      "pred_sev": 0.037701
+    },
+    {
+      "name": "peach_anthracnose_Bing_0000.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.244423,
+      "pred_sev": 0.241112
+    },
+    {
+      "name": "peach_anthracnose_Bing_0004.jpg",
+      "plant": "Peach",
+      "disease": "peach anthracnose",
+      "gt_sev": 0.377941,
+      "pred_sev": 0.32766
+    },
+    {
+      "name": "peach_brown_rot_Bing_0018.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.368076,
+      "pred_sev": 0.353962
+    },
+    {
+      "name": "peach_brown_rot_Bing_0035.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.201218,
+      "pred_sev": 0.054672
+    },
+    {
+      "name": "peach_brown_rot_Bing_0036.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.07531,
+      "pred_sev": 0.17514
+    },
+    {
+      "name": "peach_brown_rot_Bing_0072.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.316631,
+      "pred_sev": 0.322681
+    },
+    {
+      "name": "peach_brown_rot_Bing_0076.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.121193,
+      "pred_sev": 0.125603
+    },
+    {
+      "name": "peach_brown_rot_Bing_0170.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.135792,
+      "pred_sev": 0.189953
+    },
+    {
+      "name": "peach_brown_rot_Bing_0234.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.357418,
+      "pred_sev": 0.262733
+    },
+    {
+      "name": "peach_brown_rot_Google_0085.jpg",
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "gt_sev": 0.054955,
+      "pred_sev": 0.039013
+    },
+    {
+      "name": "peach_leaf_curl_14.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.056686,
+      "pred_sev": 0.02121
+    },
+    {
+      "name": "peach_leaf_curl_15.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.306686,
+      "pred_sev": 0.036961
+    },
+    {
+      "name": "peach_leaf_curl_36.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.381493,
+      "pred_sev": 0.146416
+    },
+    {
+      "name": "peach_leaf_curl_40.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.03912,
+      "pred_sev": 0.010937
+    },
+    {
+      "name": "peach_leaf_curl_44.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.388111,
+      "pred_sev": 0.164188
+    },
+    {
+      "name": "peach_leaf_curl_5.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.025673,
+      "pred_sev": 0.002205
+    },
+    {
+      "name": "peach_leaf_curl_google_0002.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.175442,
+      "pred_sev": 0.101501
+    },
+    {
+      "name": "peach_leaf_curl_google_0029.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.546429,
+      "pred_sev": 0.370766
+    },
+    {
+      "name": "peach_leaf_curl_google_0036.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.062546,
+      "pred_sev": 0.00491
+    },
+    {
+      "name": "peach_leaf_curl_google_0049.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.190048,
+      "pred_sev": 0.085842
+    },
+    {
+      "name": "peach_leaf_curl_google_0082.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.121754,
+      "pred_sev": 0.015881
+    },
+    {
+      "name": "peach_leaf_curl_google_0089.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.10453,
+      "pred_sev": 0.098557
+    },
+    {
+      "name": "peach_leaf_curl_google_0144.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.062504,
+      "pred_sev": 0.010929
+    },
+    {
+      "name": "peach_leaf_curl_google_0236.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.234936,
+      "pred_sev": 0.08532
+    },
+    {
+      "name": "peach_leaf_curl_google_0303.jpg",
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "gt_sev": 0.095352,
+      "pred_sev": 0.04528
+    },
+    {
+      "name": "peach_scab_Bing_0016.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.108112,
+      "pred_sev": 0.070309
+    },
+    {
+      "name": "peach_scab_Bing_0020.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.074589,
+      "pred_sev": 0.024529
+    },
+    {
+      "name": "peach_scab_Bing_0050.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.105988,
+      "pred_sev": 0.092262
+    },
+    {
+      "name": "peach_scab_Bing_0107.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.15131,
+      "pred_sev": 0.08395
+    },
+    {
+      "name": "peach_scab_Bing_0144.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.15099,
+      "pred_sev": 0.122532
+    },
+    {
+      "name": "peach_scab_Bing_0147.jpg",
+      "plant": "Peach",
+      "disease": "peach scab",
+      "gt_sev": 0.266273,
+      "pred_sev": 0.225571
+    }
+  ]
+}

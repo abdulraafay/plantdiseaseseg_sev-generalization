@@ -1,0 +1,19 @@
+{
+  "run_id": "E4_dlv3r50_loco-Zucchini_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7725119572741979,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2236.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 604,
+    "foreground_dice": 0.7724678570689275,
+    "miou": 0.43385852600187746,
+    "macc": 0.6070025430042307,
+    "mae": 0.0665772861202821,
+    "r2": 0.6964280113032197
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "AB_e2_b8_40k",
+  "state": "done",
+  "iteration": 40000,
+  "max_iters": 40000,
+  "best_score": 0.7776093164034314,
+  "best_iteration": 36000,
+  "device": "cuda",
+  "seconds": 4971.6,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 632,
+    "foreground_dice": 0.7762847243893667,
+    "miou": 0.4280477098078762,
+    "macc": 0.591114458643577,
+    "mae": 0.06316344345672222,
+    "r2": 0.7195545979191701
+  }
+}
