@@ -315,6 +315,15 @@ def plan() -> list[RunSpec]:
     # ---- E10/E11: transfer ladder (RQ3) -----------------------------------
     add("E10", "core", "dlv3", "standard", None, "A2", "T0",
         note="random init: how much does ImageNet pretraining buy?")
+    # E10 cross-crop (added 2026-10-06, supervisor review). The in-domain run
+    # answers "does pretraining help at all?", but the review question is whether
+    # pretraining contributes to the *generalisation* behaviour -- the cross-crop
+    # severity collapse. Answering that needs a from-scratch model on the same
+    # held-out crops as the pretrained arm, so both see identical shift. A2/T0 on
+    # the six LOCO_SUBSET folds pairs one-to-one with E5's A2/T1 runs.
+    for crop in LOCO_SUBSET:
+        add("E10", "recommended", "dlv3", "loco", crop, "A2", "T0",
+            note="from-scratch on the held-out crop: does the collapse need ImageNet?")
     add("E11", "full", "dlv3", "standard", None, "A2", "T2",
         status="pending", reason="needs a PlantVillage/PlantDoc pretraining stage")
 
@@ -323,15 +332,23 @@ def plan() -> list[RunSpec]:
     # so this block adds *zero* training cost. Recorded in the plan notes.
 
     # ---- E15: transformer on the LOCO subset ------------------------------
+    # Parked 2026-10-06 (supervisor review): a third cross-crop backbone is an
+    # addition to scope, not a completion of it. Two cross-crop arms (E5
+    # DeepLabV3+, E6 ConvNeXt) already carry the architecture-consistency claim.
+    # Kept in the plan, marked pending, so the gap is visible and reversible.
+    _parked = dict(
+        status="pending",
+        reason="parked 2026-10-06: cut for now in the supervisor-aligned scope "
+               "review; full drop decision deferred (nothing removed)")
     for crop in LOCO_SUBSET:
         add("E15", "recommended", "segb2", "loco", crop, "A2", "T1",
-            note="does a transformer generalise better across crops?")
+            note="does a transformer generalise better across crops?", **_parked)
     for crop in [c for c in LOCO_FOLDS if c not in LOCO_SUBSET]:
         add("E15", "full", "segb2", "loco", crop, "A2", "T1",
-            note="transformer on the remaining folds")
+            note="transformer on the remaining folds", **_parked)
     for crop in LOCO_SUBSET:
         add("E15", "full", "segb2", "loco", crop, "A0", "T1",
-            note="transformer without augmentation")
+            note="transformer without augmentation", **_parked)
 
     # ---- E16: SAM-B + LoRA ------------------------------------------------
     # Committed, not optional: the proposal's Objective 3 names "a SAM-based
@@ -374,6 +391,9 @@ def plan() -> list[RunSpec]:
     # (reduction 4, four per block). Same recipe otherwise, adapter LR 10x.
     add("E13c", "recommended", "emsam2", "standard", None, "A2", "T1",
         adapter_lr_mult=10.0,
+        status="pending",
+        reason="parked 2026-10-06: EMSAM/SAM arm is out of the supervisor-aligned "
+               "critical path; take/drop decision deferred (nothing removed)",
         note="EMSAM capacity variant: multi-scale decoder + wider MAA adapters")
 
     # ---- E8: leave-disease-out, the unconfounded disease-shift test ------

@@ -1945,6 +1945,114 @@
       "note": "random init: how much does ImageNet pretraining buy?"
     },
     {
+      "run_id": "E10_dlv3r50_loco-Apple_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Apple",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Apple_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
+      "run_id": "E10_dlv3r50_loco-Corn_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Corn",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Corn_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
+      "run_id": "E10_dlv3r50_loco-Grape_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Grape",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Grape_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
+      "run_id": "E10_dlv3r50_loco-Potato_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Potato",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Potato_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
+      "run_id": "E10_dlv3r50_loco-Soybean_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Soybean",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Soybean_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
+      "run_id": "E10_dlv3r50_loco-Tomato_A2_T0_s0",
+      "exp": "E10",
+      "tier": "recommended",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "loco",
+      "fold": "Tomato",
+      "aug": "A2",
+      "transfer": "T0",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E10_dlv3r50_loco-Tomato_A2_T0_s0.yaml",
+      "reason": "",
+      "note": "from-scratch on the held-out crop: does the collapse need ImageNet?"
+    },
+    {
       "run_id": "E11_dlv3r50_std_A2_T2_s0",
       "exp": "E11",
       "tier": "full",
@@ -1974,10 +2082,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Apple_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -1992,10 +2100,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Corn_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -2010,10 +2118,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Grape_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -2028,10 +2136,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Potato_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -2046,10 +2154,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Soybean_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -2064,10 +2172,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Tomato_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "does a transformer generalise better across crops?"
     },
     {
@@ -2082,10 +2190,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Banana_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2100,10 +2208,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Citrus_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2118,10 +2226,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Coffee_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2136,10 +2244,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Cucumber_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2154,10 +2262,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Garlic_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2172,10 +2280,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Peach_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2190,10 +2298,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Wheat_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2208,10 +2316,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Zucchini_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer on the remaining folds"
     },
     {
@@ -2226,10 +2334,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Apple_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2244,10 +2352,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Corn_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2262,10 +2370,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Grape_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2280,10 +2388,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Potato_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2298,10 +2406,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Soybean_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2316,10 +2424,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 7.2,
       "config": "configs/generated/E15_segb2_loco-Tomato_A0_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)",
       "note": "transformer without augmentation"
     },
     {
@@ -2388,10 +2496,10 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 11.3,
       "config": "configs/generated/E13c_emsam2_std_A2_T1_s0.yaml",
-      "reason": "",
+      "reason": "parked 2026-10-06: EMSAM/SAM arm is out of the supervisor-aligned critical path; take/drop decision deferred (nothing removed)",
       "note": "EMSAM capacity variant: multi-scale decoder + wider MAA adapters"
     },
     {
@@ -3455,20 +3563,20 @@
         "usd": 89.84
       },
       "recommended": {
-        "runs": 82,
-        "ready": 63,
-        "pending": 19,
-        "t4_hours": 391.7,
-        "h100_hours": 49.0,
-        "usd": 136.61
+        "runs": 88,
+        "ready": 62,
+        "pending": 26,
+        "t4_hours": 363.6,
+        "h100_hours": 45.4,
+        "usd": 126.81
       },
       "full": {
-        "runs": 191,
-        "ready": 123,
-        "pending": 68,
-        "t4_hours": 694.9,
-        "h100_hours": 86.9,
-        "usd": 242.35
+        "runs": 197,
+        "ready": 108,
+        "pending": 89,
+        "t4_hours": 566.0,
+        "h100_hours": 70.7,
+        "usd": 197.39
       }
     },
     "pending": [
@@ -3808,9 +3916,114 @@
         "reason": "needs a PlantVillage/PlantDoc pretraining stage"
       },
       {
+        "run_id": "E15_segb2_loco-Apple_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Corn_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Grape_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Potato_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Soybean_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Tomato_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Banana_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Citrus_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Coffee_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Cucumber_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Garlic_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Peach_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Wheat_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Zucchini_A2_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Apple_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Corn_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Grape_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Potato_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Soybean_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E15_segb2_loco-Tomato_A0_T1_s0",
+        "exp": "E15",
+        "reason": "parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)"
+      },
+      {
         "run_id": "E16_samb_std_A2_T1_s0",
         "exp": "E16",
         "reason": "SAM + LoRA is not implemented in models/factory.py"
+      },
+      {
+        "run_id": "E13c_emsam2_std_A2_T1_s0",
+        "exp": "E13c",
+        "reason": "parked 2026-10-06: EMSAM/SAM arm is out of the supervisor-aligned critical path; take/drop decision deferred (nothing removed)"
       }
     ]
   }
