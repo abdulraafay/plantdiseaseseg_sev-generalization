@@ -1,0 +1,19 @@
+{
+  "run_id": "E10_dlv3r50_loco-Grape_A2_T0_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.5837029603624982,
+  "best_iteration": 18000,
+  "device": "cuda",
+  "seconds": 2671.4,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 595,
+    "foreground_dice": 0.576436257643217,
+    "miou": 0.10616412283419886,
+    "macc": 0.23312775046635825,
+    "mae": 0.19022861769219407,
+    "r2": -0.8829303294777004
+  }
+}

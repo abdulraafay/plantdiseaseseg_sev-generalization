@@ -1,0 +1,19 @@
+{
+  "run_id": "E10_dlv3r50_loco-Corn_A2_T0_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.5919661095143909,
+  "best_iteration": 17000,
+  "device": "cuda",
+  "seconds": 2680.9,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 586,
+    "foreground_dice": 0.586165925529696,
+    "miou": 0.10132744060693574,
+    "macc": 0.2199591869146319,
+    "mae": 0.15861392753522957,
+    "r2": -0.41842636353143625
+  }
+}

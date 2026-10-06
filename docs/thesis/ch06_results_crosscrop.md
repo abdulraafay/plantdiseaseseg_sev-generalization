@@ -172,5 +172,32 @@ Two controls separate "hard crop" from "unseen crop".
   to the crop itself.
 - **Leave-disease-out.** Holding out a single disease while keeping its crop is
   far milder than holding out the crop: severity R² ≈ 0.45 versus 0.13. The
-  damage is therefore driven mainly by the unseen crop's appearance rather than
-  by an unseen disease.
+  damage is therefore associated mainly with the unseen crop's appearance rather
+  than with an unseen disease.
+
+## 6.10 Pretrained versus from-scratch
+
+The transfer rung asks whether the pretrained representation is what carries
+the result. A model trained from random initialisation under the identical,
+compute-matched schedule performs far worse on both axes, in-domain and
+cross-crop alike.
+
+| setting | arm | foreground Dice | foreground IoU | MAE | R² |
+|---|---|---|---|---|---|
+| in-domain | ImageNet (T1) | 0.771 | 0.627 | 0.076 | +0.648 |
+| in-domain | from scratch (T0) | 0.607 | 0.436 | 0.176 | −0.508 |
+| cross-crop (6 folds) | ImageNet (T1) | 0.674 | 0.511 | 0.096 | +0.210 |
+| cross-crop (6 folds) | from scratch (T0) | 0.532 | 0.369 | 0.177 | −1.610 |
+
+Cross-crop, the from-scratch model is worse than the crop-mean baseline on
+**all six** folds (R² −1.610), and even in-domain its severity R² is negative.
+ImageNet pretraining is therefore not a marginal convenience here: it is what
+makes the severity proxy usable at all.
+
+**Caveat.** Both arms run the same 20,000-iteration schedule — the
+compute-matched design used throughout the thesis. A from-scratch model is
+likely to need more iterations to converge, and its training loss stayed far
+above the pretrained arm's, so this comparison conflates "no pretraining" with
+"not yet converged". The defensible claim is that **under a compute-matched
+schedule, from-scratch training does not reach the pretrained model's
+performance** — not that pretraining is necessary in principle.
