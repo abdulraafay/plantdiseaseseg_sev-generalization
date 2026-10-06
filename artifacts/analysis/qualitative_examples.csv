@@ -1,0 +1,6 @@
+case,crop,image,gt_sev,pred_sev,abs_err,fg_dice,crop_r2
+1. Good case,Corn,corn_rust_81.jpg,0.8972,0.9022,0.0051,0.9950,0.7335
+2. Moderate failure,Grape,grape_downy_mildew_203.jpg,0.1185,0.0674,0.0510,0.3901,0.1140
+3. Severe failure,Zucchini,zucchini_powdery_mildew_Bing_0001.jpg,0.1171,0.9323,0.8153,0.2231,0.0020
+4. Severity works,Tomato,tomato_bacterial_leaf_spot_google_0319.jpg,0.6038,0.6148,0.0110,0.9864,0.5385
+5. Severity unreliable,Wheat,wheat_bacterial_leaf_streak_(black_chaff)_Bing_0019.jpg,0.2845,0.0843,0.2002,0.4535,0.0722

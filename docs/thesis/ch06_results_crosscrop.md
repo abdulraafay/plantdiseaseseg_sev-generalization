@@ -59,9 +59,32 @@ The full per-crop breakdown for the primary backbone, ordered by severity R²:
 
 ![Figure 6.2 — Severity R² per held-out crop.](../figures/cross_crop_r2_by_crop.png)
 
-![Figure 6.3 — Predicted versus actual severity proxy.](../figures/cross_crop_severity_scatter.png)
+## 6.4 Qualitative examples
 
-## 6.4 What distinguishes the failing crops
+The numbers above say the severity proxy degrades; these panels show what that
+looks like. The five examples are drawn from the ConvNeXt-B arm, which covers
+the crops whose severity R² went negative on the primary backbone. Being the
+strongest arm, it shows the *milder* version of the failure.
+
+![Figure 6.3 — Qualitative examples: input, ground truth and prediction for a good case, a moderate failure, a severe failure, a case where severity works, and a case where it is unreliable.](../figures/qualitative_panel.png)
+
+- **Good case (Corn, foreground Dice 0.995).** A large, well-defined lesion is
+  found almost exactly, and the severity proxy is 0.902 against a true 0.897.
+- **Moderate failure (Grape, Dice 0.390).** The model finds only part of the
+  diseased region and under-reports (0.067 against 0.118).
+- **Severe failure (Zucchini, Dice 0.223).** The model over-segments badly,
+  labelling 0.932 of the image as diseased against a true 0.117 — an
+  over-report of nearly eight-fold.
+- **Severity works (Tomato, Dice 0.986).** On a substantial lesion the model is
+  near-exact (0.615 against 0.604).
+- **Severity unreliable (Wheat, Dice 0.454).** The model misses diseased tissue
+  and under-reports (0.084 against 0.285).
+
+The two failure modes are visible directly: over-segmentation produces
+over-reporting (Zucchini), and under-segmentation produces under-reporting
+(Wheat). This is the visual form of the association discussed in Section 6.7.
+
+## 6.5 What distinguishes the failing crops
 
 The four failing crops do not share a single obvious visual property, and the
 failure is not simply "low severity": Garlic has the lowest mean severity
@@ -82,7 +105,7 @@ So the failing crops are heterogeneous: the common thread is not their
 appearance but the fact that the model's error on them is *unstructured* — it
 does not simply scale the severity up or down.
 
-## 6.5 Is the behaviour consistent across models?
+## 6.6 Is the behaviour consistent across models?
 
 Repeating the protocol with the stronger ConvNeXt-B backbone on nine crops
 changes the conclusion materially:
@@ -105,7 +128,7 @@ direction of the cross-crop effect is therefore consistent across architectures
 architecture-dependent: a stronger backbone substantially mitigates it without
 eliminating the systematic under-reporting.
 
-## 6.6 The mechanism: segmentation error, not a constant offset
+## 6.7 The mechanism: segmentation error, not a constant offset
 
 Across the runs checked, whether the model over- or under-reports severity is
 predicted by how it segments: when the model misses diseased pixels (low
@@ -118,9 +141,11 @@ analysis shows that segmentation error and severity error move together, and is
 consistent with segmentation error *contributing to* severity degradation, but
 does not isolate it experimentally.
 
-![Figure 6.4 — Precision/recall imbalance versus severity bias.](../figures/fig05_precision_recall_bias.png)
+![Figure 6.4 — Predicted versus actual severity proxy, pooled over the held-out crops.](../figures/cross_crop_severity_scatter.png)
 
-## 6.7 Augmentation
+![Figure 6.5 — Precision/recall imbalance versus severity bias.](../figures/fig05_precision_recall_bias.png)
+
+## 6.8 Augmentation
 
 Comparing augmentation rungs on the same six held-out crops:
 
@@ -134,7 +159,7 @@ cross-crop shift, and the same ordering holds in-domain (A0 > A1 > A2). This is
 reported as an ablation result, not as a headline: it indicates that adding
 photometric variation does not buy cross-crop robustness in this setting.
 
-## 6.8 Controls
+## 6.9 Controls
 
 Two controls separate "hard crop" from "unseen crop".
 
