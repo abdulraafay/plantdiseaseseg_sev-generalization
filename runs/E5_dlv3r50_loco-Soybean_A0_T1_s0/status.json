@@ -1,0 +1,19 @@
+{
+  "run_id": "E5_dlv3r50_loco-Soybean_A0_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7858847951434514,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2630.9,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 593,
+    "foreground_dice": 0.7831607124571919,
+    "miou": 0.45989607979005953,
+    "macc": 0.6211906901431495,
+    "mae": 0.05931694069358993,
+    "r2": 0.7163364625509588
+  }
+}
