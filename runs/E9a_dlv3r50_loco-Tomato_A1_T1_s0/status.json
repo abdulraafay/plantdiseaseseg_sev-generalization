@@ -1,0 +1,19 @@
+{
+  "run_id": "E9a_dlv3r50_loco-Tomato_A1_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7803042794726003,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2658.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 565,
+    "foreground_dice": 0.7803042794726003,
+    "miou": 0.4647563189269161,
+    "macc": 0.6395087314738951,
+    "mae": 0.06647488079239837,
+    "r2": 0.707221187683478
+  }
+}

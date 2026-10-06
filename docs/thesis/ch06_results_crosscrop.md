@@ -147,17 +147,20 @@ does not isolate it experimentally.
 
 ## 6.8 Augmentation
 
-Comparing augmentation rungs on the same six held-out crops:
+Comparing the three augmentation rungs on the same six held-out crops:
 
-| rung | foreground Dice | severity R² |
-|---|---|---|
-| A0 (none) | 0.703 | +0.346 |
-| A2 (geometric + photometric) | 0.668 | +0.210 |
+| rung | foreground Dice | foreground IoU | MAE | severity R² |
+|---|---|---|---|---|
+| A0 (none) | 0.703 | 0.544 | 0.086 | +0.346 |
+| A1 (geometric only) | 0.685 | 0.523 | 0.093 | +0.273 |
+| A2 (geometric + photometric) | 0.674 | 0.511 | 0.096 | +0.210 |
 
-More aggressive augmentation *hurts* both localisation and severity under
-cross-crop shift, and the same ordering holds in-domain (A0 > A1 > A2). This is
-reported as an ablation result, not as a headline: it indicates that adding
-photometric variation does not buy cross-crop robustness in this setting.
+The ordering is monotone — A0 > A1 > A2 on every metric — and it holds for
+every crop but Apple. Adding augmentation therefore *hurts* both localisation
+and severity under cross-crop shift, and the same ordering holds in-domain
+(E2a A0 0.800 > E2b A1 0.777 > E2 A2 0.771). This is reported as an ablation
+result, not as a headline; its value is to close off an intuitive mitigation,
+since more visual variation does not buy cross-crop robustness here.
 
 ## 6.9 Controls
 
