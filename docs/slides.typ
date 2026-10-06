@@ -115,7 +115,7 @@
   Four of fourteen crops have *negative* R² (Garlic −0.71, Zucchini −0.34, Wheat −0.30, Grape −0.06): worse than guessing the crop's average severity. An average would hide this.])
 
 // ---------------------------------------------------------------- 8 mechanism
-#figslide("RQ3 --- the failure has a clear cause", "figures/fig05_precision_recall_bias.png", 4.6in, [
+#figslide("RQ3 --- the failure has a clear mechanism", "figures/fig05_precision_recall_bias.png", 4.6in, [
   Whether the model over- or under-reports severity is predicted by *how it segments*: when it misses disease pixels, it under-reports. This held in *23 of 23 runs* (r = +0.95) --- systematic, not random.])
 
 // ---------------------------------------------------------------- 9 calibration
@@ -134,7 +134,7 @@
 #stitle[Scope and controls]
 #set text(size: 16pt)
 - *Two models, not many.* The cross-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree. SegFormer is tested on known crops only.
-- *Oracle control done.* Zucchini and Grape are just hard crops (the model fails even when trained on them); Garlic and Wheat fail because the crop is new.
+- *Oracle control done.* Zucchini and Grape are just hard crops (the model fails even when trained on them); Garlic and Wheat fail specifically when the crop is new.
 
 #pagebreak()
 

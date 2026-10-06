@@ -1171,7 +1171,7 @@ But the bias does *not* systematically shrink --- on the 9 shared folds the mean
 
 == Finding 8 --- the in-domain oracle separates shift from intrinsic difficulty
 
-The LOCO result says severity fails on an unseen crop; it does not say whether the crop is *hard* or merely *unseen*. The in-domain oracle answers that: it trains on every crop (including the held-out one) and scores the same test images, so the oracle-vs-LOCO gap is the part of the failure caused by the crop being unseen. Because the oracle split's train/val are identical to the standard split's, the control needs no training --- it is the in-domain checkpoint re-scored on each crop's test portion (`scripts/12_oracle.py`, all 14 crops).
+The LOCO result says severity fails on an unseen crop; it does not say whether the crop is *hard* or merely *unseen*. The in-domain oracle answers that: it trains on every crop (including the held-out one) and scores the same test images, so the oracle-vs-LOCO gap is the part of the failure attributable to the crop being unseen. Because the oracle split's train/val are identical to the standard split's, the control needs no training --- it is the in-domain checkpoint re-scored on each crop's test portion (`scripts/12_oracle.py`, all 14 crops).
 
 #tbl(columns: (auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 4pt,
   table.header([*Crop*], [*n*], [*in-domain R2*], [*LOCO R2*], [*gap*]),

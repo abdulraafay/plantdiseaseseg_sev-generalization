@@ -80,8 +80,8 @@ strongest arm, it shows the *milder* version of the failure.
 - **Severity unreliable (Wheat, Dice 0.454).** The model misses diseased tissue
   and under-reports (0.084 against 0.285).
 
-The two failure modes are visible directly: over-segmentation produces
-over-reporting (Zucchini), and under-segmentation produces under-reporting
+The two failure modes are visible directly: over-segmentation goes together
+with over-reporting (Zucchini), and under-segmentation with under-reporting
 (Wheat). This is the visual form of the association discussed in Section 6.7.
 
 ## 6.5 What distinguishes the failing crops
@@ -164,8 +164,9 @@ photometric variation does not buy cross-crop robustness in this setting.
 Two controls separate "hard crop" from "unseen crop".
 
 - **Oracle.** A model that has also seen the held-out crop shows that Zucchini
-  and Grape are intrinsically hard, whereas Garlic and Wheat fail *because* the
-  crop is unseen.
+  and Grape are intrinsically hard, whereas Garlic and Wheat fail *only when*
+  the crop is unseen — their difficulty is attributable to the shift rather than
+  to the crop itself.
 - **Leave-disease-out.** Holding out a single disease while keeping its crop is
   far milder than holding out the crop: severity R² ≈ 0.45 versus 0.13. The
   damage is therefore driven mainly by the unseen crop's appearance rather than

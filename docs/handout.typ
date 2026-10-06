@@ -75,7 +75,7 @@
     )
     #v(0.05in)
     - *Crop-dependent.* 4 of 14 crops are worse than guessing the average (Garlic, Zucchini, Wheat, Grape).
-    - *Clear cause.* Whether the model over- or under-reports is predicted by how it segments; held in 23 of 23 runs.
+    - *Clear association.* Whether the model over- or under-reports is predicted by how it segments; held in 23 of 23 runs.
     - *Stronger model.* ConvNeXt-B fixes all four failing crops, but not the systematic under-reporting.
     - *Controls.* Zucchini and Grape are just hard crops; disease-only shift is much milder (R² 0.45 vs 0.13).
   ],

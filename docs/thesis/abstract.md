@@ -4,7 +4,7 @@ treatment. Most computer-vision systems detect or classify disease from
 controlled, single-leaf images and report only its presence. This thesis asks a
 different question: when a segmentation model is trained on some crops and then
 deployed on a crop it has never seen, does it still *localise* disease, and does
-the severity number it produces remain trustworthy?
+the severity number it reports remain trustworthy?
 
 The work uses the PlantSeg dataset of in-the-wild images with expert-verified
 disease masks. Because web-scraped data reuses the same photograph under

@@ -29,6 +29,6 @@ The same models estimate the severity proxy reliably, with R² between 0.65 and
 
 On known crops the problem is essentially solved: the models find the disease
 and produce a severity proxy that tracks the truth. This is the reference point
-against which the cross-crop results in the next chapter are read. It also
+against which the cross-crop findings in the next chapter are read. It also
 establishes that any later failure is a generalisation failure, not an inability
 to fit the task.
