@@ -11,10 +11,36 @@ import math
 import torch
 
 
+# Params whose name contains this substring belong to the adapter group.
+ADAPTER_MARK = ".adapters."
+
+
 def build_optimizer(cfg, model) -> torch.optim.Optimizer:
-    params = [p for p in model.parameters() if p.requires_grad]
-    if not params:
+    """AdamW/SGD over the trainable params.
+
+    When ``optim.adapter_lr_mult`` differs from 1, the trainable params are
+    split into an *adapter* group (name contains ``.adapters.`` -- EMSAM's MAA)
+    and a *head* group, and each group carries an ``lr_mult`` that
+    :class:`IterScheduler` preserves while it anneals the base LR. This lets a
+    zero-initialised adapter train faster than the rest without a second LR
+    schedule.
+    """
+    named = [(n, p) for n, p in model.named_parameters() if p.requires_grad]
+    if not named:
         raise ValueError("model has no trainable parameters")
+
+    mult = float(getattr(cfg.optim, "adapter_lr_mult", 1.0))
+    if mult != 1.0:
+        adapter = [p for n, p in named if ADAPTER_MARK in n]
+        head = [p for n, p in named if ADAPTER_MARK not in n]
+        params: list = []
+        if adapter:
+            params.append({"params": adapter, "lr": cfg.optim.lr * mult, "lr_mult": mult})
+        if head:
+            params.append({"params": head, "lr": cfg.optim.lr, "lr_mult": 1.0})
+    else:
+        params = [p for _, p in named]
+
     name = cfg.optim.name
     if name == "adamw":
         return torch.optim.AdamW(params, lr=cfg.optim.lr, weight_decay=cfg.optim.weight_decay)
@@ -51,9 +77,10 @@ class IterScheduler:
         self.last = float(base_lr)
 
     def step(self, iteration: int) -> float:
-        lr = self.base_lr * lr_factor(iteration, self.max_iters, self.sched)
+        factor = lr_factor(iteration, self.max_iters, self.sched)
+        lr = self.base_lr * factor
         for group in self.optimizer.param_groups:
-            group["lr"] = lr
+            group["lr"] = self.base_lr * float(group.get("lr_mult", 1.0)) * factor
         self.last = lr
         return lr
 

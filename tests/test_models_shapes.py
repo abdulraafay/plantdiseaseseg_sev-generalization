@@ -39,4 +39,4 @@ def test_encoder_preprocessing_is_imagenet_like():
 
 
 def test_arch_list_is_the_supported_set():
-    assert ARCHS == ("unet", "deeplabv3plus", "segformer", "upernet", "sam")
+    assert ARCHS == ("unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam")

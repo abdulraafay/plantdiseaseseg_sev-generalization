@@ -56,6 +56,12 @@ ARCHS: dict[str, Arch] = {
     "cnxt": Arch("cnxt", "deeplabv3plus", "tu-convnext_base", "cnxtb", 12.5),
     # not implemented in models/factory.py yet -- listed so the gap is explicit
     "samb": Arch("samb", "sam", "vit_b", "samb", 8.3),
+    # EMSAM (Li et al. 2025, "Enhanced Multi-Scale SAM"): SAM ViT-B + MAA
+    # adapters + LFEM/FFM fusion, with the paper's prompt-based binary decoder
+    # replaced by a dense multi-class head so it fits this study's contract
+    # (see models/emsam.py). Cost anchored on torch-counted FLOPs: 224.8 vs
+    # SAM-B's 207.4 = +8% -> 9.0 T4-h.
+    "emsam": Arch("emsam", "emsam", "vit_b", "emsam", 9.0),
 }
 
 BASE_ITERS = 20_000
@@ -151,6 +157,7 @@ class RunSpec:
     transfer: str               # T0 | T1 | T2
     seed: int
     max_iters: int
+    adapter_lr_mult: float = 1.0   # extra LR multiplier for the adapter (MAA) group
     status: str = "ready"       # ready | pending
     reason: str = ""
     note: str = ""
@@ -205,11 +212,13 @@ def plan() -> list[RunSpec]:
 
     def add(exp: str, tier: str, arch_key: str, split_name: str, fold: Optional[str],
             aug: str, transfer: str, seed: int = 0, max_iters: int = BASE_ITERS,
-            status: str = "ready", reason: str = "", note: str = "") -> None:
+            status: str = "ready", reason: str = "", note: str = "",
+            adapter_lr_mult: float = 1.0) -> None:
         runs.append(RunSpec(
             run_id=make_id(exp, arch_key, split_name, fold, aug, transfer, seed),
             exp=exp, tier=tier, arch_key=arch_key, split_name=split_name, fold=fold,
             aug=aug, transfer=transfer, seed=seed, max_iters=max_iters,
+            adapter_lr_mult=adapter_lr_mult,
             status=status, reason=reason, note=note))
 
     # ---- E1-E3: closed-set benchmark on the official split (RQ1, RQ2) -----
@@ -308,6 +317,26 @@ def plan() -> list[RunSpec]:
         status="pending", reason="SAM + LoRA is not implemented in models/factory.py",
         note="committed (proposal Objective 3); largest remaining implementation job")
 
+    # ---- E11e: EMSAM (Enhanced Multi-Scale SAM) ---------------------------
+    # A second SAM-based arm, following the paper most directly on this exact
+    # problem (Li et al. 2025, leaf-disease segmentation). In-domain standard
+    # split first: confirm it trains and lands in a sane range before spending
+    # LOCO folds on it. See models/emsam.py for what is kept from the paper
+    # (MAA / LFEM / FFM) and what is adapted (dense multi-class head).
+    add("E11e", "recommended", "emsam", "standard", None, "A2", "T1",
+        note="EMSAM: SAM-B + MAA adapters + LFEM/FFM fusion (Li et al. 2025)")
+
+    # E11f: the same arm with a 10x learning rate on the MAA adapters only.
+    # E11e used the base lr (6e-5) tuned for a fully pretrained model; the
+    # adapters are zero-initialised and were still near identity, so the arm
+    # under-segmented the *class* structure (in-domain mIoU 0.229 vs 0.405 for
+    # DeepLabV3+). The paper trains its adapters at 5e-4 (~8x). Only the adapter
+    # group is raised; the head keeps the base lr, since the other arms'
+    # randomly-initialised decoders already train fine at 6e-5.
+    add("E11f", "recommended", "emsam", "standard", None, "A2", "T1",
+        adapter_lr_mult=10.0,
+        note="EMSAM + 10x adapter LR: isolates the zero-init MAA adapter lr")
+
     # ---- E4d: leave-disease-out, the unconfounded disease-shift test ------
     for fold in LDO_CORE:
         add("E4d", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
@@ -391,6 +420,9 @@ def budget(runs: Optional[list[RunSpec]] = None,
 
 def config_dict(spec: RunSpec, base: str = "../_base.yaml") -> dict:
     """The YAML body for one run: inherits everything except the factor under test."""
+    optim = {"max_iters": spec.max_iters}
+    if spec.adapter_lr_mult != 1.0:
+        optim["adapter_lr_mult"] = spec.adapter_lr_mult
     return {
         "extends": base,
         "run": {
@@ -410,5 +442,5 @@ def config_dict(spec: RunSpec, base: str = "../_base.yaml") -> dict:
             "classes": "auto",
         },
         "aug": {"rung": spec.aug},
-        "optim": {"max_iters": spec.max_iters},
+        "optim": optim,
     }

@@ -53,7 +53,10 @@ BENCH = {"unet": ("unet", "resnet34"),
          # the PlantSeg paper's best architecture family (ConvNeXt-B, 40.69% mIoU).
          # Head held identical to the primary arm so the backbone is the only
          # variable; the UPerNet head variant cannot run on Apple MPS at all.
-         "cnxt": ("deeplabv3plus", "tu-convnext_base")}
+         "cnxt": ("deeplabv3plus", "tu-convnext_base"),
+         # the two SAM-based arms (models/sam_lora.py, models/emsam.py)
+         "samb": ("sam", "vit_b"),
+         "emsam": ("emsam", "vit_b")}
 NUM_CLASSES = 59
 
 

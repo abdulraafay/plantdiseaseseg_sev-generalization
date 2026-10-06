@@ -76,6 +76,10 @@ class OptimCfg:
     batch_size: int = 8
     grad_clip: float = 1.0
     amp: bool = True
+    # Extra LR multiplier for the frozen-encoder *adapter* params (EMSAM's MAA).
+    # The base lr is tuned for a fully pretrained model; a zero-initialised
+    # adapter must move faster to leave its identity init. 1.0 = no effect.
+    adapter_lr_mult: float = 1.0
     eval_every: int = 1000
     log_every: int = 50
     checkpoint_every: int = 2000
@@ -146,7 +150,7 @@ _NESTED: dict[type, dict[str, type]] = {
 
 ALLOWED: dict[str, set[str]] = {
     "split": {"standard", "loco", "leave_disease_out", "oracle"},
-    "arch": {"unet", "deeplabv3plus", "segformer", "upernet", "sam"},
+    "arch": {"unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam"},
     "loss": {"ce", "weighted_ce", "focal", "dice", "ce_dice", "focal_dice"},
     "optim": {"adamw", "sgd"},
     "sched": {"poly", "cosine"},
@@ -250,6 +254,7 @@ def validate_config(cfg: Config) -> None:
     need(cfg.optim.max_iters > 0, "optim.max_iters must be > 0")
     need(cfg.optim.batch_size > 0, "optim.batch_size must be > 0")
     need(cfg.optim.lr > 0, "optim.lr must be > 0")
+    need(cfg.optim.adapter_lr_mult > 0, "optim.adapter_lr_mult must be > 0")
     need(len(tuple(cfg.data.image_size)) == 2, "data.image_size must be [H, W]")
     need(cfg.eval.selection in ALLOWED["selection"],
          "eval.selection must be 'training_domain_val' (never select on the held-out domain)")

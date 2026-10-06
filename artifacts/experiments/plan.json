@@ -2197,6 +2197,42 @@
       "note": "committed (proposal Objective 3); largest remaining implementation job"
     },
     {
+      "run_id": "E11e_emsam_std_A2_T1_s0",
+      "exp": "E11e",
+      "tier": "recommended",
+      "arch": "emsam",
+      "encoder": "vit_b",
+      "split_name": "standard",
+      "fold": null,
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 9.0,
+      "config": "configs/generated/E11e_emsam_std_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "EMSAM: SAM-B + MAA adapters + LFEM/FFM fusion (Li et al. 2025)"
+    },
+    {
+      "run_id": "E11f_emsam_std_A2_T1_s0",
+      "exp": "E11f",
+      "tier": "recommended",
+      "arch": "emsam",
+      "encoder": "vit_b",
+      "split_name": "standard",
+      "fold": null,
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 9.0,
+      "config": "configs/generated/E11f_emsam_std_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "EMSAM + 10x adapter LR: isolates the zero-init MAA adapter lr"
+    },
+    {
       "run_id": "E4d_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0",
       "exp": "E4d",
       "tier": "core",
@@ -3257,20 +3293,20 @@
         "usd": 102.11
       },
       "recommended": {
-        "runs": 71,
-        "ready": 60,
+        "runs": 73,
+        "ready": 62,
         "pending": 11,
-        "t4_hours": 362.4,
-        "h100_hours": 45.3,
-        "usd": 126.39
+        "t4_hours": 380.4,
+        "h100_hours": 47.5,
+        "usd": 132.66
       },
       "full": {
-        "runs": 180,
-        "ready": 168,
+        "runs": 182,
+        "ready": 170,
         "pending": 12,
-        "t4_hours": 876.8,
-        "h100_hours": 109.6,
-        "usd": 305.78
+        "t4_hours": 894.8,
+        "h100_hours": 111.8,
+        "usd": 312.06
       }
     },
     "pending": [
