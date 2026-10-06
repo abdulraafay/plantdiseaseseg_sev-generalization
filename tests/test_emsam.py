@@ -207,3 +207,31 @@ def test_adapter_lr_multiplier_defaults_to_single_group():
     opt = build_optimizer(cfg, model)
     assert len(opt.param_groups) == 1
     assert opt.param_groups[0].get("lr_mult", 1.0) == 1.0
+
+
+def test_emsam2_capacity_variant_forward_and_freezing():
+    """The E13c variant: multi-scale decoder + wider adapters, encoder frozen."""
+    model = build_model("emsam2", "vit_b", classes=CLASSES, encoder_weights=None)
+    model.eval()
+    with torch.no_grad():
+        y = model(torch.randn(1, 3, 128, 128))
+    assert y.shape == (1, CLASSES, 128, 128)
+    assert num_classes(model) == CLASSES
+    assert model.multi_scale_decoder is True
+
+    # more trainable capacity than the base arm, but the SAM weights still frozen
+    base = build_model("emsam", "vit_b", classes=CLASSES, encoder_weights=None)
+    n2 = sum(p.numel() for p in model.parameters() if p.requires_grad)
+    n1 = sum(p.numel() for p in base.parameters() if p.requires_grad)
+    assert n2 > n1
+    trainable = [n for n, p in model.named_parameters() if p.requires_grad]
+    assert not any(n.startswith("encoder.") and ".adapters." not in n for n in trainable)
+    assert any(".adapters." in n for n in trainable)
+    assert any(n.startswith("up3.") for n in trainable)   # multi-scale decoder
+
+
+def test_emsam_original_arch_is_unchanged():
+    """Reproducibility: `emsam` must stay the single-scale architecture E13a/b ran."""
+    model = build_model("emsam", "vit_b", classes=CLASSES, encoder_weights=None)
+    assert model.multi_scale_decoder is False
+    assert not hasattr(model, "up3")

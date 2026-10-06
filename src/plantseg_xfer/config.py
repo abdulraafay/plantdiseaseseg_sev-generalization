@@ -150,7 +150,7 @@ _NESTED: dict[type, dict[str, type]] = {
 
 ALLOWED: dict[str, set[str]] = {
     "split": {"standard", "loco", "leave_disease_out", "oracle"},
-    "arch": {"unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam"},
+    "arch": {"unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam", "emsam2"},
     "loss": {"ce", "weighted_ce", "focal", "dice", "ce_dice", "focal_dice"},
     "optim": {"adamw", "sgd"},
     "sched": {"poly", "cosine"},

@@ -8,7 +8,7 @@ from __future__ import annotations
 
 DEFAULT_MEAN = (0.485, 0.456, 0.406)
 DEFAULT_STD = (0.229, 0.224, 0.225)
-ARCHS = ("unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam")
+ARCHS = ("unet", "deeplabv3plus", "segformer", "upernet", "sam", "emsam", "emsam2")
 
 # encoders handled outside smp (see models/sam_lora.py, models/emsam.py)
 SAM_ENCODERS = ("vit_b",)
@@ -33,6 +33,18 @@ def build_model(arch: str, encoder: str, classes: int,
 
         return EMSAMSegmenter(classes, encoder_name=encoder,
                               encoder_weights=encoder_weights)
+
+    if arch == "emsam2":
+        from .emsam import EMSAMSegmenter
+
+        # Capacity variant of the EMSAM arm: wider adapters (reduction 4), four
+        # per block, and the multi-scale U-Net decoder that uses the LFEM's
+        # 1/8, 1/4 and 1/2 stages as skips. E13a/E13b used the original
+        # architecture, so `emsam` is left untouched for reproducibility.
+        return EMSAMSegmenter(classes, encoder_name=encoder,
+                              encoder_weights=encoder_weights,
+                              maa_reduction=4, maa_per_block=4,
+                              multi_scale_decoder=True)
 
     import segmentation_models_pytorch as smp
 

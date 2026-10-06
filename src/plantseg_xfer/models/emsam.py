@@ -176,9 +176,37 @@ class LFEM(nn.Module):
         )
         self.proj = nn.Conv2d(c, out_ch, 1)
 
-    def forward(self, x: torch.Tensor) -> torch.Tensor:
-        f = self.stem(x)
-        return self.proj(f + self.dilate(f))
+    def forward(self, x: torch.Tensor):
+        """Return ``(stage_features, fused)``.
+
+        ``stage_features`` are the four stride-2 stage outputs (1/2, 1/4, 1/8,
+        1/16) so a multi-scale decoder can use them as U-Net-style skips;
+        ``fused`` is the 1/16 map projected to the neck width for the FFM.
+        """
+        feats = []
+        f = x
+        for stage in self.stem:
+            f = stage(f)
+            feats.append(f)
+        last = feats[-1]
+        return feats, self.proj(last + self.dilate(last))
+
+
+class UpBlock(nn.Module):
+    """One decoder step: bilinear upsample, concat an LFEM skip, two 3x3 convs."""
+
+    def __init__(self, in_ch: int, skip_ch: int, out_ch: int):
+        super().__init__()
+        self.conv = nn.Sequential(
+            nn.Conv2d(in_ch + skip_ch, out_ch, 3, padding=1, bias=False),
+            nn.GroupNorm(8, out_ch), nn.GELU(),
+            nn.Conv2d(out_ch, out_ch, 3, padding=1, bias=False),
+            nn.GroupNorm(8, out_ch), nn.GELU(),
+        )
+
+    def forward(self, x: torch.Tensor, skip: torch.Tensor) -> torch.Tensor:
+        x = F.interpolate(x, size=skip.shape[-2:], mode="bilinear", align_corners=False)
+        return self.conv(torch.cat([x, skip], dim=1))
 
 
 class SEBlock(nn.Module):
@@ -232,7 +260,8 @@ class EMSAMSegmenter(nn.Module):
                  encoder_weights: str | None = "imagenet", maa_reduction: int = 8,
                  maa_per_block: int = 2, attn_heads: int = 8,
                  decoder_channels: tuple[int, int] = (128, 64),
-                 lfem_widths: tuple[int, ...] = (32, 64, 128, 256)):
+                 lfem_widths: tuple[int, ...] = (32, 64, 128, 256),
+                 multi_scale_decoder: bool = False):
         super().__init__()
         if encoder_name not in SAM_ENCODERS:
             raise ValueError(
@@ -257,22 +286,38 @@ class EMSAMSegmenter(nn.Module):
 
         self.lfem = LFEM(3, neck_dim, lfem_widths)
         self.ffm = FFM(neck_dim, attn_heads)
+        self.multi_scale_decoder = bool(multi_scale_decoder)
 
-        c1, c2 = decoder_channels
-        self.decoder = nn.Sequential(
-            nn.Conv2d(neck_dim, c1, 3, padding=1, bias=False),
-            nn.GroupNorm(8, c1), nn.GELU(),
-            nn.Conv2d(c1, c2, 3, padding=1, bias=False),
-            nn.GroupNorm(8, c2), nn.GELU(),
-            nn.Conv2d(c2, classes, 1),
-        )
+        if self.multi_scale_decoder:
+            # U-Net-style decoder: the fused 1/16 map is upsampled and fused
+            # with the LFEM's 1/8, 1/4 and 1/2 stages, giving the class head the
+            # multi-scale context the single-scale SAM neck lacks. The final 1x1
+            # to `classes` stays the last Conv2d so factory.num_classes finds it.
+            s1, s2, s3 = lfem_widths[0], lfem_widths[1], lfem_widths[2]
+            self.up3 = UpBlock(neck_dim, s3, 128)
+            self.up2 = UpBlock(128, s2, 64)
+            self.up1 = UpBlock(64, s1, 32)
+            self.decoder = nn.Sequential(
+                nn.Conv2d(32, 32, 3, padding=1, bias=False),
+                nn.GroupNorm(8, 32), nn.GELU(),
+                nn.Conv2d(32, classes, 1),
+            )
+        else:
+            c1, c2 = decoder_channels
+            self.decoder = nn.Sequential(
+                nn.Conv2d(neck_dim, c1, 3, padding=1, bias=False),
+                nn.GroupNorm(8, c1), nn.GELU(),
+                nn.Conv2d(c1, c2, 3, padding=1, bias=False),
+                nn.GroupNorm(8, c2), nn.GELU(),
+                nn.Conv2d(c2, classes, 1),
+            )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         h, w = x.shape[-2:]
         global_map = self.encoder.forward_features(x)        # [B, 256, H/16, W/16]
         b, c, gh, gw = global_map.shape
 
-        local_map = self.lfem(x)
+        stage_feats, local_map = self.lfem(x)
         if local_map.shape[-2:] != (gh, gw):
             local_map = F.interpolate(local_map, size=(gh, gw), mode="bilinear",
                                       align_corners=False)
@@ -282,6 +327,14 @@ class EMSAMSegmenter(nn.Module):
         fused = self.ffm(global_tokens, local_tokens)           # [B, N, C]
 
         feature = fused.transpose(1, 2).reshape(b, c, gh, gw)
+        if self.multi_scale_decoder:
+            d = self.up3(feature, stage_feats[2])               # -> 1/8
+            d = self.up2(d, stage_feats[1])                     # -> 1/4
+            d = self.up1(d, stage_feats[0])                     # -> 1/2
+            if d.shape[-2:] != (h, w):
+                d = F.interpolate(d, size=(h, w), mode="bilinear", align_corners=False)
+            return self.decoder(d)
+
         logits = self.decoder(feature)
         if logits.shape[-2:] != (h, w):
             logits = F.interpolate(logits, size=(h, w), mode="bilinear",

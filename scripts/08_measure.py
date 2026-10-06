@@ -56,7 +56,8 @@ BENCH = {"unet": ("unet", "resnet34"),
          "cnxt": ("deeplabv3plus", "tu-convnext_base"),
          # the two SAM-based arms (models/sam_lora.py, models/emsam.py)
          "samb": ("sam", "vit_b"),
-         "emsam": ("emsam", "vit_b")}
+         "emsam": ("emsam", "vit_b"),
+         "emsam2": ("emsam2", "vit_b")}
 NUM_CLASSES = 59
 
 

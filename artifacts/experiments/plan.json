@@ -2377,6 +2377,24 @@
       "note": "EMSAM + 10x adapter LR: isolates the zero-init MAA adapter lr"
     },
     {
+      "run_id": "E13c_emsam2_std_A2_T1_s0",
+      "exp": "E13c",
+      "tier": "recommended",
+      "arch": "emsam2",
+      "encoder": "vit_b",
+      "split_name": "standard",
+      "fold": null,
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 11.3,
+      "config": "configs/generated/E13c_emsam2_std_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "EMSAM capacity variant: multi-scale decoder + wider MAA adapters"
+    },
+    {
       "run_id": "E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
@@ -3437,20 +3455,20 @@
         "usd": 89.84
       },
       "recommended": {
-        "runs": 81,
-        "ready": 62,
+        "runs": 82,
+        "ready": 63,
         "pending": 19,
-        "t4_hours": 380.4,
-        "h100_hours": 47.5,
-        "usd": 132.66
+        "t4_hours": 391.7,
+        "h100_hours": 49.0,
+        "usd": 136.61
       },
       "full": {
-        "runs": 190,
-        "ready": 122,
+        "runs": 191,
+        "ready": 123,
         "pending": 68,
-        "t4_hours": 683.6,
-        "h100_hours": 85.4,
-        "usd": 238.41
+        "t4_hours": 694.9,
+        "h100_hours": 86.9,
+        "usd": 242.35
       }
     },
     "pending": [

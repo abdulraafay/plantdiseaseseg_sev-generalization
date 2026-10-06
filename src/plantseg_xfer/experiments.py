@@ -62,6 +62,10 @@ ARCHS: dict[str, Arch] = {
     # (see models/emsam.py). Cost anchored on torch-counted FLOPs: 224.8 vs
     # SAM-B's 207.4 = +8% -> 9.0 T4-h.
     "emsam": Arch("emsam", "emsam", "vit_b", "emsam", 9.0),
+    # E13c capacity variant: wider adapters (reduction 4, four per block) and a
+    # multi-scale U-Net decoder. Cost anchored on measured FLOPs: 282.4 vs
+    # emsam's 224.8 = 1.26x -> 11.3 T4-h. Trainable params 33.2M vs 8.1M.
+    "emsam2": Arch("emsam2", "emsam2", "vit_b", "emsam2", 11.3),
 }
 
 BASE_ITERS = 20_000
@@ -360,6 +364,17 @@ def plan() -> list[RunSpec]:
     add("E13b", "recommended", "emsam", "standard", None, "A2", "T1",
         adapter_lr_mult=10.0,
         note="EMSAM + 10x adapter LR: isolates the zero-init MAA adapter lr")
+
+    # ---- E13c: EMSAM capacity variant -------------------------------------
+    # E13b closed most of the foreground-Dice gap to DeepLabV3+ but not the
+    # mIoU gap (0.369 vs 0.405). The cause is structural: SAM's ViT is
+    # single-scale and the head was two 3x3 convs + bilinear upsample, whereas
+    # every baseline has a multi-scale decoder. E13c adds (1) a U-Net-style
+    # decoder over the LFEM's 1/8, 1/4 and 1/2 stages and (2) 4x wider adapters
+    # (reduction 4, four per block). Same recipe otherwise, adapter LR 10x.
+    add("E13c", "recommended", "emsam2", "standard", None, "A2", "T1",
+        adapter_lr_mult=10.0,
+        note="EMSAM capacity variant: multi-scale decoder + wider MAA adapters")
 
     # ---- E8: leave-disease-out, the unconfounded disease-shift test ------
     for fold in LDO_CORE:
