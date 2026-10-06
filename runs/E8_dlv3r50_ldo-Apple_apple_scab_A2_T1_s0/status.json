@@ -1,10 +1,19 @@
 {
   "run_id": "E8_dlv3r50_ldo-Apple_apple_scab_A2_T1_s0",
-  "state": "running",
-  "iteration": 15000,
+  "state": "done",
+  "iteration": 20000,
   "max_iters": 20000,
-  "best_score": 0.7611158636280924,
-  "best_iteration": 15000,
+  "best_score": 0.7711690620156418,
+  "best_iteration": 17000,
   "device": "cuda",
-  "seconds": 1983.5
+  "seconds": 2658.7,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 614,
+    "foreground_dice": 0.7696477759164179,
+    "miou": 0.4254207731491216,
+    "macc": 0.6220586355802644,
+    "mae": 0.07474248184054993,
+    "r2": 0.6172876560565999
+  }
 }

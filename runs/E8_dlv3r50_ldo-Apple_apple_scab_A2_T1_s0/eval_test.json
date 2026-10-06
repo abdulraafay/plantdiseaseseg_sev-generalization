@@ -1,0 +1,2184 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Apple_apple_scab_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Apple::apple scab"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 17000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 166,
+    "num_classes": 59,
+    "miou": 0.4580457077143484,
+    "mdice": 0.4781042324244926,
+    "macc": 0.4721781768787094,
+    "aacc": 0.8542017419654203,
+    "n_classes_present": 2,
+    "foreground_iou": 0.4633690716573281,
+    "foreground_dice": 0.6332907817062756,
+    "foreground_precision": 0.5730633807964659,
+    "foreground_recall": 0.7076643812550834,
+    "mae": 0.05544800356209996,
+    "r2": 0.44346621794313446,
+    "bias": 0.022423204169215925,
+    "per_class": {
+      "iou": [
+        0.9160914154286968,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN
+      ],
+      "dice": [
+        0.9562084648489853,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN
+      ],
+      "recall": [
+        0.9443563537574188,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        39361583,
+        0,
+        0,
+        0,
+        4154321,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Apple",
+          "n": 166,
+          "mae": 0.055448,
+          "mae_norm": 0.58081,
+          "mean_gt": 0.095467,
+          "mean_pred": 0.11789,
+          "bias": 0.022423
+        }
+      ],
+      "disease": [
+        {
+          "name": "apple scab",
+          "n": 166,
+          "mae": 0.055448,
+          "mae_norm": 0.58081,
+          "mean_gt": 0.095467,
+          "mean_pred": 0.11789,
+          "bias": 0.022423
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6326191503863554,
+      "lo": 0.5726951927307149,
+      "hi": 0.6872724032581338,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.45794575037827245,
+      "lo": 0.45116528342249274,
+      "hi": 0.464071596628173,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.055532012296010215,
+      "lo": 0.04566940629338644,
+      "hi": 0.0673774454967085,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 0,
+      "n_eval": 166,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 4154321
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "apple_scab_18.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.015663,
+      "pred_sev": 0.049698
+    },
+    {
+      "name": "apple_scab_23.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.250626,
+      "pred_sev": 0.168285
+    },
+    {
+      "name": "apple_scab_32.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.131416,
+      "pred_sev": 0.005135
+    },
+    {
+      "name": "apple_scab_50.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.01902,
+      "pred_sev": 0.044434
+    },
+    {
+      "name": "apple_scab_51.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.014698,
+      "pred_sev": 0.030678
+    },
+    {
+      "name": "apple_scab_66.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.034897,
+      "pred_sev": 0.041946
+    },
+    {
+      "name": "apple_scab_77.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.058334,
+      "pred_sev": 0.084209
+    },
+    {
+      "name": "apple_scab_8.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.020683,
+      "pred_sev": 0.014099
+    },
+    {
+      "name": "apple_scab_85.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.003784,
+      "pred_sev": 0.002964
+    },
+    {
+      "name": "apple_scab_google_0000.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.029617,
+      "pred_sev": 0.053089
+    },
+    {
+      "name": "apple_scab_google_0018.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.027679,
+      "pred_sev": 0.135605
+    },
+    {
+      "name": "apple_scab_google_0020.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.051514,
+      "pred_sev": 0.094238
+    },
+    {
+      "name": "apple_scab_google_0023.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.058498,
+      "pred_sev": 0.041496
+    },
+    {
+      "name": "apple_scab_google_0031.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.109566,
+      "pred_sev": 0.212227
+    },
+    {
+      "name": "apple_scab_google_0037.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.20039,
+      "pred_sev": 0.226475
+    },
+    {
+      "name": "apple_scab_google_0045.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.098572,
+      "pred_sev": 0.084766
+    },
+    {
+      "name": "apple_scab_google_0065.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.046528,
+      "pred_sev": 0.034954
+    },
+    {
+      "name": "apple_scab_google_0106.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.036411,
+      "pred_sev": 0.111149
+    },
+    {
+      "name": "apple_scab_google_0107.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.086731,
+      "pred_sev": 0.131546
+    },
+    {
+      "name": "apple_scab_google_0119.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.021736,
+      "pred_sev": 0.025146
+    },
+    {
+      "name": "apple_scab_google_0124.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.005043,
+      "pred_sev": 0.010284
+    },
+    {
+      "name": "apple_scab_google_0130.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.058746,
+      "pred_sev": 0.079487
+    },
+    {
+      "name": "apple_scab_google_0132.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.008648,
+      "pred_sev": 0.034142
+    },
+    {
+      "name": "apple_scab_google_0153.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.006905,
+      "pred_sev": 0.021938
+    },
+    {
+      "name": "apple_scab_google_0203.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.142735,
+      "pred_sev": 0.175213
+    },
+    {
+      "name": "apple_scab_google_0230.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.199722,
+      "pred_sev": 0.198368
+    },
+    {
+      "name": "apple_scab_google_0244.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.149372,
+      "pred_sev": 0.210228
+    },
+    {
+      "name": "apple_scab_google_0245.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.400074,
+      "pred_sev": 0.470745
+    },
+    {
+      "name": "apple_scab_google_0247.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.031277,
+      "pred_sev": 0.069763
+    },
+    {
+      "name": "apple_scab_google_0270.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.142399,
+      "pred_sev": 0.157822
+    },
+    {
+      "name": "apple_scab_google_0283.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.032139,
+      "pred_sev": 0.03228
+    },
+    {
+      "name": "apple_scab_google_0284.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.001049,
+      "pred_sev": 0.061111
+    },
+    {
+      "name": "apple_scab_google_0297.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.016472,
+      "pred_sev": 0.05843
+    },
+    {
+      "name": "apple_scab_google_0305.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.042435,
+      "pred_sev": 0.039036
+    },
+    {
+      "name": "apple_scab_google_0320.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.089577,
+      "pred_sev": 0.084572
+    },
+    {
+      "name": "apple_scab_1.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.078831,
+      "pred_sev": 0.021259
+    },
+    {
+      "name": "apple_scab_118.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.03418,
+      "pred_sev": 0.1735
+    },
+    {
+      "name": "apple_scab_12.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.016941,
+      "pred_sev": 0.016125
+    },
+    {
+      "name": "apple_scab_13.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.013283,
+      "pred_sev": 0.03606
+    },
+    {
+      "name": "apple_scab_15.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.020927,
+      "pred_sev": 0.210678
+    },
+    {
+      "name": "apple_scab_21.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.006706,
+      "pred_sev": 0.035419
+    },
+    {
+      "name": "apple_scab_29.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.031467,
+      "pred_sev": 0.036831
+    },
+    {
+      "name": "apple_scab_30.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.148869,
+      "pred_sev": 0.14996
+    },
+    {
+      "name": "apple_scab_33.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.068878,
+      "pred_sev": 0.02013
+    },
+    {
+      "name": "apple_scab_38.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.241882,
+      "pred_sev": 0.138489
+    },
+    {
+      "name": "apple_scab_39.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.021919,
+      "pred_sev": 0.00333
+    },
+    {
+      "name": "apple_scab_4.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.02737,
+      "pred_sev": 0.083748
+    },
+    {
+      "name": "apple_scab_44.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.002438,
+      "pred_sev": 0.190319
+    },
+    {
+      "name": "apple_scab_47.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.021053,
+      "pred_sev": 0.027405
+    },
+    {
+      "name": "apple_scab_48.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.081482,
+      "pred_sev": 0.283497
+    },
+    {
+      "name": "apple_scab_52.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.11237,
+      "pred_sev": 0.202324
+    },
+    {
+      "name": "apple_scab_53.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.02639,
+      "pred_sev": 0.056194
+    },
+    {
+      "name": "apple_scab_54.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.259373,
+      "pred_sev": 0.253361
+    },
+    {
+      "name": "apple_scab_56.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.642784,
+      "pred_sev": 0.616413
+    },
+    {
+      "name": "apple_scab_60.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.032391,
+      "pred_sev": 0.048294
+    },
+    {
+      "name": "apple_scab_61.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.047127,
+      "pred_sev": 0.090069
+    },
+    {
+      "name": "apple_scab_62.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.011791,
+      "pred_sev": 0.041893
+    },
+    {
+      "name": "apple_scab_64.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.019035,
+      "pred_sev": 0.065121
+    },
+    {
+      "name": "apple_scab_68.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.012161,
+      "pred_sev": 0.367748
+    },
+    {
+      "name": "apple_scab_72.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.017078,
+      "pred_sev": 0.089264
+    },
+    {
+      "name": "apple_scab_73.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.129021,
+      "pred_sev": 0.147541
+    },
+    {
+      "name": "apple_scab_74.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.00462,
+      "pred_sev": 0.013115
+    },
+    {
+      "name": "apple_scab_82.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.003506,
+      "pred_sev": 0.01902
+    },
+    {
+      "name": "apple_scab_86.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.188389,
+      "pred_sev": 0.125313
+    },
+    {
+      "name": "apple_scab_9.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.014118,
+      "pred_sev": 0.012032
+    },
+    {
+      "name": "apple_scab_92.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.014523,
+      "pred_sev": 0.006813
+    },
+    {
+      "name": "apple_scab_95.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.140446,
+      "pred_sev": 0.03587
+    },
+    {
+      "name": "apple_scab_97.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.070953,
+      "pred_sev": 0.097034
+    },
+    {
+      "name": "apple_scab_google_0002.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.027313,
+      "pred_sev": 0.032864
+    },
+    {
+      "name": "apple_scab_google_0006.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.019646,
+      "pred_sev": 0.033894
+    },
+    {
+      "name": "apple_scab_google_0007.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.108223,
+      "pred_sev": 0.209175
+    },
+    {
+      "name": "apple_scab_google_0008.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.054333,
+      "pred_sev": 0.041893
+    },
+    {
+      "name": "apple_scab_google_0012.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.28476,
+      "pred_sev": 0.208424
+    },
+    {
+      "name": "apple_scab_google_0013.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.031532,
+      "pred_sev": 0.04385
+    },
+    {
+      "name": "apple_scab_google_0014.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.336571,
+      "pred_sev": 0.323524
+    },
+    {
+      "name": "apple_scab_google_0015.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.024506,
+      "pred_sev": 0.029957
+    },
+    {
+      "name": "apple_scab_google_0016.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.134342,
+      "pred_sev": 0.187927
+    },
+    {
+      "name": "apple_scab_google_0019.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.043716,
+      "pred_sev": 0.077698
+    },
+    {
+      "name": "apple_scab_google_0021.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.178757,
+      "pred_sev": 0.288963
+    },
+    {
+      "name": "apple_scab_google_0028.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.002766,
+      "pred_sev": 0.009483
+    },
+    {
+      "name": "apple_scab_google_0030.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.144474,
+      "pred_sev": 0.055119
+    },
+    {
+      "name": "apple_scab_google_0034.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.131481,
+      "pred_sev": 0.134792
+    },
+    {
+      "name": "apple_scab_google_0035.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.055386,
+      "pred_sev": 0.085255
+    },
+    {
+      "name": "apple_scab_google_0049.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.148964,
+      "pred_sev": 0.217548
+    },
+    {
+      "name": "apple_scab_google_0055.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.127354,
+      "pred_sev": 0.247307
+    },
+    {
+      "name": "apple_scab_google_0057.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.21307,
+      "pred_sev": 0.21146
+    },
+    {
+      "name": "apple_scab_google_0062.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.047878,
+      "pred_sev": 0.026428
+    },
+    {
+      "name": "apple_scab_google_0064.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.048759,
+      "pred_sev": 0.096157
+    },
+    {
+      "name": "apple_scab_google_0072.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.169426,
+      "pred_sev": 0.137501
+    },
+    {
+      "name": "apple_scab_google_0073.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.05489,
+      "pred_sev": 0.082973
+    },
+    {
+      "name": "apple_scab_google_0074.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.082726,
+      "pred_sev": 0.073112
+    },
+    {
+      "name": "apple_scab_google_0082.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.06596,
+      "pred_sev": 0.15509
+    },
+    {
+      "name": "apple_scab_google_0084.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.131767,
+      "pred_sev": 0.224052
+    },
+    {
+      "name": "apple_scab_google_0086.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.110981,
+      "pred_sev": 0.104092
+    },
+    {
+      "name": "apple_scab_google_0092.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.807533,
+      "pred_sev": 0.128334
+    },
+    {
+      "name": "apple_scab_google_0097.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.018013,
+      "pred_sev": 0.122875
+    },
+    {
+      "name": "apple_scab_google_0105.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.099365,
+      "pred_sev": 0.052753
+    },
+    {
+      "name": "apple_scab_google_0108.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.056171,
+      "pred_sev": 0.089497
+    },
+    {
+      "name": "apple_scab_google_0109.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.037746,
+      "pred_sev": 0.068695
+    },
+    {
+      "name": "apple_scab_google_0111.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.040733,
+      "pred_sev": 0.083012
+    },
+    {
+      "name": "apple_scab_google_0113.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.013577,
+      "pred_sev": 0.007771
+    },
+    {
+      "name": "apple_scab_google_0114.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.094795,
+      "pred_sev": 0.134193
+    },
+    {
+      "name": "apple_scab_google_0117.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.038723,
+      "pred_sev": 0.174194
+    },
+    {
+      "name": "apple_scab_google_0118.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.018284,
+      "pred_sev": 0.029972
+    },
+    {
+      "name": "apple_scab_google_0125.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.006817,
+      "pred_sev": 0.013596
+    },
+    {
+      "name": "apple_scab_google_0135.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.402794,
+      "pred_sev": 0.449089
+    },
+    {
+      "name": "apple_scab_google_0137.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.258705,
+      "pred_sev": 0.032322
+    },
+    {
+      "name": "apple_scab_google_0139.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.065723,
+      "pred_sev": 0.248421
+    },
+    {
+      "name": "apple_scab_google_0140.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.114662,
+      "pred_sev": 0.242908
+    },
+    {
+      "name": "apple_scab_google_0142.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.001705,
+      "pred_sev": 0.002254
+    },
+    {
+      "name": "apple_scab_google_0143.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.395756,
+      "pred_sev": 0.393692
+    },
+    {
+      "name": "apple_scab_google_0147.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.022114,
+      "pred_sev": 0.069221
+    },
+    {
+      "name": "apple_scab_google_0154.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.041569,
+      "pred_sev": 7.2e-05
+    },
+    {
+      "name": "apple_scab_google_0156.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.105137,
+      "pred_sev": 0.004356
+    },
+    {
+      "name": "apple_scab_google_0157.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.081841,
+      "pred_sev": 0.100735
+    },
+    {
+      "name": "apple_scab_google_0158.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.012398,
+      "pred_sev": 0.123909
+    },
+    {
+      "name": "apple_scab_google_0163.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.062931,
+      "pred_sev": 0.12011
+    },
+    {
+      "name": "apple_scab_google_0167.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.347828,
+      "pred_sev": 0.472149
+    },
+    {
+      "name": "apple_scab_google_0174.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.07169,
+      "pred_sev": 0.295856
+    },
+    {
+      "name": "apple_scab_google_0178.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.137135,
+      "pred_sev": 0.051071
+    },
+    {
+      "name": "apple_scab_google_0184.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.401424,
+      "pred_sev": 0.428692
+    },
+    {
+      "name": "apple_scab_google_0187.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.063412,
+      "pred_sev": 0.101383
+    },
+    {
+      "name": "apple_scab_google_0188.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.053822,
+      "pred_sev": 0.006104
+    },
+    {
+      "name": "apple_scab_google_0191.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.123234,
+      "pred_sev": 0.306797
+    },
+    {
+      "name": "apple_scab_google_0193.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.091522,
+      "pred_sev": 0.071404
+    },
+    {
+      "name": "apple_scab_google_0194.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.02911,
+      "pred_sev": 0.041229
+    },
+    {
+      "name": "apple_scab_google_0195.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.303505,
+      "pred_sev": 0.218555
+    },
+    {
+      "name": "apple_scab_google_0199.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.076778,
+      "pred_sev": 0.044514
+    },
+    {
+      "name": "apple_scab_google_0204.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.012337,
+      "pred_sev": 0.070095
+    },
+    {
+      "name": "apple_scab_google_0205.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.067001,
+      "pred_sev": 0.077118
+    },
+    {
+      "name": "apple_scab_google_0207.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.111923,
+      "pred_sev": 0.113842
+    },
+    {
+      "name": "apple_scab_google_0208.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.04401,
+      "pred_sev": 0.062233
+    },
+    {
+      "name": "apple_scab_google_0209.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.004799,
+      "pred_sev": 0.005146
+    },
+    {
+      "name": "apple_scab_google_0212.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.147865,
+      "pred_sev": 0.217461
+    },
+    {
+      "name": "apple_scab_google_0223.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.015701,
+      "pred_sev": 0.050411
+    },
+    {
+      "name": "apple_scab_google_0251.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.386635,
+      "pred_sev": 0.227352
+    },
+    {
+      "name": "apple_scab_google_0254.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.019234,
+      "pred_sev": 0.082211
+    },
+    {
+      "name": "apple_scab_google_0259.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.001766,
+      "pred_sev": 0.005169
+    },
+    {
+      "name": "apple_scab_google_0281.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.29649,
+      "pred_sev": 0.102451
+    },
+    {
+      "name": "apple_scab_google_0289.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.076427,
+      "pred_sev": 0.10062
+    },
+    {
+      "name": "apple_scab_google_0291.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.003349,
+      "pred_sev": 0.024105
+    },
+    {
+      "name": "apple_scab_google_0296.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.008949,
+      "pred_sev": 0.147041
+    },
+    {
+      "name": "apple_scab_google_0301.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.029606,
+      "pred_sev": 0.019791
+    },
+    {
+      "name": "apple_scab_google_0302.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.153885,
+      "pred_sev": 0.169819
+    },
+    {
+      "name": "apple_scab_google_0310.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.062393,
+      "pred_sev": 0.083439
+    },
+    {
+      "name": "apple_scab_google_0316.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.053337,
+      "pred_sev": 0.027431
+    },
+    {
+      "name": "apple_scab_google_0333.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.120049,
+      "pred_sev": 0.151226
+    },
+    {
+      "name": "apple_scab_google_0334.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.266537,
+      "pred_sev": 0.34251
+    },
+    {
+      "name": "apple_scab_11.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.017254,
+      "pred_sev": 0.026859
+    },
+    {
+      "name": "apple_scab_45.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.006027,
+      "pred_sev": 0.020428
+    },
+    {
+      "name": "apple_scab_google_0029.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.039516,
+      "pred_sev": 0.057079
+    },
+    {
+      "name": "apple_scab_google_0032.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.023754,
+      "pred_sev": 0.043968
+    },
+    {
+      "name": "apple_scab_google_0041.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.03801,
+      "pred_sev": 0.045662
+    },
+    {
+      "name": "apple_scab_google_0050.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.113503,
+      "pred_sev": 0.296307
+    },
+    {
+      "name": "apple_scab_google_0053.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.008713,
+      "pred_sev": 0.021015
+    },
+    {
+      "name": "apple_scab_google_0069.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.052338,
+      "pred_sev": 0.093254
+    },
+    {
+      "name": "apple_scab_google_0078.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.088287,
+      "pred_sev": 0.108437
+    },
+    {
+      "name": "apple_scab_google_0103.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.079697,
+      "pred_sev": 0.114563
+    },
+    {
+      "name": "apple_scab_google_0165.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.016342,
+      "pred_sev": 0.037773
+    },
+    {
+      "name": "apple_scab_google_0190.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.008465,
+      "pred_sev": 0.01638
+    },
+    {
+      "name": "apple_scab_google_0192.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.037025,
+      "pred_sev": 0.083687
+    },
+    {
+      "name": "apple_scab_google_0196.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.073166,
+      "pred_sev": 0.14632
+    },
+    {
+      "name": "apple_scab_google_0219.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.076561,
+      "pred_sev": 0.118187
+    },
+    {
+      "name": "apple_scab_google_0253.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.016258,
+      "pred_sev": 0.007477
+    },
+    {
+      "name": "apple_scab_google_0264.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.746338,
+      "pred_sev": 0.877304
+    },
+    {
+      "name": "apple_scab_google_0298.jpg",
+      "plant": "Apple",
+      "disease": "apple scab",
+      "gt_sev": 0.042542,
+      "pred_sev": 0.297554
+    }
+  ]
+}
