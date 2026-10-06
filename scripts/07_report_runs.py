@@ -36,7 +36,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--tier", default=None, choices=["core", "recommended", "full"])
-    ap.add_argument("--exp", default=None, help="filter by experiment id(s), e.g. E4 or E1,E2,E3")
+    ap.add_argument("--exp", default=None, help="filter by experiment id(s), e.g. E5 or E1,E2,E3")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--runs-dir", default=None)
     args = ap.parse_args()

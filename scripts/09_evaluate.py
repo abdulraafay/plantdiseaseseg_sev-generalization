@@ -234,7 +234,7 @@ def main() -> None:
 
     dirs = sorted(p.parent for p in root.glob("*/ckpt_best.pt"))
     if args.exp:
-        # exact-id match, so --exp E1 cannot sweep in E12/E13
+        # exact-id match, so --exp E1 cannot sweep in E10..E17
         wanted = {s.run_id for s in select(plan(), exp=args.exp)}
         dirs = [d for d in dirs if d.name in wanted]
     if not dirs:

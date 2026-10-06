@@ -2,7 +2,7 @@
 # One-shot pod startup for the plantseg-xfer experiment matrix.
 #
 #   bash scripts/cloud/startup.sh                 # set up only
-#   bash scripts/cloud/startup.sh --exp E13       # set up, then run E13 under tmux
+#   bash scripts/cloud/startup.sh --exp E6       # set up, then run E6 under tmux
 #   bash scripts/cloud/startup.sh core            # set up, then run the whole core tier
 #
 # Idempotent: safe to re-run after a pod restart. It does NOT delete anything.
@@ -85,7 +85,7 @@ uv run python scripts/08_measure.py --usd-per-hour "${USD_PER_HOUR:-0.79}" || tr
 echo
 echo "setup complete. Suggested next steps:"
 echo "  bash scripts/cloud/run_matrix.sh core --dry-run     # list without spending"
-echo "  bash scripts/cloud/run_matrix.sh core --exp E13     # run one phase"
+echo "  bash scripts/cloud/run_matrix.sh core --exp E6     # run one phase"
 echo
 
 # --------------------------------------------------------- 6. optional launch

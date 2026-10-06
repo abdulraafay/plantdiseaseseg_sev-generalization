@@ -3,7 +3,7 @@
 #
 #   bash scripts/cloud/run_matrix.sh core
 #   bash scripts/cloud/run_matrix.sh core --exp E1,E2,E3      # one phase at a time
-#   bash scripts/cloud/run_matrix.sh recommended --exp E4 --dry-run
+#   bash scripts/cloud/run_matrix.sh recommended --exp E5 --dry-run
 #
 # Safe to re-run: a run whose runs/<id>/status.json says "done" is skipped, and
 # a run that was interrupted resumes from its last checkpoint. That is the whole

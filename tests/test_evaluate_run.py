@@ -107,17 +107,17 @@ def test_summarise_all_pools_folds_per_experiment():
                 "metrics": {"foreground_dice": dice, "foreground_iou": dice, "miou": 0.1,
                             "macc": 0.2, "mae": mae, "r2": 0.0}}
     table = ev.summarise_all([
-        rec("E4_dlv3r50_loco-Apple_A2_T1_s0", "Apple", 0.60, 0.10),
-        rec("E4_dlv3r50_loco-Corn_A2_T1_s0", "Corn", 0.40, 0.20),
-        rec("E13_cnxtb_loco-Apple_A2_T1_s0", "Apple", 0.70, 0.05),
+        rec("E5_dlv3r50_loco-Apple_A2_T1_s0", "Apple", 0.60, 0.10),
+        rec("E5_dlv3r50_loco-Corn_A2_T1_s0", "Corn", 0.40, 0.20),
+        rec("E6_cnxtb_loco-Apple_A2_T1_s0", "Apple", 0.70, 0.05),
     ])
-    assert set(table) == {"E4", "E13"}
-    e4 = table["E4"]
-    assert e4["n_folds"] == 2
-    assert e4["foreground_dice"]["mean"] == pytest.approx(0.50)
-    assert e4["foreground_dice"]["sd"] == pytest.approx(0.1414, abs=1e-3)
+    assert set(table) == {"E5", "E6"}
+    e5 = table["E5"]
+    assert e5["n_folds"] == 2
+    assert e5["foreground_dice"]["mean"] == pytest.approx(0.50)
+    assert e5["foreground_dice"]["sd"] == pytest.approx(0.1414, abs=1e-3)
     # the worst fold is reported, not hidden by the mean
-    assert e4["worst_fold"]["fold"] == "Corn"
-    assert e4["worst_fold"]["foreground_dice"] == pytest.approx(0.40)
-    assert table["E13"]["n_folds"] == 1
-    assert table["E13"]["foreground_dice"]["sd"] == 0.0
+    assert e5["worst_fold"]["fold"] == "Corn"
+    assert e5["worst_fold"]["foreground_dice"] == pytest.approx(0.40)
+    assert table["E6"]["n_folds"] == 1
+    assert table["E6"]["foreground_dice"]["sd"] == 0.0

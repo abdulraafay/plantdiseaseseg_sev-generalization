@@ -45,13 +45,13 @@ IN_DOMAIN = {
     "U-Net / R34": "E1_unetr34_std_A2_T1_s0",
     "DeepLabV3+ / R50": "E2_dlv3r50_std_A2_T1_s0",
     "SegFormer / MiT-B2": "E3_segb2_std_A2_T1_s0",
-    "ConvNeXt-B": "E12_cnxtb_std_A2_T1_s0",
+    "ConvNeXt-B": "E4_cnxtb_std_A2_T1_s0",
 }
 IN_COLORS = [BLUE, ORANGE, GREEN, RED]
 PRIMARY = "DeepLabV3+ / R50"          # the LOCO backbone
 CONVNEXT = "ConvNeXt-B"                # the second LOCO backbone
-E4_PREFIX = "E4_dlv3r50_loco-"
-E13_PREFIX = "E13_cnxtb_loco-"
+PRIMARY_LOCO_PREFIX = "E5_dlv3r50_loco-"
+CONVNEXT_LOCO_PREFIX = "E6_cnxtb_loco-"
 
 
 # --------------------------------------------------------------------- helpers
@@ -65,13 +65,13 @@ def metrics(run_id: str) -> dict | None:
     return j["metrics"] if j else None
 
 
-def e4_runs() -> list[str]:
-    return sorted(p.name for p in RUNS.glob(E4_PREFIX + "*")
+def primary_loco_runs() -> list[str]:
+    return sorted(p.name for p in RUNS.glob(PRIMARY_LOCO_PREFIX + "*")
                   if (p / "eval_test.json").exists())
 
 
-def e13_runs() -> list[str]:
-    return sorted(p.name for p in RUNS.glob(E13_PREFIX + "*")
+def convnext_loco_runs() -> list[str]:
+    return sorted(p.name for p in RUNS.glob(CONVNEXT_LOCO_PREFIX + "*")
                   if (p / "eval_test.json").exists())
 
 
@@ -141,23 +141,23 @@ def fig02_in_domain() -> None:
 # ------------------------------------------------------------------- figure 03
 def fig03_gap() -> None:
     """RQ3 headline: in-domain vs leave-one-crop-out, for both backbones."""
-    e2 = metrics(IN_DOMAIN[PRIMARY])
-    e12 = metrics(IN_DOMAIN[CONVNEXT])
-    m4 = [metrics(r) for r in e4_runs()]
-    m13 = [metrics(r) for r in e13_runs()]
+    in_primary = metrics(IN_DOMAIN[PRIMARY])
+    in_convnext = metrics(IN_DOMAIN[CONVNEXT])
+    loco_primary = [metrics(r) for r in primary_loco_runs()]
+    loco_convnext = [metrics(r) for r in convnext_loco_runs()]
     panels = [("foreground_dice", "fg Dice"), ("mae", "severity MAE"), ("r2", "severity R²")]
     fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.2))
     rng = np.random.default_rng(0)
     for ax, (k, lab) in zip(axes, panels):
-        lo4 = np.array([mm[k] for mm in m4])
-        lo13 = np.array([mm[k] for mm in m13])
+        lo_primary = np.array([mm[k] for mm in loco_primary])
+        lo_convnext = np.array([mm[k] for mm in loco_convnext])
         xs = [0, 1, 2, 3]
-        vals = [e2[k], lo4.mean(), e12[k], lo13.mean()]
+        vals = [in_primary[k], lo_primary.mean(), in_convnext[k], lo_convnext.mean()]
         for x, v, a in zip(xs, vals, [1.0, 0.35, 1.0, 0.35]):
             ax.bar([x], [v], color=BLUE if x % 2 == 0 else RED, width=0.62, alpha=a)
-        ax.scatter(rng.normal(1, 0.05, len(lo4)), lo4, color=RED, s=24, zorder=3,
+        ax.scatter(rng.normal(1, 0.05, len(lo_primary)), lo_primary, color=RED, s=24, zorder=3,
                    edgecolor="white", linewidth=0.5)
-        ax.scatter(rng.normal(3, 0.05, len(lo13)), lo13, color=RED, s=24, zorder=3,
+        ax.scatter(rng.normal(3, 0.05, len(lo_convnext)), lo_convnext, color=RED, s=24, zorder=3,
                    edgecolor="white", linewidth=0.5)
         ax.set_xticks(xs)
         ax.set_xticklabels(["in-dom\n(E2)", "LOCO\n(E5, 14)", "in-dom\n(E4)", "LOCO\n(E6, 9)"],
@@ -166,7 +166,7 @@ def fig03_gap() -> None:
         ax.margins(y=0.18)
         lo_, hi_ = ax.get_ylim()
         for x, v in zip(xs, vals):
-            top = {1: max(v, lo4.max()), 3: max(v, lo13.max())}.get(x, v)
+            top = {1: max(v, lo_primary.max()), 3: max(v, lo_convnext.max())}.get(x, v)
             ax.text(x, top + 0.03 * (hi_ - lo_), f"{v:.3f}", ha="center", va="bottom", fontsize=8.5,
                     color=RED if x in (1, 3) else "black")
     fig.suptitle("Detection transfers; severity ranking does not — and a stronger backbone narrows, not closes, the gap", y=1.04)
@@ -176,7 +176,7 @@ def fig03_gap() -> None:
 # ------------------------------------------------------------------- figure 04
 def fig04_per_crop() -> None:
     """RQ3 per-crop: bimodality and the negative-R² folds."""
-    runs = e4_runs()
+    runs = primary_loco_runs()
     crops, dice, r2 = [], [], []
     for r in runs:
         mm = metrics(r)
@@ -212,10 +212,10 @@ def fig04_per_crop() -> None:
 def fig05_mechanism() -> None:
     """The precision/recall asymmetry predicts the severity-bias sign."""
     pts = []
-    for r in e4_runs():
+    for r in primary_loco_runs():
         mm = metrics(r)
         pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E5"))
-    for r in e13_runs():
+    for r in convnext_loco_runs():
         mm = metrics(r)
         pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E6"))
     xs = np.array([p[0] for p in pts]); ys = np.array([p[1] for p in pts])
@@ -252,8 +252,8 @@ def fig05_mechanism() -> None:
 # ------------------------------------------------------------------- figure 06
 def fig06_calibration() -> None:
     """Per-image severity calibration: a fold that works vs one that fails."""
-    cases = [("E4_dlv3r50_loco-Coffee_A2_T1_s0", "Coffee  (R² = +0.76)"),
-             ("E4_dlv3r50_loco-Wheat_A2_T1_s0", "Wheat  (R² = −0.30)")]
+    cases = [("E5_dlv3r50_loco-Coffee_A2_T1_s0", "Coffee  (R² = +0.76)"),
+             ("E5_dlv3r50_loco-Wheat_A2_T1_s0", "Wheat  (R² = −0.30)")]
     fig, axes = plt.subplots(1, 2, figsize=(11, 5))
     for ax, (rid, title) in zip(axes, cases):
         j = load(rid)
@@ -300,14 +300,14 @@ def fig07_invariance() -> None:
 
 def fig08_rescue() -> None:
     """Per-crop: ConvNeXt rescues the primary backbone's negative-R² folds."""
-    e4 = {crop_of(r): metrics(r) for r in e4_runs()}
-    e13 = {crop_of(r): metrics(r) for r in e13_runs()}
-    crops = sorted(e13, key=lambda c: e4[c]["r2"])
+    loco_primary = {crop_of(r): metrics(r) for r in primary_loco_runs()}
+    loco_convnext = {crop_of(r): metrics(r) for r in convnext_loco_runs()}
+    crops = sorted(loco_convnext, key=lambda c: loco_primary[c]["r2"])
     y = np.arange(len(crops))
     fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.9), sharey=True)
     for ax, key, lab in [(axes[0], "r2", "severity R²"), (axes[1], "foreground_dice", "foreground Dice")]:
         for i, c in enumerate(crops):
-            a, b = e4[c][key], e13[c][key]
+            a, b = loco_primary[c][key], loco_convnext[c][key]
             ax.plot([a, b], [i, i], color=GREY, lw=1.5, zorder=1)
             ax.scatter([a], [i], color=BLUE, s=58, zorder=3, edgecolor="white", linewidth=0.6)
             ax.scatter([b], [i], color=ORANGE, s=58, zorder=3, edgecolor="white", linewidth=0.6)

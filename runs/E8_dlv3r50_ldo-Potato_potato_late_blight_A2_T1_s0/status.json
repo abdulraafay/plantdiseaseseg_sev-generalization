@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7692810455424884,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2642.5,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 625,
+    "foreground_dice": 0.765699644582593,
+    "miou": 0.4075503871062273,
+    "macc": 0.6007706139661656,
+    "mae": 0.07515050048828124,
+    "r2": 0.6443908552898326
+  }
+}

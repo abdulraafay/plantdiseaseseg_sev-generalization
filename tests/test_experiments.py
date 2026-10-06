@@ -73,13 +73,13 @@ def test_ldo_fold_names_are_slugged_correctly():
 
 
 def test_leave_crop_out_covers_all_folds():
-    loco = {r.fold for r in select(plan(), exp="E4") if r.split_name == "loco"}
+    loco = {r.fold for r in select(plan(), exp="E5") if r.split_name == "loco"}
     assert loco == set(LOCO_FOLDS)
     assert len(LOCO_FOLDS) == 14
 
 
 def test_exp_filter_is_exact_and_accepts_several_ids():
-    # exact matching: "E1" must never pull in E12/E13
+    # exact matching: "E1" must never pull in E10..E17
     only_e1 = select(plan(), exp="E1")
     assert only_e1 and {r.exp for r in only_e1} == {"E1"}
     # a comma-separated list selects exactly those experiments
@@ -123,8 +123,8 @@ def test_tiers_are_cumulative_and_ordered():
 
 
 def test_make_id_is_stable_and_filesystem_safe():
-    rid = make_id("E4d", "dlv3", "leave_disease_out", "Apple::apple black rot", "A2", "T1", 0)
-    assert rid == "E4d_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0"
+    rid = make_id("E8", "dlv3", "leave_disease_out", "Apple::apple black rot", "A2", "T1", 0)
+    assert rid == "E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0"
     assert "::" not in rid and " " not in rid
 
 

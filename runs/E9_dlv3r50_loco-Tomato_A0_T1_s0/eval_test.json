@@ -1,0 +1,5584 @@
+{
+  "run_id": "E9_dlv3r50_loco-Tomato_A0_T1_s0",
+  "split": {
+    "name": "loco",
+    "fold": "Tomato"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 644,
+    "num_classes": 59,
+    "miou": 0.014882226225783184,
+    "mdice": 0.015848582890995725,
+    "macc": 0.13469784875422333,
+    "aacc": 0.7859659001548568,
+    "n_classes_present": 59,
+    "foreground_iou": 0.49973588037673755,
+    "foreground_dice": 0.6664318523221604,
+    "foreground_precision": 0.7019312992197748,
+    "foreground_recall": 0.6343502469958979,
+    "mae": 0.07313725370798052,
+    "r2": 0.4625303068394978,
+    "bias": -0.016842877642708535,
+    "per_class": {
+      "iou": [
+        0.8780513473212078,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9350663905687479,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9428849412795633,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        139287452,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5053520,
+        4031215,
+        4648431,
+        4279099,
+        6467374,
+        3329269,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Tomato",
+          "n": 644,
+          "mae": 0.073137,
+          "mae_norm": 0.418074,
+          "mean_gt": 0.174939,
+          "mean_pred": 0.158096,
+          "bias": -0.016843
+        }
+      ],
+      "disease": [
+        {
+          "name": "tomato bacterial leaf spot",
+          "n": 87,
+          "mae": 0.107137,
+          "mae_norm": 0.483507,
+          "mean_gt": 0.221582,
+          "mean_pred": 0.16176,
+          "bias": -0.059822
+        },
+        {
+          "name": "tomato early blight",
+          "n": 145,
+          "mae": 0.043428,
+          "mae_norm": 0.409492,
+          "mean_gt": 0.106054,
+          "mean_pred": 0.122566,
+          "bias": 0.016512
+        },
+        {
+          "name": "tomato late blight",
+          "n": 117,
+          "mae": 0.051948,
+          "mae_norm": 0.342759,
+          "mean_gt": 0.151559,
+          "mean_pred": 0.127121,
+          "bias": -0.024438
+        },
+        {
+          "name": "tomato leaf mold",
+          "n": 102,
+          "mae": 0.052949,
+          "mae_norm": 0.330861,
+          "mean_gt": 0.160034,
+          "mean_pred": 0.150761,
+          "bias": -0.009273
+        },
+        {
+          "name": "tomato mosaic virus",
+          "n": 41,
+          "mae": 0.14205,
+          "mae_norm": 0.885384,
+          "mean_gt": 0.160438,
+          "mean_pred": 0.248289,
+          "bias": 0.087851
+        },
+        {
+          "name": "tomato septoria leaf spot",
+          "n": 92,
+          "mae": 0.090609,
+          "mae_norm": 0.337886,
+          "mean_gt": 0.268164,
+          "mean_pred": 0.215499,
+          "bias": -0.052665
+        },
+        {
+          "name": "tomato yellow leaf curl virus",
+          "n": 60,
+          "mae": 0.097394,
+          "mae_norm": 0.460124,
+          "mean_gt": 0.211669,
+          "mean_pred": 0.161868,
+          "bias": -0.049802
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6666513876236759,
+      "lo": 0.6462740283715548,
+      "hi": 0.6866795462564714,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.01512113039077887,
+      "lo": 0.014784972225516283,
+      "hi": 0.015686790135413065,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.07301596031425903,
+      "lo": 0.06673036687862799,
+      "hi": 0.07978002329050383,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 0,
+      "n_eval": 87,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 5053520
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 0,
+      "n_eval": 145,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 4031215
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 0,
+      "n_eval": 117,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 4648431
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 0,
+      "n_eval": 102,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 4279099
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 0,
+      "n_eval": 92,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 6467374
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 0,
+      "n_eval": 60,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 3329269
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "tomato_bacterial_leaf_spot_120.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.029137,
+      "pred_sev": 0.021324
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_14.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.098957,
+      "pred_sev": 0.01897
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.324986,
+      "pred_sev": 0.159187
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_200.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.398033,
+      "pred_sev": 0.23624
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_31.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.036449,
+      "pred_sev": 0.084679
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_70.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.032181,
+      "pred_sev": 0.062187
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_71.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.066074,
+      "pred_sev": 0.030754
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_78.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.045025,
+      "pred_sev": 0.058784
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_9.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.160397,
+      "pred_sev": 0.017178
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0014.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.088745,
+      "pred_sev": 0.183212
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0020.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.255581,
+      "pred_sev": 0.110085
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0103.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.629292,
+      "pred_sev": 0.01498
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0195.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.749352,
+      "pred_sev": 0.538048
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0319.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.603786,
+      "pred_sev": 0.601349
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0405.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.031868,
+      "pred_sev": 0.00629
+    },
+    {
+      "name": "tomato_early_blight_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.055344,
+      "pred_sev": 0.027119
+    },
+    {
+      "name": "tomato_early_blight_118.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.251366,
+      "pred_sev": 0.275688
+    },
+    {
+      "name": "tomato_early_blight_136.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.038361,
+      "pred_sev": 0.014683
+    },
+    {
+      "name": "tomato_early_blight_14.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.03318,
+      "pred_sev": 0.020054
+    },
+    {
+      "name": "tomato_early_blight_155.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.129829,
+      "pred_sev": 0.060474
+    },
+    {
+      "name": "tomato_early_blight_159.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.086197,
+      "pred_sev": 0.059544
+    },
+    {
+      "name": "tomato_early_blight_160.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.31287,
+      "pred_sev": 0.261181
+    },
+    {
+      "name": "tomato_early_blight_172.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.101963,
+      "pred_sev": 0.068817
+    },
+    {
+      "name": "tomato_early_blight_173.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.075382,
+      "pred_sev": 0.082443
+    },
+    {
+      "name": "tomato_early_blight_191.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.047726,
+      "pred_sev": 0.052578
+    },
+    {
+      "name": "tomato_early_blight_202.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.175179,
+      "pred_sev": 0.136559
+    },
+    {
+      "name": "tomato_early_blight_321.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.011349,
+      "pred_sev": 0.021782
+    },
+    {
+      "name": "tomato_early_blight_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.060921,
+      "pred_sev": 0.085659
+    },
+    {
+      "name": "tomato_early_blight_62.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.151215,
+      "pred_sev": 0.116547
+    },
+    {
+      "name": "tomato_early_blight_671.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.101437,
+      "pred_sev": 0.172306
+    },
+    {
+      "name": "tomato_early_blight_96.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.078339,
+      "pred_sev": 0.213329
+    },
+    {
+      "name": "tomato_early_blight_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.07375,
+      "pred_sev": 0.098091
+    },
+    {
+      "name": "tomato_early_blight_google_0056.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.043961,
+      "pred_sev": 0.012066
+    },
+    {
+      "name": "tomato_early_blight_google_0059.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.219559,
+      "pred_sev": 0.256741
+    },
+    {
+      "name": "tomato_early_blight_google_0177.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.128468,
+      "pred_sev": 0.181011
+    },
+    {
+      "name": "tomato_early_blight_google_0188.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.106701,
+      "pred_sev": 0.194271
+    },
+    {
+      "name": "tomato_early_blight_google_0198.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.179863,
+      "pred_sev": 0.057865
+    },
+    {
+      "name": "tomato_early_blight_google_0209.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.02993,
+      "pred_sev": 0.04047
+    },
+    {
+      "name": "tomato_early_blight_google_0247.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.109417,
+      "pred_sev": 0.142326
+    },
+    {
+      "name": "tomato_early_blight_google_0249.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.011726,
+      "pred_sev": 0.018154
+    },
+    {
+      "name": "tomato_early_blight_google_0267.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.12788,
+      "pred_sev": 0.114563
+    },
+    {
+      "name": "tomato_early_blight_google_0273.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.13393,
+      "pred_sev": 0.11908
+    },
+    {
+      "name": "tomato_early_blight_google_0291.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.130016,
+      "pred_sev": 0.122044
+    },
+    {
+      "name": "tomato_early_blight_google_0319.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.029205,
+      "pred_sev": 0.026516
+    },
+    {
+      "name": "tomato_early_blight_google_0326.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.19944,
+      "pred_sev": 0.170517
+    },
+    {
+      "name": "tomato_early_blight_google_0355.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.155727,
+      "pred_sev": 0.377491
+    },
+    {
+      "name": "tomato_early_blight_google_0427.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.793198,
+      "pred_sev": 0.662895
+    },
+    {
+      "name": "tomato_late_blight_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.016956,
+      "pred_sev": 0.014156
+    },
+    {
+      "name": "tomato_late_blight_182.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.060829,
+      "pred_sev": 0.103504
+    },
+    {
+      "name": "tomato_late_blight_185.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.075115,
+      "pred_sev": 0.090199
+    },
+    {
+      "name": "tomato_late_blight_199.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.065926,
+      "pred_sev": 0.092548
+    },
+    {
+      "name": "tomato_late_blight_204.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.073288,
+      "pred_sev": 0.07407
+    },
+    {
+      "name": "tomato_late_blight_205.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.07563,
+      "pred_sev": 0.002354
+    },
+    {
+      "name": "tomato_late_blight_207.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.11689,
+      "pred_sev": 0.095013
+    },
+    {
+      "name": "tomato_late_blight_209.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.205555,
+      "pred_sev": 0.100113
+    },
+    {
+      "name": "tomato_late_blight_233.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.383709,
+      "pred_sev": 0.178265
+    },
+    {
+      "name": "tomato_late_blight_61.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.406948,
+      "pred_sev": 0.485626
+    },
+    {
+      "name": "tomato_late_blight_99.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.069054,
+      "pred_sev": 0.119236
+    },
+    {
+      "name": "tomato_late_blight_google_0045.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.173141,
+      "pred_sev": 0.187592
+    },
+    {
+      "name": "tomato_late_blight_google_0067.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.162651,
+      "pred_sev": 0.096935
+    },
+    {
+      "name": "tomato_late_blight_google_0080.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.198441,
+      "pred_sev": 0.166859
+    },
+    {
+      "name": "tomato_late_blight_google_0084.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.114178,
+      "pred_sev": 0.047874
+    },
+    {
+      "name": "tomato_late_blight_google_0118.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.033703,
+      "pred_sev": 0.020084
+    },
+    {
+      "name": "tomato_late_blight_google_0137.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.168304,
+      "pred_sev": 0.168869
+    },
+    {
+      "name": "tomato_late_blight_google_0217.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.077381,
+      "pred_sev": 0.080814
+    },
+    {
+      "name": "tomato_late_blight_google_0221.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.060162,
+      "pred_sev": 0.150391
+    },
+    {
+      "name": "tomato_leaf_mold_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.150623,
+      "pred_sev": 0.267014
+    },
+    {
+      "name": "tomato_leaf_mold_148.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.182415,
+      "pred_sev": 0.016811
+    },
+    {
+      "name": "tomato_leaf_mold_150.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.094864,
+      "pred_sev": 0.095856
+    },
+    {
+      "name": "tomato_leaf_mold_151.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.124397,
+      "pred_sev": 0.123241
+    },
+    {
+      "name": "tomato_leaf_mold_163.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.080544,
+      "pred_sev": 0.081242
+    },
+    {
+      "name": "tomato_leaf_mold_182.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.451618,
+      "pred_sev": 0.398949
+    },
+    {
+      "name": "tomato_leaf_mold_202.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.280201,
+      "pred_sev": 0.185032
+    },
+    {
+      "name": "tomato_leaf_mold_203.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.45948,
+      "pred_sev": 0.624088
+    },
+    {
+      "name": "tomato_leaf_mold_235.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.035278,
+      "pred_sev": 0.019203
+    },
+    {
+      "name": "tomato_leaf_mold_25.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.190319,
+      "pred_sev": 0.211575
+    },
+    {
+      "name": "tomato_leaf_mold_259.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.102757,
+      "pred_sev": 0.189869
+    },
+    {
+      "name": "tomato_leaf_mold_265.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.205082,
+      "pred_sev": 0.162334
+    },
+    {
+      "name": "tomato_leaf_mold_277.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.050793,
+      "pred_sev": 0.053989
+    },
+    {
+      "name": "tomato_leaf_mold_31.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.069481,
+      "pred_sev": 0.060223
+    },
+    {
+      "name": "tomato_leaf_mold_59.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.17942,
+      "pred_sev": 0.169308
+    },
+    {
+      "name": "tomato_leaf_mold_google_0002.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.155819,
+      "pred_sev": 0.160152
+    },
+    {
+      "name": "tomato_leaf_mold_google_0024.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.26783,
+      "pred_sev": 0.482746
+    },
+    {
+      "name": "tomato_leaf_mold_google_0051.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.111076,
+      "pred_sev": 0.058453
+    },
+    {
+      "name": "tomato_mosaic_virus_143.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.071392,
+      "pred_sev": 0.141636
+    },
+    {
+      "name": "tomato_mosaic_virus_15.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.538372,
+      "pred_sev": 0.057953
+    },
+    {
+      "name": "tomato_mosaic_virus_16.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.204418,
+      "pred_sev": 0.217285
+    },
+    {
+      "name": "tomato_mosaic_virus_194.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.222363,
+      "pred_sev": 0.4869
+    },
+    {
+      "name": "tomato_mosaic_virus_25.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.164536,
+      "pred_sev": 0.102722
+    },
+    {
+      "name": "tomato_mosaic_virus_33.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.143391,
+      "pred_sev": 0.17683
+    },
+    {
+      "name": "tomato_mosaic_virus_55.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.483723,
+      "pred_sev": 0.570549
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0049.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.607853,
+      "pred_sev": 0.521404
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0140.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.132622,
+      "pred_sev": 0.090923
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.041622,
+      "pred_sev": 0.073746
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.019081,
+      "pred_sev": 0.00251
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_20.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.047104,
+      "pred_sev": 0.046436
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_243.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.041325,
+      "pred_sev": 0.041611
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_61.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.209751,
+      "pred_sev": 0.072559
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_63.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.363144,
+      "pred_sev": 0.233673
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_80.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.700047,
+      "pred_sev": 0.680508
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.110195,
+      "pred_sev": 0.069942
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0022.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.215183,
+      "pred_sev": 0.163555
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0023.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.132706,
+      "pred_sev": 0.206924
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0027.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.608204,
+      "pred_sev": 0.355927
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0033.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.392124,
+      "pred_sev": 0.072697
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0045.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.366314,
+      "pred_sev": 0.240124
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0051.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.073669,
+      "pred_sev": 0.133278
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0061.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.278141,
+      "pred_sev": 0.327042
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0070.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.330914,
+      "pred_sev": 0.295883
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0128.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.280079,
+      "pred_sev": 0.204662
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0208.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.205837,
+      "pred_sev": 0.328926
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_15.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.277203,
+      "pred_sev": 0.10297
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_17.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.168049,
+      "pred_sev": 0.044109
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.244419,
+      "pred_sev": 0.202641
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_227.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.300743,
+      "pred_sev": 0.259747
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_44.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.201603,
+      "pred_sev": 0.12215
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_62.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.292713,
+      "pred_sev": 0.252567
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_99.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.152447,
+      "pred_sev": 0.074303
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0010.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.171326,
+      "pred_sev": 0.094826
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.144592,
+      "pred_sev": 0.004574
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0032.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.047062,
+      "pred_sev": 0.021065
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0037.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.368412,
+      "pred_sev": 0.314041
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0061.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.113602,
+      "pred_sev": 0.135349
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0146.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.005779,
+      "pred_sev": 1.5e-05
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0162.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.286964,
+      "pred_sev": 0.388943
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_1.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.01852,
+      "pred_sev": 0.020073
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.61668,
+      "pred_sev": 0.43718
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_102.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.523479,
+      "pred_sev": 0.306324
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_104.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.215652,
+      "pred_sev": 0.283886
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_11.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.273014,
+      "pred_sev": 0.00639
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_122.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.037556,
+      "pred_sev": 0.049732
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_127.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.006611,
+      "pred_sev": 0.067879
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_128.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.314869,
+      "pred_sev": 0.016491
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_147.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.018501,
+      "pred_sev": 0.029293
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_15.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.284309,
+      "pred_sev": 0.091812
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_153.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.028786,
+      "pred_sev": 0.012558
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_16.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.119263,
+      "pred_sev": 0.001873
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_168.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.345642,
+      "pred_sev": 0.282207
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_169.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.117313,
+      "pred_sev": 0.015381
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_17.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.273582,
+      "pred_sev": 0.287949
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_175.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.386902,
+      "pred_sev": 0.292751
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_176.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.540936,
+      "pred_sev": 0.420902
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.044804,
+      "pred_sev": 0.003639
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_184.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.05484,
+      "pred_sev": 0.101067
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_185.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.413448,
+      "pred_sev": 0.378822
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_198.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.235001,
+      "pred_sev": 0.213165
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.389538,
+      "pred_sev": 0.340832
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_32.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.120869,
+      "pred_sev": 0.2216
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_33.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.007202,
+      "pred_sev": 0.009274
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_36.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.128387,
+      "pred_sev": 0.170589
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.438396,
+      "pred_sev": 0.47216
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_42.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.475395,
+      "pred_sev": 0.293625
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_44.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.241371,
+      "pred_sev": 0.072727
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.137363,
+      "pred_sev": 0.094494
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_51.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.114017,
+      "pred_sev": 0.058949
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_57.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.024662,
+      "pred_sev": 0.007103
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.228207,
+      "pred_sev": 0.039585
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_64.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.084846,
+      "pred_sev": 0.009235
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_65.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.023792,
+      "pred_sev": 0.104023
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.422844,
+      "pred_sev": 0.298988
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_76.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.006618,
+      "pred_sev": 0.010113
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_77.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.246941,
+      "pred_sev": 0.285595
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_8.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.009731,
+      "pred_sev": 0.001682
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_80.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.017601,
+      "pred_sev": 0.000637
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_81.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.010849,
+      "pred_sev": 0.001884
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_97.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.115765,
+      "pred_sev": 0.432648
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.257755,
+      "pred_sev": 0.042747
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0004.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.318737,
+      "pred_sev": 0.221073
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0017.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.032795,
+      "pred_sev": 0.107334
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.254219,
+      "pred_sev": 0.078304
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0033.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.084454,
+      "pred_sev": 0.069828
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0034.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.23177,
+      "pred_sev": 0.096771
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0036.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.022457,
+      "pred_sev": 0.008465
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0037.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.179153,
+      "pred_sev": 0.25663
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0040.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.196663,
+      "pred_sev": 0.316929
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0050.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.276154,
+      "pred_sev": 0.305756
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0051.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.772312,
+      "pred_sev": 0.223129
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0060.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.134605,
+      "pred_sev": 0.1175
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0061.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.374821,
+      "pred_sev": 0.318447
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0091.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.515186,
+      "pred_sev": 0.234661
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0111.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.163475,
+      "pred_sev": 0.099277
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0113.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.155346,
+      "pred_sev": 0.129513
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0144.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.216686,
+      "pred_sev": 0.0075
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0150.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.052559,
+      "pred_sev": 0.01376
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0254.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.251743,
+      "pred_sev": 0.19408
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0315.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.419998,
+      "pred_sev": 0.179443
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0324.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.275719,
+      "pred_sev": 0.401894
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0338.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.193176,
+      "pred_sev": 0.289871
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0411.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.322601,
+      "pred_sev": 0.014595
+    },
+    {
+      "name": "tomato_early_blight_12.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.20784,
+      "pred_sev": 0.060299
+    },
+    {
+      "name": "tomato_early_blight_120.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.104504,
+      "pred_sev": 0.080959
+    },
+    {
+      "name": "tomato_early_blight_121.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.435223,
+      "pred_sev": 0.524487
+    },
+    {
+      "name": "tomato_early_blight_127.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.054417,
+      "pred_sev": 0.064072
+    },
+    {
+      "name": "tomato_early_blight_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.090755,
+      "pred_sev": 0.014
+    },
+    {
+      "name": "tomato_early_blight_130.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.018124,
+      "pred_sev": 0.026546
+    },
+    {
+      "name": "tomato_early_blight_137.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.309204,
+      "pred_sev": 0.307709
+    },
+    {
+      "name": "tomato_early_blight_140.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.062519,
+      "pred_sev": 0.142647
+    },
+    {
+      "name": "tomato_early_blight_165.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.080658,
+      "pred_sev": 0.081524
+    },
+    {
+      "name": "tomato_early_blight_178.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.085529,
+      "pred_sev": 0.117279
+    },
+    {
+      "name": "tomato_early_blight_179.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.007385,
+      "pred_sev": 0.01973
+    },
+    {
+      "name": "tomato_early_blight_182.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.107147,
+      "pred_sev": 0.141708
+    },
+    {
+      "name": "tomato_early_blight_183.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.091591,
+      "pred_sev": 0.163662
+    },
+    {
+      "name": "tomato_early_blight_186.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.111916,
+      "pred_sev": 0.106098
+    },
+    {
+      "name": "tomato_early_blight_189.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.04483,
+      "pred_sev": 0.09676
+    },
+    {
+      "name": "tomato_early_blight_19.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.089752,
+      "pred_sev": 0.083981
+    },
+    {
+      "name": "tomato_early_blight_193.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.031841,
+      "pred_sev": 0.014301
+    },
+    {
+      "name": "tomato_early_blight_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.006271,
+      "pred_sev": 0.348339
+    },
+    {
+      "name": "tomato_early_blight_21.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.012096,
+      "pred_sev": 0.015423
+    },
+    {
+      "name": "tomato_early_blight_210.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.038052,
+      "pred_sev": 0.037468
+    },
+    {
+      "name": "tomato_early_blight_212.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.139343,
+      "pred_sev": 0.198532
+    },
+    {
+      "name": "tomato_early_blight_216.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.021358,
+      "pred_sev": 0.014084
+    },
+    {
+      "name": "tomato_early_blight_219.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.045017,
+      "pred_sev": 0.067787
+    },
+    {
+      "name": "tomato_early_blight_221.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.442371,
+      "pred_sev": 0.423882
+    },
+    {
+      "name": "tomato_early_blight_227.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.03323,
+      "pred_sev": 0.013481
+    },
+    {
+      "name": "tomato_early_blight_242.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.045254,
+      "pred_sev": 0.017666
+    },
+    {
+      "name": "tomato_early_blight_25.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.144775,
+      "pred_sev": 0.138947
+    },
+    {
+      "name": "tomato_early_blight_251.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.028786,
+      "pred_sev": 0.027973
+    },
+    {
+      "name": "tomato_early_blight_29.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.037266,
+      "pred_sev": 0.043251
+    },
+    {
+      "name": "tomato_early_blight_316.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.07579,
+      "pred_sev": 0.092861
+    },
+    {
+      "name": "tomato_early_blight_39.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.119312,
+      "pred_sev": 0.115395
+    },
+    {
+      "name": "tomato_early_blight_43.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.21722,
+      "pred_sev": 0.187252
+    },
+    {
+      "name": "tomato_early_blight_55.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.534164,
+      "pred_sev": 0.524513
+    },
+    {
+      "name": "tomato_early_blight_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.019009,
+      "pred_sev": 0.114445
+    },
+    {
+      "name": "tomato_early_blight_66.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.07885,
+      "pred_sev": 0.08234
+    },
+    {
+      "name": "tomato_early_blight_67.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.077847,
+      "pred_sev": 0.043396
+    },
+    {
+      "name": "tomato_early_blight_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.031738,
+      "pred_sev": 0.035507
+    },
+    {
+      "name": "tomato_early_blight_86.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.036144,
+      "pred_sev": 0.036709
+    },
+    {
+      "name": "tomato_early_blight_93.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.285282,
+      "pred_sev": 0.381958
+    },
+    {
+      "name": "tomato_early_blight_google_0003.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.058895,
+      "pred_sev": 0.121361
+    },
+    {
+      "name": "tomato_early_blight_google_0007.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.250839,
+      "pred_sev": 0.325848
+    },
+    {
+      "name": "tomato_early_blight_google_0013.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.06406,
+      "pred_sev": 0.055901
+    },
+    {
+      "name": "tomato_early_blight_google_0014.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.043087,
+      "pred_sev": 0.059338
+    },
+    {
+      "name": "tomato_early_blight_google_0015.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.176888,
+      "pred_sev": 0.137302
+    },
+    {
+      "name": "tomato_early_blight_google_0018.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.278973,
+      "pred_sev": 0.395123
+    },
+    {
+      "name": "tomato_early_blight_google_0020.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.164089,
+      "pred_sev": 0.205719
+    },
+    {
+      "name": "tomato_early_blight_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.122398,
+      "pred_sev": 0.105453
+    },
+    {
+      "name": "tomato_early_blight_google_0024.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.156231,
+      "pred_sev": 0.240242
+    },
+    {
+      "name": "tomato_early_blight_google_0032.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.092121,
+      "pred_sev": 0.282845
+    },
+    {
+      "name": "tomato_early_blight_google_0033.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.147659,
+      "pred_sev": 0.014694
+    },
+    {
+      "name": "tomato_early_blight_google_0036.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.071659,
+      "pred_sev": 0.060818
+    },
+    {
+      "name": "tomato_early_blight_google_0040.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.042999,
+      "pred_sev": 0.041889
+    },
+    {
+      "name": "tomato_early_blight_google_0042.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.183441,
+      "pred_sev": 0.480171
+    },
+    {
+      "name": "tomato_early_blight_google_0043.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.00975,
+      "pred_sev": 0.013493
+    },
+    {
+      "name": "tomato_early_blight_google_0047.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.056843,
+      "pred_sev": 0.046867
+    },
+    {
+      "name": "tomato_early_blight_google_0053.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.143608,
+      "pred_sev": 0.306931
+    },
+    {
+      "name": "tomato_early_blight_google_0055.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.074337,
+      "pred_sev": 0.072807
+    },
+    {
+      "name": "tomato_early_blight_google_0071.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.12389,
+      "pred_sev": 0.191006
+    },
+    {
+      "name": "tomato_early_blight_google_0073.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.018597,
+      "pred_sev": 0.078312
+    },
+    {
+      "name": "tomato_early_blight_google_0076.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.015583,
+      "pred_sev": 0.016247
+    },
+    {
+      "name": "tomato_early_blight_google_0077.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.061428,
+      "pred_sev": 0.075165
+    },
+    {
+      "name": "tomato_early_blight_google_0081.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.035629,
+      "pred_sev": 0.044556
+    },
+    {
+      "name": "tomato_early_blight_google_0093.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.161503,
+      "pred_sev": 0.186985
+    },
+    {
+      "name": "tomato_early_blight_google_0098.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.083347,
+      "pred_sev": 0.091484
+    },
+    {
+      "name": "tomato_early_blight_google_0099.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.098015,
+      "pred_sev": 0.180649
+    },
+    {
+      "name": "tomato_early_blight_google_0101.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.237232,
+      "pred_sev": 0.387871
+    },
+    {
+      "name": "tomato_early_blight_google_0103.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.072334,
+      "pred_sev": 0.058159
+    },
+    {
+      "name": "tomato_early_blight_google_0117.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.018532,
+      "pred_sev": 0.073391
+    },
+    {
+      "name": "tomato_early_blight_google_0123.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.132912,
+      "pred_sev": 0.13438
+    },
+    {
+      "name": "tomato_early_blight_google_0130.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.012928,
+      "pred_sev": 0.062805
+    },
+    {
+      "name": "tomato_early_blight_google_0139.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.084591,
+      "pred_sev": 0.046345
+    },
+    {
+      "name": "tomato_early_blight_google_0140.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.033264,
+      "pred_sev": 0.059292
+    },
+    {
+      "name": "tomato_early_blight_google_0143.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.116856,
+      "pred_sev": 0.153564
+    },
+    {
+      "name": "tomato_early_blight_google_0145.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.144066,
+      "pred_sev": 0.118004
+    },
+    {
+      "name": "tomato_early_blight_google_0146.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.017189,
+      "pred_sev": 0.007244
+    },
+    {
+      "name": "tomato_early_blight_google_0149.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.088352,
+      "pred_sev": 0.076778
+    },
+    {
+      "name": "tomato_early_blight_google_0173.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.051075,
+      "pred_sev": 0.055706
+    },
+    {
+      "name": "tomato_early_blight_google_0178.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.146248,
+      "pred_sev": 0.154602
+    },
+    {
+      "name": "tomato_early_blight_google_0179.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.097519,
+      "pred_sev": 0.093998
+    },
+    {
+      "name": "tomato_early_blight_google_0181.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.029118,
+      "pred_sev": 0.035751
+    },
+    {
+      "name": "tomato_early_blight_google_0183.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.035908,
+      "pred_sev": 0.020351
+    },
+    {
+      "name": "tomato_early_blight_google_0200.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.094841,
+      "pred_sev": 0.06715
+    },
+    {
+      "name": "tomato_early_blight_google_0211.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.062901,
+      "pred_sev": 0.042
+    },
+    {
+      "name": "tomato_early_blight_google_0219.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.089973,
+      "pred_sev": 0.073345
+    },
+    {
+      "name": "tomato_early_blight_google_0224.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.147892,
+      "pred_sev": 0.042557
+    },
+    {
+      "name": "tomato_early_blight_google_0246.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.041046,
+      "pred_sev": 0.120987
+    },
+    {
+      "name": "tomato_early_blight_google_0258.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.067032,
+      "pred_sev": 0.029144
+    },
+    {
+      "name": "tomato_early_blight_google_0259.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.021,
+      "pred_sev": 0.028221
+    },
+    {
+      "name": "tomato_early_blight_google_0260.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.042389,
+      "pred_sev": 0.112225
+    },
+    {
+      "name": "tomato_early_blight_google_0305.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.140392,
+      "pred_sev": 0.272667
+    },
+    {
+      "name": "tomato_early_blight_google_0322.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.116825,
+      "pred_sev": 0.244381
+    },
+    {
+      "name": "tomato_early_blight_google_0347.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.147823,
+      "pred_sev": 0.401062
+    },
+    {
+      "name": "tomato_early_blight_google_0349.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.170971,
+      "pred_sev": 0.191437
+    },
+    {
+      "name": "tomato_early_blight_google_0353.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.130344,
+      "pred_sev": 0.132812
+    },
+    {
+      "name": "tomato_early_blight_google_0358.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.025589,
+      "pred_sev": 0.018833
+    },
+    {
+      "name": "tomato_early_blight_google_0386.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.090511,
+      "pred_sev": 0.155903
+    },
+    {
+      "name": "tomato_early_blight_google_0397.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.0256,
+      "pred_sev": 0.027603
+    },
+    {
+      "name": "tomato_late_blight_100.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.45948,
+      "pred_sev": 0.411625
+    },
+    {
+      "name": "tomato_late_blight_107.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.049503,
+      "pred_sev": 0.035412
+    },
+    {
+      "name": "tomato_late_blight_122.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.008324,
+      "pred_sev": 0.011272
+    },
+    {
+      "name": "tomato_late_blight_127.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.071281,
+      "pred_sev": 0.242268
+    },
+    {
+      "name": "tomato_late_blight_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.064442,
+      "pred_sev": 0.114655
+    },
+    {
+      "name": "tomato_late_blight_130.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.097473,
+      "pred_sev": 0.006371
+    },
+    {
+      "name": "tomato_late_blight_135.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.040863,
+      "pred_sev": 0.030785
+    },
+    {
+      "name": "tomato_late_blight_159.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.364872,
+      "pred_sev": 0.182487
+    },
+    {
+      "name": "tomato_late_blight_16.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.155197,
+      "pred_sev": 0.113083
+    },
+    {
+      "name": "tomato_late_blight_162.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.218803,
+      "pred_sev": 0.172966
+    },
+    {
+      "name": "tomato_late_blight_163.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.120113,
+      "pred_sev": 0.146896
+    },
+    {
+      "name": "tomato_late_blight_166.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.044952,
+      "pred_sev": 0.048248
+    },
+    {
+      "name": "tomato_late_blight_168.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.445618,
+      "pred_sev": 0.350597
+    },
+    {
+      "name": "tomato_late_blight_170.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.204643,
+      "pred_sev": 0.067043
+    },
+    {
+      "name": "tomato_late_blight_171.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.059124,
+      "pred_sev": 0.03825
+    },
+    {
+      "name": "tomato_late_blight_173.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.33493,
+      "pred_sev": 0.338524
+    },
+    {
+      "name": "tomato_late_blight_175.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.173531,
+      "pred_sev": 0.204357
+    },
+    {
+      "name": "tomato_late_blight_179.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.170544,
+      "pred_sev": 0.119347
+    },
+    {
+      "name": "tomato_late_blight_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.104073,
+      "pred_sev": 0.036915
+    },
+    {
+      "name": "tomato_late_blight_186.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.079781,
+      "pred_sev": 0.083965
+    },
+    {
+      "name": "tomato_late_blight_189.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.241489,
+      "pred_sev": 0.087967
+    },
+    {
+      "name": "tomato_late_blight_190.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.023418,
+      "pred_sev": 0.009747
+    },
+    {
+      "name": "tomato_late_blight_198.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.145596,
+      "pred_sev": 0.180992
+    },
+    {
+      "name": "tomato_late_blight_203.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.037781,
+      "pred_sev": 0.134739
+    },
+    {
+      "name": "tomato_late_blight_216.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.06147,
+      "pred_sev": 0.031948
+    },
+    {
+      "name": "tomato_late_blight_217.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.529552,
+      "pred_sev": 0.358372
+    },
+    {
+      "name": "tomato_late_blight_220.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.378937,
+      "pred_sev": 0.294605
+    },
+    {
+      "name": "tomato_late_blight_223.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.051407,
+      "pred_sev": 0.060566
+    },
+    {
+      "name": "tomato_late_blight_234.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.474392,
+      "pred_sev": 0.290356
+    },
+    {
+      "name": "tomato_late_blight_238.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.192345,
+      "pred_sev": 0.174946
+    },
+    {
+      "name": "tomato_late_blight_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.223705,
+      "pred_sev": 0.211819
+    },
+    {
+      "name": "tomato_late_blight_246.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.337566,
+      "pred_sev": 0.240326
+    },
+    {
+      "name": "tomato_late_blight_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.046169,
+      "pred_sev": 0.014961
+    },
+    {
+      "name": "tomato_late_blight_30.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.209381,
+      "pred_sev": 0.084999
+    },
+    {
+      "name": "tomato_late_blight_31.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.178108,
+      "pred_sev": 0.172501
+    },
+    {
+      "name": "tomato_late_blight_36.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.079601,
+      "pred_sev": 0.096272
+    },
+    {
+      "name": "tomato_late_blight_39.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.099991,
+      "pred_sev": 0.062908
+    },
+    {
+      "name": "tomato_late_blight_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.040035,
+      "pred_sev": 0.062603
+    },
+    {
+      "name": "tomato_late_blight_44.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.084454,
+      "pred_sev": 0.088238
+    },
+    {
+      "name": "tomato_late_blight_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.034374,
+      "pred_sev": 0.130085
+    },
+    {
+      "name": "tomato_late_blight_50.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.125893,
+      "pred_sev": 0.07328
+    },
+    {
+      "name": "tomato_late_blight_51.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.170109,
+      "pred_sev": 0.156441
+    },
+    {
+      "name": "tomato_late_blight_56.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.05048,
+      "pred_sev": 0.024796
+    },
+    {
+      "name": "tomato_late_blight_57.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.058704,
+      "pred_sev": 0.020164
+    },
+    {
+      "name": "tomato_late_blight_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.018257,
+      "pred_sev": 0.013638
+    },
+    {
+      "name": "tomato_late_blight_66.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.068695,
+      "pred_sev": 0.07848
+    },
+    {
+      "name": "tomato_late_blight_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.035843,
+      "pred_sev": 0.061951
+    },
+    {
+      "name": "tomato_late_blight_75.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.10006,
+      "pred_sev": 0.129803
+    },
+    {
+      "name": "tomato_late_blight_78.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.16658,
+      "pred_sev": 0.148884
+    },
+    {
+      "name": "tomato_late_blight_81.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.061245,
+      "pred_sev": 0.059723
+    },
+    {
+      "name": "tomato_late_blight_83.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.148556,
+      "pred_sev": 0.125668
+    },
+    {
+      "name": "tomato_late_blight_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.398361,
+      "pred_sev": 0.332928
+    },
+    {
+      "name": "tomato_late_blight_google_0005.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.111622,
+      "pred_sev": 0.093723
+    },
+    {
+      "name": "tomato_late_blight_google_0012.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.416054,
+      "pred_sev": 0.27631
+    },
+    {
+      "name": "tomato_late_blight_google_0013.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.075481,
+      "pred_sev": 0.037891
+    },
+    {
+      "name": "tomato_late_blight_google_0015.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.027714,
+      "pred_sev": 0.012226
+    },
+    {
+      "name": "tomato_late_blight_google_0016.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.039795,
+      "pred_sev": 0.040211
+    },
+    {
+      "name": "tomato_late_blight_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.105831,
+      "pred_sev": 0.086624
+    },
+    {
+      "name": "tomato_late_blight_google_0043.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.095142,
+      "pred_sev": 0.081997
+    },
+    {
+      "name": "tomato_late_blight_google_0044.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.256863,
+      "pred_sev": 0.063744
+    },
+    {
+      "name": "tomato_late_blight_google_0058.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.265953,
+      "pred_sev": 0.18856
+    },
+    {
+      "name": "tomato_late_blight_google_0066.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.089424,
+      "pred_sev": 0.007275
+    },
+    {
+      "name": "tomato_late_blight_google_0077.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.063889,
+      "pred_sev": 0.237289
+    },
+    {
+      "name": "tomato_late_blight_google_0083.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.197487,
+      "pred_sev": 0.133652
+    },
+    {
+      "name": "tomato_late_blight_google_0085.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.175426,
+      "pred_sev": 0.104259
+    },
+    {
+      "name": "tomato_late_blight_google_0091.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.237095,
+      "pred_sev": 0.250191
+    },
+    {
+      "name": "tomato_late_blight_google_0092.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.303223,
+      "pred_sev": 0.304684
+    },
+    {
+      "name": "tomato_late_blight_google_0101.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.434952,
+      "pred_sev": 0.206944
+    },
+    {
+      "name": "tomato_late_blight_google_0110.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.133034,
+      "pred_sev": 0.247387
+    },
+    {
+      "name": "tomato_late_blight_google_0116.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.026936,
+      "pred_sev": 0.024437
+    },
+    {
+      "name": "tomato_late_blight_google_0134.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.059799,
+      "pred_sev": 0.085957
+    },
+    {
+      "name": "tomato_late_blight_google_0142.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.145462,
+      "pred_sev": 0.095898
+    },
+    {
+      "name": "tomato_late_blight_google_0157.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.027172,
+      "pred_sev": 0.017456
+    },
+    {
+      "name": "tomato_late_blight_google_0188.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.038074,
+      "pred_sev": 0.032192
+    },
+    {
+      "name": "tomato_late_blight_google_0189.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.089874,
+      "pred_sev": 0.05761
+    },
+    {
+      "name": "tomato_late_blight_google_0194.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.039398,
+      "pred_sev": 0.035461
+    },
+    {
+      "name": "tomato_late_blight_google_0205.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.121624,
+      "pred_sev": 0.068825
+    },
+    {
+      "name": "tomato_late_blight_google_0206.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.06818,
+      "pred_sev": 0.036488
+    },
+    {
+      "name": "tomato_late_blight_google_0220.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.312695,
+      "pred_sev": 0.19698
+    },
+    {
+      "name": "tomato_late_blight_google_0235.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.063644,
+      "pred_sev": 0.066547
+    },
+    {
+      "name": "tomato_late_blight_google_0244.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.093044,
+      "pred_sev": 0.032688
+    },
+    {
+      "name": "tomato_late_blight_google_0262.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.459816,
+      "pred_sev": 0.497181
+    },
+    {
+      "name": "tomato_late_blight_google_0263.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.074524,
+      "pred_sev": 0.08884
+    },
+    {
+      "name": "tomato_late_blight_google_0271.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.111332,
+      "pred_sev": 0.320225
+    },
+    {
+      "name": "tomato_leaf_mold_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.309692,
+      "pred_sev": 0.244545
+    },
+    {
+      "name": "tomato_leaf_mold_136.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.057308,
+      "pred_sev": 0.172573
+    },
+    {
+      "name": "tomato_leaf_mold_137.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.092316,
+      "pred_sev": 0.210552
+    },
+    {
+      "name": "tomato_leaf_mold_14.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.070229,
+      "pred_sev": 0.029125
+    },
+    {
+      "name": "tomato_leaf_mold_140.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.050434,
+      "pred_sev": 0.045609
+    },
+    {
+      "name": "tomato_leaf_mold_143.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.163338,
+      "pred_sev": 0.108097
+    },
+    {
+      "name": "tomato_leaf_mold_152.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.14352,
+      "pred_sev": 0.095135
+    },
+    {
+      "name": "tomato_leaf_mold_154.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.144745,
+      "pred_sev": 0.117744
+    },
+    {
+      "name": "tomato_leaf_mold_155.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.131264,
+      "pred_sev": 0.17392
+    },
+    {
+      "name": "tomato_leaf_mold_160.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.127998,
+      "pred_sev": 0.103954
+    },
+    {
+      "name": "tomato_leaf_mold_161.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.197186,
+      "pred_sev": 0.090481
+    },
+    {
+      "name": "tomato_leaf_mold_166.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.078796,
+      "pred_sev": 0.077263
+    },
+    {
+      "name": "tomato_leaf_mold_169.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.10416,
+      "pred_sev": 0.088139
+    },
+    {
+      "name": "tomato_leaf_mold_17.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.460438,
+      "pred_sev": 0.284203
+    },
+    {
+      "name": "tomato_leaf_mold_170.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.498379,
+      "pred_sev": 0.434624
+    },
+    {
+      "name": "tomato_leaf_mold_171.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.093941,
+      "pred_sev": 0.07243
+    },
+    {
+      "name": "tomato_leaf_mold_172.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.222958,
+      "pred_sev": 0.136681
+    },
+    {
+      "name": "tomato_leaf_mold_173.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.264584,
+      "pred_sev": 0.246197
+    },
+    {
+      "name": "tomato_leaf_mold_174.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.039207,
+      "pred_sev": 0.029247
+    },
+    {
+      "name": "tomato_leaf_mold_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.109905,
+      "pred_sev": 0.098839
+    },
+    {
+      "name": "tomato_leaf_mold_180.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.075401,
+      "pred_sev": 0.099689
+    },
+    {
+      "name": "tomato_leaf_mold_181.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.062084,
+      "pred_sev": 0.025078
+    },
+    {
+      "name": "tomato_leaf_mold_184.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.489082,
+      "pred_sev": 0.450546
+    },
+    {
+      "name": "tomato_leaf_mold_195.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.168045,
+      "pred_sev": 0.116199
+    },
+    {
+      "name": "tomato_leaf_mold_20.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.19754,
+      "pred_sev": 0.069954
+    },
+    {
+      "name": "tomato_leaf_mold_204.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.073601,
+      "pred_sev": 0.101231
+    },
+    {
+      "name": "tomato_leaf_mold_207.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.045322,
+      "pred_sev": 0.051807
+    },
+    {
+      "name": "tomato_leaf_mold_209.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.118366,
+      "pred_sev": 0.123726
+    },
+    {
+      "name": "tomato_leaf_mold_21.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.300537,
+      "pred_sev": 0.316757
+    },
+    {
+      "name": "tomato_leaf_mold_210.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.022865,
+      "pred_sev": 0.024529
+    },
+    {
+      "name": "tomato_leaf_mold_211.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.091343,
+      "pred_sev": 0.008011
+    },
+    {
+      "name": "tomato_leaf_mold_215.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.007801,
+      "pred_sev": 0.006268
+    },
+    {
+      "name": "tomato_leaf_mold_216.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.165615,
+      "pred_sev": 0.148243
+    },
+    {
+      "name": "tomato_leaf_mold_217.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.10928,
+      "pred_sev": 0.124023
+    },
+    {
+      "name": "tomato_leaf_mold_219.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.095661,
+      "pred_sev": 0.345951
+    },
+    {
+      "name": "tomato_leaf_mold_22.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.060947,
+      "pred_sev": 0.057259
+    },
+    {
+      "name": "tomato_leaf_mold_224.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.183392,
+      "pred_sev": 0.107563
+    },
+    {
+      "name": "tomato_leaf_mold_227.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.207077,
+      "pred_sev": 0.181946
+    },
+    {
+      "name": "tomato_leaf_mold_23.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.296402,
+      "pred_sev": 0.269421
+    },
+    {
+      "name": "tomato_leaf_mold_236.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.212868,
+      "pred_sev": 0.164486
+    },
+    {
+      "name": "tomato_leaf_mold_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.216751,
+      "pred_sev": 0.144844
+    },
+    {
+      "name": "tomato_leaf_mold_240.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.30534,
+      "pred_sev": 0.407089
+    },
+    {
+      "name": "tomato_leaf_mold_248.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.136871,
+      "pred_sev": 0.059551
+    },
+    {
+      "name": "tomato_leaf_mold_262.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.069321,
+      "pred_sev": 0.028133
+    },
+    {
+      "name": "tomato_leaf_mold_266.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.163002,
+      "pred_sev": 0.149181
+    },
+    {
+      "name": "tomato_leaf_mold_281.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.059937,
+      "pred_sev": 0.012207
+    },
+    {
+      "name": "tomato_leaf_mold_282.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.068428,
+      "pred_sev": 0.452492
+    },
+    {
+      "name": "tomato_leaf_mold_30.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.124908,
+      "pred_sev": 0.119026
+    },
+    {
+      "name": "tomato_leaf_mold_35.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.08696,
+      "pred_sev": 0.061024
+    },
+    {
+      "name": "tomato_leaf_mold_38.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.051296,
+      "pred_sev": 0.040798
+    },
+    {
+      "name": "tomato_leaf_mold_41.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.124943,
+      "pred_sev": 0.107582
+    },
+    {
+      "name": "tomato_leaf_mold_45.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.225086,
+      "pred_sev": 0.283714
+    },
+    {
+      "name": "tomato_leaf_mold_47.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.273445,
+      "pred_sev": 0.085903
+    },
+    {
+      "name": "tomato_leaf_mold_48.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.096302,
+      "pred_sev": 0.090599
+    },
+    {
+      "name": "tomato_leaf_mold_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.140476,
+      "pred_sev": 0.161762
+    },
+    {
+      "name": "tomato_leaf_mold_60.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.023479,
+      "pred_sev": 0.00264
+    },
+    {
+      "name": "tomato_leaf_mold_63.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.438919,
+      "pred_sev": 0.425972
+    },
+    {
+      "name": "tomato_leaf_mold_71.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.110977,
+      "pred_sev": 0.06332
+    },
+    {
+      "name": "tomato_leaf_mold_77.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.1492,
+      "pred_sev": 0.119812
+    },
+    {
+      "name": "tomato_leaf_mold_88.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.094761,
+      "pred_sev": 0.077072
+    },
+    {
+      "name": "tomato_leaf_mold_89.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.015968,
+      "pred_sev": 0.009418
+    },
+    {
+      "name": "tomato_leaf_mold_94.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.189892,
+      "pred_sev": 0.11232
+    },
+    {
+      "name": "tomato_leaf_mold_google_0006.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.343918,
+      "pred_sev": 0.344952
+    },
+    {
+      "name": "tomato_leaf_mold_google_0032.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.116158,
+      "pred_sev": 0.15556
+    },
+    {
+      "name": "tomato_leaf_mold_google_0054.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.387959,
+      "pred_sev": 0.370354
+    },
+    {
+      "name": "tomato_leaf_mold_google_0083.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.078979,
+      "pred_sev": 0.048325
+    },
+    {
+      "name": "tomato_leaf_mold_google_0122.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.131416,
+      "pred_sev": 0.072609
+    },
+    {
+      "name": "tomato_leaf_mold_google_0129.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.214447,
+      "pred_sev": 0.274303
+    },
+    {
+      "name": "tomato_leaf_mold_google_0260.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.173233,
+      "pred_sev": 0.10899
+    },
+    {
+      "name": "tomato_leaf_mold_google_0277.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.08416,
+      "pred_sev": 0.070107
+    },
+    {
+      "name": "tomato_leaf_mold_google_0282.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.335896,
+      "pred_sev": 0.448505
+    },
+    {
+      "name": "tomato_mosaic_virus_112.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.09444,
+      "pred_sev": 0.44849
+    },
+    {
+      "name": "tomato_mosaic_virus_117.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.022255,
+      "pred_sev": 0.341541
+    },
+    {
+      "name": "tomato_mosaic_virus_125.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.024387,
+      "pred_sev": 0.169491
+    },
+    {
+      "name": "tomato_mosaic_virus_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.039631,
+      "pred_sev": 0.149925
+    },
+    {
+      "name": "tomato_mosaic_virus_132.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.120995,
+      "pred_sev": 0.389893
+    },
+    {
+      "name": "tomato_mosaic_virus_147.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.007355,
+      "pred_sev": 0.050278
+    },
+    {
+      "name": "tomato_mosaic_virus_152.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.049473,
+      "pred_sev": 0.395626
+    },
+    {
+      "name": "tomato_mosaic_virus_154.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.281464,
+      "pred_sev": 0.35667
+    },
+    {
+      "name": "tomato_mosaic_virus_173.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.114067,
+      "pred_sev": 0.310966
+    },
+    {
+      "name": "tomato_mosaic_virus_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.017544,
+      "pred_sev": 0.225842
+    },
+    {
+      "name": "tomato_mosaic_virus_228.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.22488,
+      "pred_sev": 0.220428
+    },
+    {
+      "name": "tomato_mosaic_virus_23.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.524658,
+      "pred_sev": 0.472
+    },
+    {
+      "name": "tomato_mosaic_virus_230.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.169907,
+      "pred_sev": 0.292786
+    },
+    {
+      "name": "tomato_mosaic_virus_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.225758,
+      "pred_sev": 0.123581
+    },
+    {
+      "name": "tomato_mosaic_virus_249.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.296947,
+      "pred_sev": 0.084961
+    },
+    {
+      "name": "tomato_mosaic_virus_28.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.040432,
+      "pred_sev": 0.047871
+    },
+    {
+      "name": "tomato_mosaic_virus_32.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.127213,
+      "pred_sev": 0.142502
+    },
+    {
+      "name": "tomato_mosaic_virus_35.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.018902,
+      "pred_sev": 0.043339
+    },
+    {
+      "name": "tomato_mosaic_virus_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.021427,
+      "pred_sev": 0.270592
+    },
+    {
+      "name": "tomato_mosaic_virus_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.201817,
+      "pred_sev": 0.339775
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0009.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.036469,
+      "pred_sev": 0.293613
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0022.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.37767,
+      "pred_sev": 0.397728
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0046.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.068348,
+      "pred_sev": 0.016685
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0063.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.2094,
+      "pred_sev": 0.520836
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0073.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.138584,
+      "pred_sev": 0.477451
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0092.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.024807,
+      "pred_sev": 0.097031
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0093.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.349056,
+      "pred_sev": 0.545254
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0106.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.039528,
+      "pred_sev": 0.04192
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.16637,
+      "pred_sev": 0.206554
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_155.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.147655,
+      "pred_sev": 0.096802
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_16.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.045723,
+      "pred_sev": 0.135952
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_17.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.008007,
+      "pred_sev": 0.004711
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_174.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.077606,
+      "pred_sev": 0.042355
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.630894,
+      "pred_sev": 0.474293
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_205.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.027973,
+      "pred_sev": 0.032215
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.08025,
+      "pred_sev": 0.063873
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_241.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.025974,
+      "pred_sev": 0.021721
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_25.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.12056,
+      "pred_sev": 0.416443
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_26.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.482738,
+      "pred_sev": 0.152237
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_28.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.12009,
+      "pred_sev": 0.191872
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_32.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.014828,
+      "pred_sev": 0.008282
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_34.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.402946,
+      "pred_sev": 0.106922
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_37.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.036137,
+      "pred_sev": 0.022263
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.020924,
+      "pred_sev": 0.049191
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_49.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.508759,
+      "pred_sev": 0.426659
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.016701,
+      "pred_sev": 0.000347
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.162708,
+      "pred_sev": 0.12859
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_66.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.392677,
+      "pred_sev": 0.33363
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.58004,
+      "pred_sev": 0.43269
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_77.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.368179,
+      "pred_sev": 0.333168
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_88.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.172932,
+      "pred_sev": 0.073952
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.279869,
+      "pred_sev": 0.25536
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0001.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.66021,
+      "pred_sev": 0.226803
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0004.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.178303,
+      "pred_sev": 0.11916
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0005.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.450512,
+      "pred_sev": 0.297745
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0010.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.73822,
+      "pred_sev": 0.382591
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0012.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.170116,
+      "pred_sev": 0.055935
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0014.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.423519,
+      "pred_sev": 0.455257
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0020.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.274639,
+      "pred_sev": 0.244099
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0030.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.3848,
+      "pred_sev": 0.548603
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0036.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.230892,
+      "pred_sev": 0.162792
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0037.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.188335,
+      "pred_sev": 0.041813
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0038.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.297672,
+      "pred_sev": 0.370312
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0042.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.318634,
+      "pred_sev": 0.222969
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0043.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.271843,
+      "pred_sev": 0.090115
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0044.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.34277,
+      "pred_sev": 0.392948
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0050.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.092045,
+      "pred_sev": 0.092541
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0052.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.057587,
+      "pred_sev": 0.062202
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0058.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.177292,
+      "pred_sev": 0.159584
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0059.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.177696,
+      "pred_sev": 0.179245
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0065.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.076691,
+      "pred_sev": 0.065277
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0068.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.04306,
+      "pred_sev": 0.023106
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0069.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.129227,
+      "pred_sev": 0.078255
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0078.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.304825,
+      "pred_sev": 0.420387
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0084.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.061077,
+      "pred_sev": 0.058189
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0091.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.777245,
+      "pred_sev": 0.828926
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0093.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.131027,
+      "pred_sev": 0.186546
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0097.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.780403,
+      "pred_sev": 0.427471
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0098.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.675282,
+      "pred_sev": 0.711956
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0132.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.61533,
+      "pred_sev": 0.483974
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0137.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.098675,
+      "pred_sev": 0.081573
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0141.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.291668,
+      "pred_sev": 0.37104
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0149.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.566299,
+      "pred_sev": 0.51395
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0153.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.303116,
+      "pred_sev": 0.177197
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0155.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.148014,
+      "pred_sev": 0.07679
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0156.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.064228,
+      "pred_sev": 0.026722
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0158.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.267841,
+      "pred_sev": 0.12286
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0195.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.21138,
+      "pred_sev": 0.074509
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0223.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.331524,
+      "pred_sev": 0.183956
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0224.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.554836,
+      "pred_sev": 0.469086
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.179413,
+      "pred_sev": 0.010647
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_11.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.120049,
+      "pred_sev": 0.031868
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_12.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.197926,
+      "pred_sev": 0.203415
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_13.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.261738,
+      "pred_sev": 0.061516
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_149.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.170921,
+      "pred_sev": 0.015675
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_152.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.349751,
+      "pred_sev": 0.384289
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_162.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.251301,
+      "pred_sev": 0.219318
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_19.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.387192,
+      "pred_sev": 0.031803
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.17403,
+      "pred_sev": 0.056526
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_21.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.080158,
+      "pred_sev": 0.0466
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_23.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.196888,
+      "pred_sev": 0.105824
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.262939,
+      "pred_sev": 0.026016
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_25.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.446838,
+      "pred_sev": 0.222679
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_27.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.088692,
+      "pred_sev": 0.034447
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_28.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.085217,
+      "pred_sev": 0.026546
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.279179,
+      "pred_sev": 0.147953
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_31.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.139614,
+      "pred_sev": 0.025654
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_37.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.097042,
+      "pred_sev": 0.063946
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_45.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.059784,
+      "pred_sev": 0.042503
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.10424,
+      "pred_sev": 0.140007
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_51.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.292614,
+      "pred_sev": 0.007671
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_68.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.206692,
+      "pred_sev": 0.116291
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_69.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.271542,
+      "pred_sev": 0.148811
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.259293,
+      "pred_sev": 0.416534
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_78.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.246143,
+      "pred_sev": 0.116119
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_8.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.159718,
+      "pred_sev": 0.245335
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.321083,
+      "pred_sev": 0.344059
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0001.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.310509,
+      "pred_sev": 0.207726
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0005.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.275112,
+      "pred_sev": 0.3368
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0012.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.380238,
+      "pred_sev": 0.5742
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0013.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.228783,
+      "pred_sev": 0.244854
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0027.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.125938,
+      "pred_sev": 0.034264
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0048.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.126522,
+      "pred_sev": 0.012329
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0066.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.158081,
+      "pred_sev": 0.123749
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0068.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.24197,
+      "pred_sev": 0.408588
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0075.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.097652,
+      "pred_sev": 0.03994
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0077.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.228603,
+      "pred_sev": 0.233646
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0095.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.118744,
+      "pred_sev": 0.071648
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0096.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.095428,
+      "pred_sev": 0.06105
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0139.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.383316,
+      "pred_sev": 0.31881
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0147.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.190712,
+      "pred_sev": 0.073906
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0172.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.357471,
+      "pred_sev": 0.572414
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_177.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.149117,
+      "pred_sev": 0.062672
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_20.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.179241,
+      "pred_sev": 0.498951
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_22.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.024357,
+      "pred_sev": 0.018932
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.368698,
+      "pred_sev": 0.185726
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_30.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.164143,
+      "pred_sev": 0.02911
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_79.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.051025,
+      "pred_sev": 0.179005
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0066.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.170479,
+      "pred_sev": 0.111984
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0188.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.804237,
+      "pred_sev": 0.870876
+    },
+    {
+      "name": "tomato_early_blight_1.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.039478,
+      "pred_sev": 0.025158
+    },
+    {
+      "name": "tomato_early_blight_143.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.085739,
+      "pred_sev": 0.027927
+    },
+    {
+      "name": "tomato_early_blight_177.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.043781,
+      "pred_sev": 0.063019
+    },
+    {
+      "name": "tomato_early_blight_28.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.080799,
+      "pred_sev": 0.07972
+    },
+    {
+      "name": "tomato_early_blight_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.013645,
+      "pred_sev": 0.054836
+    },
+    {
+      "name": "tomato_early_blight_47.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.058346,
+      "pred_sev": 0.013218
+    },
+    {
+      "name": "tomato_early_blight_89.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.188225,
+      "pred_sev": 0.091503
+    },
+    {
+      "name": "tomato_early_blight_google_0005.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.017445,
+      "pred_sev": 0.01952
+    },
+    {
+      "name": "tomato_early_blight_google_0048.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.043575,
+      "pred_sev": 0.040405
+    },
+    {
+      "name": "tomato_early_blight_google_0052.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.044464,
+      "pred_sev": 0.057098
+    },
+    {
+      "name": "tomato_early_blight_google_0088.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.100487,
+      "pred_sev": 0.071762
+    },
+    {
+      "name": "tomato_early_blight_google_0160.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.032604,
+      "pred_sev": 0.048519
+    },
+    {
+      "name": "tomato_early_blight_google_0230.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.137169,
+      "pred_sev": 0.162487
+    },
+    {
+      "name": "tomato_early_blight_google_0290.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.096947,
+      "pred_sev": 0.118301
+    },
+    {
+      "name": "tomato_early_blight_google_0383.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.079006,
+      "pred_sev": 0.040565
+    },
+    {
+      "name": "tomato_early_blight_google_0406.jpg",
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "gt_sev": 0.261192,
+      "pred_sev": 0.258392
+    },
+    {
+      "name": "tomato_late_blight_104.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.032845,
+      "pred_sev": 0.056202
+    },
+    {
+      "name": "tomato_late_blight_33.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.13895,
+      "pred_sev": 0.070122
+    },
+    {
+      "name": "tomato_late_blight_41.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.20718,
+      "pred_sev": 0.177044
+    },
+    {
+      "name": "tomato_late_blight_69.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.207428,
+      "pred_sev": 0.15506
+    },
+    {
+      "name": "tomato_late_blight_79.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.232315,
+      "pred_sev": 0.211346
+    },
+    {
+      "name": "tomato_late_blight_google_0007.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.230682,
+      "pred_sev": 0.090733
+    },
+    {
+      "name": "tomato_late_blight_google_0048.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.215664,
+      "pred_sev": 0.191002
+    },
+    {
+      "name": "tomato_late_blight_google_0087.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.384335,
+      "pred_sev": 0.226841
+    },
+    {
+      "name": "tomato_late_blight_google_0100.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.15696,
+      "pred_sev": 0.140503
+    },
+    {
+      "name": "tomato_late_blight_google_0120.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.10091,
+      "pred_sev": 0.114429
+    },
+    {
+      "name": "tomato_late_blight_google_0124.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.163101,
+      "pred_sev": 0.181293
+    },
+    {
+      "name": "tomato_late_blight_google_0140.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.05806,
+      "pred_sev": 0.058575
+    },
+    {
+      "name": "tomato_late_blight_google_0150.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.084297,
+      "pred_sev": 0.074566
+    },
+    {
+      "name": "tomato_late_blight_google_0240.jpg",
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "gt_sev": 0.081108,
+      "pred_sev": 0.051411
+    },
+    {
+      "name": "tomato_leaf_mold_167.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.185356,
+      "pred_sev": 0.04652
+    },
+    {
+      "name": "tomato_leaf_mold_183.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.040558,
+      "pred_sev": 0.014297
+    },
+    {
+      "name": "tomato_leaf_mold_19.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.147949,
+      "pred_sev": 0.084457
+    },
+    {
+      "name": "tomato_leaf_mold_278.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.115719,
+      "pred_sev": 0.075233
+    },
+    {
+      "name": "tomato_leaf_mold_28.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.32291,
+      "pred_sev": 0.251503
+    },
+    {
+      "name": "tomato_leaf_mold_34.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.15612,
+      "pred_sev": 0.07806
+    },
+    {
+      "name": "tomato_leaf_mold_46.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.043777,
+      "pred_sev": 0.030579
+    },
+    {
+      "name": "tomato_leaf_mold_66.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.17717,
+      "pred_sev": 0.287319
+    },
+    {
+      "name": "tomato_leaf_mold_87.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.13924,
+      "pred_sev": 0.084503
+    },
+    {
+      "name": "tomato_leaf_mold_google_0001.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.176342,
+      "pred_sev": 0.221828
+    },
+    {
+      "name": "tomato_leaf_mold_google_0017.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.0662,
+      "pred_sev": 0.116383
+    },
+    {
+      "name": "tomato_leaf_mold_google_0038.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.132191,
+      "pred_sev": 0.108067
+    },
+    {
+      "name": "tomato_leaf_mold_google_0246.jpg",
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "gt_sev": 0.05188,
+      "pred_sev": 0.058552
+    },
+    {
+      "name": "tomato_mosaic_virus_19.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.027653,
+      "pred_sev": 0.19257
+    },
+    {
+      "name": "tomato_mosaic_virus_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.037289,
+      "pred_sev": 0.124088
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0020.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.029793,
+      "pred_sev": 0.012035
+    },
+    {
+      "name": "tomato_mosaic_virus_google_0204.jpg",
+      "plant": "Tomato",
+      "disease": "tomato mosaic virus",
+      "gt_sev": 0.047157,
+      "pred_sev": 0.217888
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_148.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.311901,
+      "pred_sev": 0.177017
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_162.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.10635,
+      "pred_sev": 0.107327
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_195.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.114323,
+      "pred_sev": 0.272636
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_196.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.213715,
+      "pred_sev": 0.125385
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_64.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.429935,
+      "pred_sev": 0.459488
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0003.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.055717,
+      "pred_sev": 0.068039
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0029.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.54644,
+      "pred_sev": 0.066769
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0032.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.329704,
+      "pred_sev": 0.24374
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0060.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.430584,
+      "pred_sev": 0.409847
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0115.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.100952,
+      "pred_sev": 0.030037
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0175.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.352612,
+      "pred_sev": 0.364208
+    },
+    {
+      "name": "tomato_septoria_leaf_spot_google_0255.jpg",
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "gt_sev": 0.506027,
+      "pred_sev": 0.454823
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_151.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.057369,
+      "pred_sev": 0.253712
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.291908,
+      "pred_sev": 0.160431
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0007.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.289963,
+      "pred_sev": 0.30756
+    },
+    {
+      "name": "tomato_yellow_leaf_curl_virus_google_0080.jpg",
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "gt_sev": 0.276924,
+      "pred_sev": 0.367077
+    }
+  ]
+}

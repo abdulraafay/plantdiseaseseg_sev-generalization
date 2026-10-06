@@ -1,0 +1,19 @@
+{
+  "run_id": "E6_cnxtb_loco-Soybean_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.8043475728413769,
+  "best_iteration": 12000,
+  "device": "cuda",
+  "seconds": 3822.5,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 593,
+    "foreground_dice": 0.8028737686427418,
+    "miou": 0.5005212721911301,
+    "macc": 0.6576727268914553,
+    "mae": 0.052787298295791395,
+    "r2": 0.7706486781138812
+  }
+}

@@ -1,4 +1,4 @@
-"""Tests for the E9 uncertainty metrics and MC-dropout plumbing."""
+"""Tests for the E12 uncertainty metrics and MC-dropout plumbing."""
 import numpy as np
 import pytest
 import torch

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""E9 --- uncertainty-based OOD detection and referral (RQ4).
+"""E12 --- uncertainty-based OOD detection and referral (RQ4).
 
 Training-free. Loads a trained checkpoint, runs MC-dropout (or a single
 deterministic pass) over
@@ -13,7 +13,7 @@ then reports, per uncertainty score:
 * a **referral curve** --- precision/recall of OOD detection at a referral budget;
 * whether uncertainty **tracks severity error** on the OOD set.
 
-    uv run python scripts/13_uncertainty.py --run-dir runs/E13_cnxtb_loco-Wheat_A2_T1_s0
+    uv run python scripts/13_uncertainty.py --run-dir runs/E6_cnxtb_loco-Wheat_A2_T1_s0
 
 Writes ``runs/<id>/uncertainty.json``.
 """

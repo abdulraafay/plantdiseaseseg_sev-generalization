@@ -110,8 +110,8 @@ This document is your *single source of truth* for the project. It is written so
 ]
 
 #callout("Revision history", [
-  *Edition 8 (current)* --- the cross-crop study is written up from real results. Part VII gains the leave-one-crop-out (LOCO) results: *E4* (DeepLabV3+/R50, all 14 folds) and *E13* (ConvNeXt-B, all 9 folds). The headline: cross-crop shift preserves lesion *detection* but breaks severity *calibration*, and the per-fold severity bias is predicted almost exactly by the model's precision/recall asymmetry (Pearson r = +0.946; sign agreement 23 of 23 folds). A stronger backbone narrows the generalisation gap and *rescues all four* of the primary backbone's negative-R2 folds, but does not fix the directional bias --- and can worsen it. This edition also records the loss actually used (`ce_dice`, class weights capped at 15x, Dice weight 0.5) in the Parameter Reference, and corrects the LOCO fold diagram (14 folds, not 16). The in-domain oracle control is now computed for *all 14 crops* by re-scoring the in-domain checkpoint (no training), separating two failure modes: Zucchini and Grape are intrinsically hard (in-domain R2 <= 0) while Garlic and Wheat are shift-driven; the E4c oracle entries are marked evaluation-only in the plan.\
-  *Edition 7* --- architecture alignment reviewed against the proposal and all twelve quoted papers. The plan was already proposal-exact (U-Net, DeepLabV3+, SegFormer, SAM), but two gaps against the *papers* were closed: E12--E13 add the PlantSeg paper's best architecture family (ConvNeXt-B, 40.69% mIoU, against 25.08% for the DeepLabV3+ we benchmark) with a controlled head, and E11 (SAM-B + LoRA) moved from the top tier into *core* because Objective 3 names it. Measured additions: ConvNeXt-B is 208.9 GFLOPs (2.84x the primary arm, 12.5 T4-h/run) and is a cloud-only arm --- 164 s/iter on MPS. Declarations added for the lighter variants (26.7M vs the paper's 44M) and for U-Net not being a paper baseline.\
+  *Edition 8 (current)* --- the cross-crop study is written up from real results. Part VII gains the leave-one-crop-out (LOCO) results: *E5* (DeepLabV3+/R50, all 14 folds) and *E6* (ConvNeXt-B, all 9 folds). The headline: cross-crop shift preserves lesion *detection* but breaks severity *calibration*, and the per-fold severity bias is predicted almost exactly by the model's precision/recall asymmetry (Pearson r = +0.946; sign agreement 23 of 23 folds). A stronger backbone narrows the generalisation gap and *rescues all four* of the primary backbone's negative-R2 folds, but does not fix the directional bias --- and can worsen it. This edition also records the loss actually used (`ce_dice`, class weights capped at 15x, Dice weight 0.5) in the Parameter Reference, and corrects the LOCO fold diagram (14 folds, not 16). The in-domain oracle control is now computed for *all 14 crops* by re-scoring the in-domain checkpoint (no training), separating two failure modes: Zucchini and Grape are intrinsically hard (in-domain R2 <= 0) while Garlic and Wheat are shift-driven; the E7 oracle entries are marked evaluation-only in the plan.\
+  *Edition 7* --- architecture alignment reviewed against the proposal and all twelve quoted papers. The plan was already proposal-exact (U-Net, DeepLabV3+, SegFormer, SAM), but two gaps against the *papers* were closed: E4--E6 add the PlantSeg paper's best architecture family (ConvNeXt-B, 40.69% mIoU, against 25.08% for the DeepLabV3+ we benchmark) with a controlled head, and E16 (SAM-B + LoRA) moved from the top tier into *core* because Objective 3 names it. Measured additions: ConvNeXt-B is 208.9 GFLOPs (2.84x the primary arm, 12.5 T4-h/run) and is a cloud-only arm --- 164 s/iter on MPS. Declarations added for the lighter variants (26.7M vs the paper's 44M) and for U-Net not being a paper baseline.\
   *Edition 6* --- the cost model was audited against measurements instead of assumptions: exact FLOPs per architecture (counted by torch), measured checkpoint sizes (the best checkpoint is now weights-only, 102 MB instead of 306 MB), measured loading rates, and a new benchmark (`scripts/08_measure.py`) that times the production training step on any machine and projects each tier's hours and cost -- run it on the pod before renting. RunPod prices were checked against the published September 2026 rates.\
   *Edition 5* --- the experiment matrix is now *generated from code* rather than described in prose: 170 runs across three cumulative tiers, with a cost model, a pending-list for the unimplemented arms, and a RunPod execution workflow (`docs/cloud.md`). Also fixes two real gaps found while generating configs: the `oracle` split was implemented but rejected by the config validator, and leave-disease-out fold names were not slugged consistently (which had silently scheduled 12 folds twice).\
   *Edition 4* --- added a complete *Parameter Reference* (every config key explained in plain language) and greatly expanded the glossary, so the document can be read without prior deep-learning vocabulary. Also records the implemented training engine (iteration budget, schedule end = `max_iters`, training-domain checkpoint selection).\
@@ -749,28 +749,28 @@ Train on the GPU; do inference and evaluation locally:
 #tbl(columns: (auto, auto, auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 4pt,
   table.header([*ID*], [*Model*], [*Split*], [*Aug*], [*Transfer*], [*Runs*], [*Priority*]),
   [E1--E3], [U-Net / DLv3+ / SegFormer], [standard], [A2], [T1], [3], [must],
-  [E12], [ConvNeXt-B + DLv3+ head], [standard], [A2], [T1], [1], [must (paper alignment)],
-  [E13], [ConvNeXt-B + DLv3+ head], [LOCO: 6-fold subset + 3 rescue folds], [A2], [T1], [9], [must (paper alignment)],
-  [E4], [DeepLabV3+], [LOCO-14], [A2], [T1], [14], [must],
-  [E4c], [DeepLabV3+], [oracle (eval-only) + shuffled control], [A2], [T1], [4], [must (control)],
-  [E4d], [DeepLabV3+], [leave-disease-out], [A2], [T1], [58], [high],
-  [E5], [DeepLabV3+], [LOCO subset (6)], [A0], [T1], [6], [must],
-  [E5s], [DeepLabV3+], [LOCO seed folds], [A0/A2], [T1], [56], [high],
-  [E6], [DeepLabV3+], [LOCO subset (6)], [A5], [T1], [6], [high, pending],
-  [E7--E8], [DeepLabV3+], [standard], [A2], [T0, T2], [2], [high],
-  [E9], [DLv3+ + MC-dropout], [E4 checkpoints], [A2], [T1], [0], [must (RQ4)],
-  [E10], [SegFormer], [LOCO-14], [A0/A2], [T1], [20], [medium],
-  [E11], [SAM-B + LoRA], [standard], [A2], [T1], [1], [high (Obj. 3), pending],
+  [E4], [ConvNeXt-B + DLv3+ head], [standard], [A2], [T1], [1], [must (paper alignment)],
+  [E6], [ConvNeXt-B + DLv3+ head], [LOCO: 6-fold subset + 3 rescue folds], [A2], [T1], [9], [must (paper alignment)],
+  [E5], [DeepLabV3+], [LOCO-14], [A2], [T1], [14], [must],
+  [E7], [DeepLabV3+], [oracle (eval-only) + shuffled control], [A2], [T1], [4], [must (control)],
+  [E8], [DeepLabV3+], [leave-disease-out], [A2], [T1], [58], [high],
+  [E9], [DeepLabV3+], [LOCO subset (6)], [A0], [T1], [6], [must],
+  [E17], [DeepLabV3+], [LOCO seed folds], [A0/A2], [T1], [56], [high],
+  [E14], [DeepLabV3+], [LOCO subset (6)], [A5], [T1], [6], [high, pending],
+  [E10--E11], [DeepLabV3+], [standard], [A2], [T0, T2], [2], [high],
+  [E12], [DLv3+ + MC-dropout], [E5 checkpoints], [A2], [T1], [0], [must (RQ4)],
+  [E15], [SegFormer], [LOCO-14], [A0/A2], [T1], [20], [medium],
+  [E16], [SAM-B + LoRA], [standard], [A2], [T1], [1], [high (Obj. 3), pending],
 )
 
 #ka[
-  E9 adds *zero* training runs: MC-dropout and ensemble scoring are applied to the checkpoints E4 already produced. The *Runs* column sums to 180.
+  E12 adds *zero* training runs: MC-dropout and ensemble scoring are applied to the checkpoints E5 already produced. The *Runs* column sums to 180.
 ]
 
 #callout("Architecture alignment (reviewed against the proposal and the quoted papers)", [
-  The proposal's Objective 3 names four architectures --- U-Net, DeepLabV3+, SegFormer and *a SAM-based model* --- and the plan contains exactly those (E1, E2, E3, E11). Two additions came out of checking that set against the quoted papers.\
-  *E12--E13 add the paper's best architecture family.* The PlantSeg paper's own benchmark reports its best models at 46.24% mIoU (ConvNeXt-L) and 40.69% (ConvNeXt-B), against *25.08%* for the DeepLabV3+ this study uses as its primary arm. Testing cross-crop generalisation only on the weaker model would invite the question of whether the conclusion is architecture-specific. The ConvNeXt-B backbone is therefore added with the head held identical to the primary arm, so the *backbone* is the only variable --- a controlled comparison rather than a head swap. E13 was extended from the 6-fold subset to 9 folds, adding the three crops whose severity R2 was negative on the primary arm (Wheat, Zucchini, Garlic), so the comparison can distinguish *rescuing a failure* from *lifting a fold that already worked*.\
-  *E11 is committed, not optional.* It is a proposal objective and the RQ4 workhorse, so it is a committed deliverable in *recommended* rather than an optional extra in the top tier. It sits outside *core* only to de-risk the minimum viable study: it costs little to run (~8 T4-h), but it is the largest remaining implementation job, since `smp` has no SAM. If it cannot be implemented in time, the fallback is to declare the SAM arm as future work --- a declared limitation, not a silent omission.\
+  The proposal's Objective 3 names four architectures --- U-Net, DeepLabV3+, SegFormer and *a SAM-based model* --- and the plan contains exactly those (E1, E2, E3, E16). Two additions came out of checking that set against the quoted papers.\
+  *E4--E6 add the paper's best architecture family.* The PlantSeg paper's own benchmark reports its best models at 46.24% mIoU (ConvNeXt-L) and 40.69% (ConvNeXt-B), against *25.08%* for the DeepLabV3+ this study uses as its primary arm. Testing cross-crop generalisation only on the weaker model would invite the question of whether the conclusion is architecture-specific. The ConvNeXt-B backbone is therefore added with the head held identical to the primary arm, so the *backbone* is the only variable --- a controlled comparison rather than a head swap. E6 was extended from the 6-fold subset to 9 folds, adding the three crops whose severity R2 was negative on the primary arm (Wheat, Zucchini, Garlic), so the comparison can distinguish *rescuing a failure* from *lifting a fold that already worked*.\
+  *E16 is committed, not optional.* It is a proposal objective and the RQ4 workhorse, so it is a committed deliverable in *recommended* rather than an optional extra in the top tier. It sits outside *core* only to de-risk the minimum viable study: it costs little to run (~8 T4-h), but it is the largest remaining implementation job, since `smp` has no SAM. If it cannot be implemented in time, the fallback is to declare the SAM arm as future work --- a declared limitation, not a silent omission.\
   *Deliberately not added:* PSPNet, Swin, CCNet, BEiT, SAN and SegNeXt all appear in the paper's benchmark but not in the proposal's scope.
 ])
 
@@ -821,7 +821,7 @@ A *T4-hour* is a hardware-independent compute unit: one run at `max_iters=20000`
 #callout("What is measured vs. what is assumed (audited 2026-10-01)", [
   The tier table above rests on per-run constants that are *planning priors*, not measurements. `scripts/08_measure.py` was built to keep them honest, and it measures the trainer's own step function. What it established:\
   *FLOPs per forward image, counted exactly by torch:* U-Net 66.9, DeepLabV3+ 73.6, SegFormer 50.6, ConvNeXt-B 208.9 GFLOPs. SegFormer is the *cheapest* in raw compute, so its larger constant is the least trustworthy number in the model; ConvNeXt-B is the dearest, at 2.84x the primary arm.\
-  *ConvNeXt-B (E12--E13) is a cloud-only arm.* It runs on CUDA, but on the Mac it measured *164 s/iter* against DeepLabV3+'s 1.4 --- roughly a hundredfold penalty, an MPS kernel-path problem with ConvNeXt's depthwise convolutions and layer norm, not something a smaller batch fixes. The UPerNet-head variant cannot run on MPS at all. Local inference and export therefore cover the primary arm; the ConvNeXt arm is benchmarked in the cloud. This is why the head was chosen to match the primary arm rather than mmseg's usual UPerNet pairing.
+  *ConvNeXt-B (E4--E6) is a cloud-only arm.* It runs on CUDA, but on the Mac it measured *164 s/iter* against DeepLabV3+'s 1.4 --- roughly a hundredfold penalty, an MPS kernel-path problem with ConvNeXt's depthwise convolutions and layer norm, not something a smaller batch fixes. The UPerNet-head variant cannot run on MPS at all. Local inference and export therefore cover the primary arm; the ConvNeXt arm is benchmarked in the cloud. This is why the head was chosen to match the primary arm rather than mmseg's usual UPerNet pairing.
   *Checkpoints (measured):* best 93--102 MB for the primary arm (weights only), but 353 MB for ConvNeXt-B (89M parameters); last 280--306 MB (with optimiser state). Core is about 17 GB of checkpoints, Full about 66 GB.\
   *Data loading is not the bottleneck:* 3.7 ms per image for A2 with 8 workers (0.03 s per batch) against 1.4 s/iter of compute; evaluation adds only about 2% to a run, and the one-time startup (class weights) is 28 s.\
   *The MacBook is not a benchmark:* a fanless Air throttles -- SegFormer measured 10.5 and then 4.0 s/iter in two consecutive runs. CUDA numbers must be measured on the pod, not inferred from the Mac.
@@ -868,10 +868,10 @@ It times the production training step (autocast, the AMP scaler, gradient clippi
 
 #table(columns: (auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*RQ*], [*Answered by*], [*Primary metric*]),
-  [RQ1 Seg. accuracy], [E1--E3, E10], [Dice / mIoU per class + CIs],
-  [RQ2 Severity reliability], [E1--E4, stratified], [MAE / R² by crop/disease],
-  [RQ3 Generalisation], [E4--E8, E10, E4c], [generalisation gap; worst-crop; ladder comparisons],
-  [RQ4 Uncertainty/referral], [E9], [AUROC; precision/recall; failure analysis],
+  [RQ1 Seg. accuracy], [E1--E3, E15], [Dice / mIoU per class + CIs],
+  [RQ2 Severity reliability], [E1--E5, stratified], [MAE / R² by crop/disease],
+  [RQ3 Generalisation], [E5--E11, E15, E7], [generalisation gap; worst-crop; ladder comparisons],
+  [RQ4 Uncertainty/referral], [E12], [AUROC; precision/recall; failure analysis],
 )
 
 == Thesis structure
@@ -929,17 +929,17 @@ This part records the observed results in two halves. The first is the *in-domai
   [E1],  [U-Net / ResNet-34],           [0.7379], [0.3135], [0.0756], [0.6621],
   [E2],  [DeepLabV3+ / ResNet-50],      [0.7709], [0.4048], [0.0763], [0.6476],
   [E3],  [SegFormer / MiT-B2],          [0.8084], [0.4696], [0.0657], [0.7060],
-  [E12], [DeepLabV3+ / ConvNeXt-Base],  [0.8134], [0.4923], [0.0547], [0.7843],
+  [E4], [DeepLabV3+ / ConvNeXt-Base],  [0.8134], [0.4923], [0.0547], [0.7843],
 )
 
 All four share one recipe (A2 augmentation, T1 fine-tuning, seed 0, batch 8, 20,000 iterations, `ce_dice` loss), so the only thing that varies is the architecture. Any difference between rows is therefore attributable to the backbone, not the training setup.
 
 == Best classes (consensus across all four runs)
 
-Ranked by the mean per-class IoU over E1, E2, E3 and E12. Only classes with at least 5 test images are eligible.
+Ranked by the mean per-class IoU over E1, E2, E3 and E4. Only classes with at least 5 test images are eligible.
 
 #tbl(columns: (auto, 1fr, auto, auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 4pt,
-  table.header([*Plant*], [*Disease*], [*mean IoU*], [*n train*], [*E1*], [*E2*], [*E3*], [*E12*]),
+  table.header([*Plant*], [*Disease*], [*mean IoU*], [*n train*], [*E1*], [*E2*], [*E3*], [*E4*]),
   [Banana],      [banana black leaf streak],    [*0.762*], [77],  [0.729], [0.726], [0.759], [0.835],
   [Peach],       [peach brown rot],             [*0.746*], [63],  [0.664], [0.634], [0.845], [0.842],
   [Corn],        [corn smut],                   [*0.735*], [91],  [0.609], [0.730], [0.768], [0.835],
@@ -955,7 +955,7 @@ Ranked by the mean per-class IoU over E1, E2, E3 and E12. Only classes with at l
 == Worst classes (consensus across all four runs)
 
 #tbl(columns: (auto, 1fr, auto, auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 4pt,
-  table.header([*Plant*], [*Disease*], [*mean IoU*], [*n train*], [*E1*], [*E2*], [*E3*], [*E12*]),
+  table.header([*Plant*], [*Disease*], [*mean IoU*], [*n train*], [*E1*], [*E2*], [*E3*], [*E4*]),
   [Ginger],   [ginger sheath blight],        [*0.098*], [34], [*0.003*], [0.121], [0.112], [0.154],
   [Tomato],   [tomato bacterial leaf spot],  [*0.117*], [64], [0.099],   [*0.032*], [0.157], [0.180],
   [Potato],   [potato early blight],         [*0.141*], [44], [0.147],   [0.125], [0.093], [0.200],
@@ -983,7 +983,7 @@ Where each architecture is best and worst, taken in isolation. Note how the *sam
   [E3],  [1], [potato early blight],         [0.093], [1], [peach brown rot],           [0.845],
   [],    [2], [ginger sheath blight],        [0.112], [2], [bell pepper blossom end rot],[0.812],
   [],    [3], [zucchini powdery mildew],     [0.155], [3], [corn smut],                 [0.768],
-  [E12], [1], [ginger sheath blight],        [0.154], [1], [peach brown rot],           [0.842],
+  [E4], [1], [ginger sheath blight],        [0.154], [1], [peach brown rot],           [0.842],
   [],    [2], [tomato bacterial leaf spot],  [0.180], [2], [banana black leaf streak],   [0.835],
   [],    [3], [potato early blight],         [0.200], [3], [corn smut],                 [0.835],
 )
@@ -995,8 +995,8 @@ This is the strongest empirical result so far, and it is what makes the per-clas
 #tbl(columns: (auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*Pair*], [*Spearman*], [*Pair*], [*Spearman*]),
   [E1 vs E2],  [*+0.878*], [E2 vs E3],  [*+0.879*],
-  [E1 vs E3],  [*+0.814*], [E2 vs E12], [*+0.889*],
-  [E1 vs E12], [*+0.900*], [E3 vs E12], [*+0.880*],
+  [E1 vs E3],  [*+0.814*], [E2 vs E4], [*+0.889*],
+  [E1 vs E4], [*+0.900*], [E3 vs E4], [*+0.880*],
 )
 
 #ka[
@@ -1012,7 +1012,7 @@ Correlation between training-set size per class and per-class IoU (Spearman):
 #tbl(columns: (auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*Run*], [*corr(n train, IoU)*], [*Run*], [*corr(n train, IoU)*]),
   [E1],  [*+0.437*], [E3],  [*+0.285*],
-  [E2],  [*+0.267*], [E12], [*+0.262*],
+  [E2],  [*+0.267*], [E4], [*+0.262*],
 )
 
 Positive, but weak --- it explains roughly 7--19% of the variance (`R^2` 0.07 to 0.19). And the direction of the exceptions matters more than the trend: the worst class, ginger sheath blight, has 34 training images, but tomato early blight has 97 and still lands at 0.253; meanwhile cucumber angular leaf spot has 104 and reaches 0.582. Data volume is a factor, not the explanation.
@@ -1052,11 +1052,11 @@ The four runs span 0.31 to 0.49 mIoU --- a 0.18 spread. The PlantSeg paper repor
 
 == Cross-crop generalisation: the leave-one-crop-out study
 
-Findings 1--5 are all *in-domain*: the same crops appear in training and in test. The study's headline question is what happens when an entire crop is held out. Two backbones are compared under one frozen recipe: the primary arm (DeepLabV3+, ResNet-50) on all *14* LOCO folds (E4), and the paper's best architecture family (ConvNeXt-B, same head) on *9* folds (E13) --- the 6-fold subset plus the three crops whose severity R2 was negative on the primary arm.
+Findings 1--5 are all *in-domain*: the same crops appear in training and in test. The study's headline question is what happens when an entire crop is held out. Two backbones are compared under one frozen recipe: the primary arm (DeepLabV3+, ResNet-50) on all *14* LOCO folds (E5), and the paper's best architecture family (ConvNeXt-B, same head) on *9* folds (E6) --- the 6-fold subset plus the three crops whose severity R2 was negative on the primary arm.
 
 Because every fold trains on a *different* class set, per-class mIoU is not comparable across folds (Part III). The cross-fold metrics are therefore *binary-foreground Dice/IoU* and the *severity* metrics MAE, `mae_norm`, R2 and bias. All numbers are scored from the checkpoint chosen on the training-domain validation split only.
 
-== E4 --- leave-one-crop-out on the primary backbone (14 folds)
+== E5 --- leave-one-crop-out on the primary backbone (14 folds)
 
 #tbl(columns: (auto, auto, auto, auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 3pt,
   table.header([*Crop*], [*n*], [*fg Dice*], [*fg IoU*], [*MAE*], [*maeN*], [*R2*], [*bias*]),
@@ -1082,7 +1082,7 @@ Across the 14 folds (mean ± SD): fg Dice *0.6535 ± 0.0628*, fg IoU 0.4886 ± 0
 - *Four folds have negative R2* (worse than predicting that crop's mean severity): Garlic -0.705, Zucchini -0.345, Wheat -0.296 and Grape -0.061.
 - *Ten of fourteen folds under-predict* severity on average (bias < 0), and the per-crop bias spread (-0.133 to +0.076) is comparable to the signal itself.
 
-== E13 --- does the paper's best backbone generalise better? (ConvNeXt-B)
+== E6 --- does the paper's best backbone generalise better? (ConvNeXt-B)
 
 #tbl(columns: (auto, auto, auto, auto, auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 3pt,
   table.header([*Crop*], [*n*], [*fg Dice*], [*fg IoU*], [*MAE*], [*maeN*], [*R2*], [*bias*]),
@@ -1100,35 +1100,35 @@ Across the 14 folds (mean ± SD): fg Dice *0.6535 ± 0.0628*, fg IoU 0.4886 ± 0
 Across the 9 folds (mean ± SD): fg Dice *0.7145 ± 0.0644*, fg IoU 0.5598 ± 0.0796, MAE 0.0851 ± 0.0378, `mae_norm` 0.4129 ± 0.0995, R2 *0.3467 ± 0.2369*, bias -0.0200 ± 0.0440.
 
 #ka[
-  *All four of the primary backbone's negative-R2 folds are rescued.* On E4, Wheat (-0.296), Zucchini (-0.345), Garlic (-0.705) and Grape (-0.061) all scored worse than predicting the crop mean. Under ConvNeXt-B every one turns positive: Wheat +0.072, Zucchini +0.002, Garlic +0.228, Grape +0.114. E13 has *no* negative-R2 fold out of 9.
+  *All four of the primary backbone's negative-R2 folds are rescued.* On E5, Wheat (-0.296), Zucchini (-0.345), Garlic (-0.705) and Grape (-0.061) all scored worse than predicting the crop mean. Under ConvNeXt-B every one turns positive: Wheat +0.072, Zucchini +0.002, Garlic +0.228, Grape +0.114. E6 has *no* negative-R2 fold out of 9.
 ]
 
 == The generalisation gap: detection survives, severity does not
 
 #tbl(columns: (auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*Arm*], [*In-domain*], [*LOCO*], [*Gap*]),
-  [Primary: E2 → E4],    [0.771 Dice / 0.648 R2], [0.654 Dice / 0.128 R2], [*-0.117 / -0.520*],
-  [ConvNeXt: E12 → E13], [0.813 Dice / 0.784 R2], [0.715 Dice / 0.347 R2], [*-0.099 / -0.438*],
+  [Primary: E2 → E5],    [0.771 Dice / 0.648 R2], [0.654 Dice / 0.128 R2], [*-0.117 / -0.520*],
+  [ConvNeXt: E4 → E6], [0.813 Dice / 0.784 R2], [0.715 Dice / 0.347 R2], [*-0.099 / -0.438*],
 )
 
 Two things stand out. First, the *severity* gap is far larger than the *detection* gap: under crop shift the model still finds the lesion (Dice falls about 0.1) but can no longer say how much of the leaf is affected (R2 falls 0.44--0.52). Second, the stronger backbone narrows both gaps --- but severity remains the bottleneck.
 
 == Finding 6 --- severity bias is predicted by the precision/recall asymmetry
 
-The sign of each fold's severity bias is almost perfectly predicted by the sign of *(recall − precision)*. A fold that over-segments (recall > precision) paints extra diseased pixels and *over*-reports severity; a fold that under-segments (precision > recall) misses diseased pixels and *under*-reports it. Across the 14 E4 folds and 9 E13 folds:
+The sign of each fold's severity bias is almost perfectly predicted by the sign of *(recall − precision)*. A fold that over-segments (recall > precision) paints extra diseased pixels and *over*-reports severity; a fold that under-segments (precision > recall) misses diseased pixels and *under*-reports it. Across the 14 E5 folds and 9 E6 folds:
 
 #callout("Mechanism, measured", [
-  Pearson correlation between (recall − precision) and bias: *r = +0.946* over 23 folds. Sign agreement (the two quantities share a sign): *23 of 23 folds*. The folds with a positive bias --- Cucumber, Garlic, Potato and Zucchini on E4, and Garlic, Potato and Zucchini again on E13 --- are exactly those whose recall exceeds precision.
+  Pearson correlation between (recall − precision) and bias: *r = +0.946* over 23 folds. Sign agreement (the two quantities share a sign): *23 of 23 folds*. The folds with a positive bias --- Cucumber, Garlic, Potato and Zucchini on E5, and Garlic, Potato and Zucchini again on E6 --- are exactly those whose recall exceeds precision.
 ])
 
 #tbl(columns: (auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
   table.header([*Fold*], [*rec − prec*], [*bias*], [*direction*]),
-  [Garlic (E13)],  [+0.143], [+0.0250], [over-segments → over-predicts],
-  [Zucchini (E4)], [+0.136], [+0.0755], [over-segments → over-predicts],
-  [Garlic (E4)],   [+0.133], [+0.0264], [over-segments → over-predicts],
-  [Wheat (E13)],   [-0.369], [-0.0806], [under-segments → under-predicts],
-  [Soybean (E4)],  [-0.286], [-0.1210], [under-segments → under-predicts],
-  [Banana (E4)],   [-0.411], [-0.1330], [under-segments → under-predicts],
+  [Garlic (E6)],  [+0.143], [+0.0250], [over-segments → over-predicts],
+  [Zucchini (E5)], [+0.136], [+0.0755], [over-segments → over-predicts],
+  [Garlic (E5)],   [+0.133], [+0.0264], [over-segments → over-predicts],
+  [Wheat (E6)],   [-0.369], [-0.0806], [under-segments → under-predicts],
+  [Soybean (E5)],  [-0.286], [-0.1210], [under-segments → under-predicts],
+  [Banana (E5)],   [-0.411], [-0.1330], [under-segments → under-predicts],
 )
 
 Severity is a *ratio*: the fraction of pixels called diseased. A precision/recall imbalance therefore translates directly into a bias in that ratio. The relationship is near-deterministic, so the bias is not noise --- it is a predictable consequence of *which kind* of error the model makes on that crop.
@@ -1138,7 +1138,7 @@ Severity is a *ratio*: the fraction of pixels called diseased. A precision/recal
 On the 9 folds where both backbones ran, ConvNeXt improves every aggregate:
 
 #tbl(columns: (auto, auto, auto, auto), stroke: 0.4pt + c-line, inset: 5pt,
-  table.header([*Metric (9 shared folds)*], [*E4 (DLv3+/R50)*], [*E13 (ConvNeXt-B)*], [*Change*]),
+  table.header([*Metric (9 shared folds)*], [*E5 (DLv3+/R50)*], [*E6 (ConvNeXt-B)*], [*Change*]),
   [fg Dice],            [0.6495], [0.7145], [*+0.065*],
   [fg IoU],             [0.4840], [0.5598], [*+0.076*],
   [MAE],                [0.1088], [0.0851], [*-0.024*],

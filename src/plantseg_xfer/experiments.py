@@ -80,12 +80,12 @@ LOCO_FOLDS: list[str] = [
 # (augmentation, seeds, transformer) to keep those blocks affordable
 LOCO_SUBSET: list[str] = ["Apple", "Corn", "Grape", "Potato", "Soybean", "Tomato"]
 
-# E13 extension (added 2026-10-02, after the interim Grape result). LOCO_SUBSET
+# E6 extension (added 2026-10-02, after the interim Grape result). LOCO_SUBSET
 # happens to contain only one of the four folds whose severity R² was NEGATIVE
 # on the primary backbone, so it cannot tell whether ConvNeXt *rescues* failures
 # or merely lifts folds that already worked. These three folds are the remaining
 # negative-R² folds. Same experiment, same recipe; only the held-out crop differs.
-E13_EXTRA: list[str] = ["Wheat", "Zucchini", "Garlic"]
+E6_EXTRA: list[str] = ["Wheat", "Zucchini", "Garlic"]
 
 # 3 folds for the in-domain oracle control
 ORACLE_SUBSET: list[str] = ["Apple", "Tomato", "Wheat"]
@@ -148,7 +148,7 @@ TIER_ORDER = {"core": 0, "recommended": 1, "full": 2}
 @dataclass(frozen=True)
 class RunSpec:
     run_id: str
-    exp: str                    # E1..E11, E4c, E4d, E5s
+    exp: str                    # E1..E17, E2a/E2b, E9a, E13a/E13b
     tier: str                   # the tier at which this run *enters*
     arch_key: str
     split_name: str             # standard | loco | leave_disease_out | oracle | shuffled
@@ -189,7 +189,7 @@ class RunSpec:
 
 def make_id(exp: str, arch_key: str, split_name: str, fold: Optional[str],
             aug: str, transfer: str, seed: int) -> str:
-    """Filesystem-safe, sortable run id, e.g. ``E4_dlv3r50_loco-Apple_A2_T1_s0``."""
+    """Filesystem-safe, sortable run id, e.g. ``E5_dlv3r50_loco-Apple_A2_T1_s0``."""
     tag = ARCHS[arch_key].tag
     if split_name == "standard":
         split_tag = "std"
@@ -226,29 +226,29 @@ def plan() -> list[RunSpec]:
     add("E2", "core", "dlv3", "standard", None, "A2", "T1", note="reference CNN")
     add("E3", "core", "segb2", "standard", None, "A2", "T1", note="transformer arm")
 
-    # ---- E4: leave-one-crop-out, the primary domain-shift protocol (RQ3) --
-    # runs before E12-E13 on purpose: this is the headline result, and a tier
+    # ---- E5: leave-one-crop-out, the primary domain-shift protocol (RQ3) --
+    # runs before E4/E6 on purpose: this is the headline result, and a tier
     # should deliver it early rather than after the expensive ConvNeXt arm
     for crop in LOCO_FOLDS:
-        add("E4", "core", "dlv3", "loco", crop, "A2", "T1",
+        add("E5", "core", "dlv3", "loco", crop, "A2", "T1",
             note="held-out crop; checkpoint chosen on training-domain val only")
 
-    # ---- E12-E13: the paper's best architecture family ---------------------
+    # ---- E4/E6: the paper's best architecture family -----------------------
     # Added after the proposal/paper alignment review. The PlantSeg paper's own
     # best model is ConvNeXt-B at 40.69% mIoU; benchmarking generalisation only on
     # its 25.08% DeepLabV3+ would invite the question of whether the conclusion is
     # architecture-specific. Head held identical to the primary arm.
-    add("E12", "core", "cnxt", "standard", None, "A2", "T1",
+    add("E4", "core", "cnxt", "standard", None, "A2", "T1",
         note="paper's best family, controlled head: the backbone is the only variable")
     for crop in LOCO_SUBSET:
-        add("E13", "core", "cnxt", "loco", crop, "A2", "T1",
+        add("E6", "core", "cnxt", "loco", crop, "A2", "T1",
             note="does the paper's best architecture also generalise best?")
-    # extension: the folds that failed on the primary backbone (see E13_EXTRA)
-    for crop in E13_EXTRA:
-        add("E13", "core", "cnxt", "loco", crop, "A2", "T1",
+    # extension: the folds that failed on the primary backbone (see E6_EXTRA)
+    for crop in E6_EXTRA:
+        add("E6", "core", "cnxt", "loco", crop, "A2", "T1",
             note="extension: does ConvNeXt rescue a negative-R2 fold?")
 
-    # ---- E4c: controls ------------------------------------------------
+    # ---- E7: controls --------------------------------------------------
     # The oracle control is *evaluation-only*. The `oracle` split trains on every
     # crop, so its train/val are identical to the `standard` split's -- an oracle
     # training run would merely reproduce the in-domain baseline. The control is
@@ -257,96 +257,120 @@ def plan() -> list[RunSpec]:
     # marked pending so run_matrix.sh never trains them; they stay in the plan so
     # the control is visible rather than silently dropped.
     for crop in ORACLE_SUBSET:
-        add("E4c", "core", "dlv3", "oracle", crop, "A2", "T1",
+        add("E7", "core", "dlv3", "oracle", crop, "A2", "T1",
             status="pending",
             reason="evaluation-only: re-score the in-domain checkpoint "
                    "(scripts/12_oracle.py); oracle train/val == standard",
             note="in-domain upper bound, no training needed")
-    add("E4c", "core", "dlv3", "shuffled", None, "A2", "T1",
+    add("E7", "core", "dlv3", "shuffled", None, "A2", "T1",
         status="pending",
         reason="requires a shuffled random split (needs a pre-registration amendment)",
         note="control: a random split inflates scores; quantifies the gap to LOCO")
 
-    # ---- E5/E6: augmentation ladder on the LOCO subset (RQ3) --------------
+    # ---- E9/E14: augmentation ladder on the LOCO subset (RQ3) --------------
     for crop in LOCO_SUBSET:
-        add("E5", "core", "dlv3", "loco", crop, "A0", "T1", note="no augmentation")
+        add("E9", "core", "dlv3", "loco", crop, "A0", "T1", note="no augmentation")
     for crop in LOCO_SUBSET:
-        add("E6", "recommended", "dlv3", "loco", crop, "A5", "T1",
+        add("E14", "recommended", "dlv3", "loco", crop, "A5", "T1",
             status="pending", reason="A5 generative augmentation is not implemented")
 
-    # ---- E5s: seed replication of the key A0-vs-A2 comparison -------------
+    # ---- augmentation ablation, in-domain (E2 is the A2 baseline) ----------
+    # E9 (A0) vs E5 (A2) was measured cross-crop only. These two runs ask the
+    # complementary question on the standard split: does augmentation help when
+    # there is no domain shift? Same primary arm, same 20k-iteration schedule.
+    add("E2a", "recommended", "dlv3", "standard", None, "A0", "T1",
+        note="in-domain, no augmentation (E2 is A2): does aug help in-domain?")
+    add("E2b", "recommended", "dlv3", "standard", None, "A1", "T1",
+        note="in-domain, geometric-only (E2 is A2)")
+
+    # ---- E9a: the A1 rung on the same six folds ---------------------------
+    # A1 = geometric only; A2 adds photometric (brightness/contrast/gamma/
+    # colour jitter/blur/noise). Comparing A1 against A0 (E9) and A2 (E5) on
+    # identical folds isolates whether it is the photometric half that hurts.
+    for crop in LOCO_SUBSET:
+        add("E9a", "recommended", "dlv3", "loco", crop, "A1", "T1",
+            note="geometric-only augmentation; A0=E9, A2=E5 on the same folds")
+
+    # ---- E17: seed replication of the key A0-vs-A2 comparison -------------
+    # DEFERRED: kept in the plan so the gap is visible, but not runnable. Until
+    # these run, every A0-vs-A2 claim is "six folds, one seed" -- suggestive,
+    # not variance-backed.
     for crop in SEED_FOLDS:
         for aug in ("A0", "A2"):
             for seed in SEEDS[1:]:
-                add("E5s", "core", "dlv3", "loco", crop, aug, "T1", seed=seed,
-                    note="replicate of the A0/A2 pair (seed 0 comes from E4/E5)")
+                add("E17", "core", "dlv3", "loco", crop, aug, "T1", seed=seed,
+                    status="pending", reason="seed replicates deferred for now",
+                    note="replicate of the A0/A2 pair (seed 0 comes from E5/E9)")
     for crop in [c for c in LOCO_FOLDS if c not in SEED_FOLDS]:
         for aug in ("A0", "A2"):
             for seed in SEEDS[1:]:
-                add("E5s", "full", "dlv3", "loco", crop, aug, "T1", seed=seed,
+                add("E17", "full", "dlv3", "loco", crop, aug, "T1", seed=seed,
+                    status="pending", reason="seed replicates deferred for now",
                     note="replicate on the remaining folds: tightens the variance estimate")
 
-    # ---- E7/E8: transfer ladder (RQ3) -------------------------------------
-    add("E7", "core", "dlv3", "standard", None, "A2", "T0",
+    # ---- E10/E11: transfer ladder (RQ3) -----------------------------------
+    add("E10", "core", "dlv3", "standard", None, "A2", "T0",
         note="random init: how much does ImageNet pretraining buy?")
-    add("E8", "full", "dlv3", "standard", None, "A2", "T2",
+    add("E11", "full", "dlv3", "standard", None, "A2", "T2",
         status="pending", reason="needs a PlantVillage/PlantDoc pretraining stage")
 
-    # ---- E9: uncertainty / referral (RQ4) ---------------------------------
-    # Evaluation-only: MC-dropout and ensemble scoring run on the E4 checkpoints,
+    # ---- E12: uncertainty / referral (RQ4) --------------------------------
+    # Evaluation-only: MC-dropout and ensemble scoring run on the E5 checkpoints,
     # so this block adds *zero* training cost. Recorded in the plan notes.
 
-    # ---- E10: transformer on the LOCO subset ------------------------------
+    # ---- E15: transformer on the LOCO subset ------------------------------
     for crop in LOCO_SUBSET:
-        add("E10", "recommended", "segb2", "loco", crop, "A2", "T1",
+        add("E15", "recommended", "segb2", "loco", crop, "A2", "T1",
             note="does a transformer generalise better across crops?")
     for crop in [c for c in LOCO_FOLDS if c not in LOCO_SUBSET]:
-        add("E10", "full", "segb2", "loco", crop, "A2", "T1",
+        add("E15", "full", "segb2", "loco", crop, "A2", "T1",
             note="transformer on the remaining folds")
     for crop in LOCO_SUBSET:
-        add("E10", "full", "segb2", "loco", crop, "A0", "T1",
+        add("E15", "full", "segb2", "loco", crop, "A0", "T1",
             note="transformer without augmentation")
 
-    # ---- E11: SAM-B + LoRA ------------------------------------------------
+    # ---- E16: SAM-B + LoRA ------------------------------------------------
     # Committed, not optional: the proposal's Objective 3 names "a SAM-based
     # model" alongside U-Net / DeepLabV3+ / SegFormer, and this arm carries the
     # RQ4 uncertainty/referral story. It is cheap to *run* (~8 T4-h); the gating
     # item is implementing it (smp has no SAM), which is why it sits in
     # `recommended` rather than `core` -- core stays achievable if SAM slips.
-    add("E11", "recommended", "samb", "standard", None, "A2", "T1",
+    add("E16", "recommended", "samb", "standard", None, "A2", "T1",
         status="pending", reason="SAM + LoRA is not implemented in models/factory.py",
         note="committed (proposal Objective 3); largest remaining implementation job")
 
-    # ---- E11e: EMSAM (Enhanced Multi-Scale SAM) ---------------------------
+    # ---- E13a/E13b: EMSAM (Enhanced Multi-Scale SAM) ----------------------
     # A second SAM-based arm, following the paper most directly on this exact
     # problem (Li et al. 2025, leaf-disease segmentation). In-domain standard
     # split first: confirm it trains and lands in a sane range before spending
     # LOCO folds on it. See models/emsam.py for what is kept from the paper
     # (MAA / LFEM / FFM) and what is adapted (dense multi-class head).
-    add("E11e", "recommended", "emsam", "standard", None, "A2", "T1",
+    add("E13a", "recommended", "emsam", "standard", None, "A2", "T1",
         note="EMSAM: SAM-B + MAA adapters + LFEM/FFM fusion (Li et al. 2025)")
 
-    # E11f: the same arm with a 10x learning rate on the MAA adapters only.
-    # E11e used the base lr (6e-5) tuned for a fully pretrained model; the
+    # E13b: the same arm with a 10x learning rate on the MAA adapters only.
+    # E13a used the base lr (6e-5) tuned for a fully pretrained model; the
     # adapters are zero-initialised and were still near identity, so the arm
     # under-segmented the *class* structure (in-domain mIoU 0.229 vs 0.405 for
     # DeepLabV3+). The paper trains its adapters at 5e-4 (~8x). Only the adapter
     # group is raised; the head keeps the base lr, since the other arms'
-    # randomly-initialised decoders already train fine at 6e-5.
-    add("E11f", "recommended", "emsam", "standard", None, "A2", "T1",
+    # randomly-initialised decoders already train fine at 6e-5. Measured effect
+    # on the held-out test set: fg Dice 0.749 -> 0.777, mIoU 0.229 -> 0.369,
+    # R2 0.484 -> 0.624.
+    add("E13b", "recommended", "emsam", "standard", None, "A2", "T1",
         adapter_lr_mult=10.0,
         note="EMSAM + 10x adapter LR: isolates the zero-init MAA adapter lr")
 
-    # ---- E4d: leave-disease-out, the unconfounded disease-shift test ------
+    # ---- E8: leave-disease-out, the unconfounded disease-shift test ------
     for fold in LDO_CORE:
-        add("E4d", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
+        add("E8", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
             note="disease held out, crop still trained on")
     for fold in LDO_EXTRA:
-        add("E4d", "recommended", "dlv3", "leave_disease_out", fold, "A2", "T1",
+        add("E8", "recommended", "dlv3", "leave_disease_out", fold, "A2", "T1",
             note="disease held out, crop still trained on")
     already = set(LDO_CORE) | set(LDO_EXTRA)
     for fold in [f for f in ldo_folds() if f not in already]:
-        add("E4d", "full", "dlv3", "leave_disease_out", fold, "A2", "T1",
+        add("E8", "full", "dlv3", "leave_disease_out", fold, "A2", "T1",
             note="the complete leave-disease-out sweep")
 
     return runs
@@ -356,7 +380,7 @@ def parse_exps(exp: Optional[Union[str, Iterable[str]]]) -> Optional[set[str]]:
     """Normalise an experiment filter to a set of exact ids.
 
     Accepts a single id, a comma-separated string ("E1,E2,E3") or any iterable.
-    Matching is always *exact*, so "E1" never picks up E12/E13.
+    Matching is always *exact*, so "E1" never picks up E10 or E15.
     """
     if exp is None:
         return None

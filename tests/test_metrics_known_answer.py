@@ -46,6 +46,21 @@ def test_absent_classes_are_excluded_not_zeroed():
     assert out["miou"] == pytest.approx((5 / 6 + 3 / 4) / 2)
 
 
+def test_predicted_but_absent_class_is_excluded_not_zeroed():
+    """Regression: a class *predicted* but absent from the ground truth must be
+    excluded, not counted as a zero. This is the open-set (cross-crop) case,
+    where a held-out crop's classes never appear in the target."""
+    cm = np.array([
+        [5, 0, 1],      # class 2 is predicted once but is never a target
+        [0, 4, 0],
+        [0, 0, 0],
+    ], dtype=np.int64)
+    out = summarize_classes(cm)
+    # class 0: tp=5, fp=0, fn=1 -> 5/6 ; class 1: 4/4 = 1.0 ; class 2 excluded
+    assert out["n_classes_present"] == 2
+    assert out["miou"] == pytest.approx((5 / 6 + 4 / 4) / 2)
+
+
 def test_confusion_accumulator_ignores_sentinel():
     conf = ConfusionMatrix(num_classes=3)
     pred = np.array([[0, 1, 2, 0]])

@@ -1,0 +1,19 @@
+{
+  "run_id": "E6_cnxtb_loco-Tomato_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.8158498208428984,
+  "best_iteration": 13000,
+  "device": "cuda",
+  "seconds": 3874.8,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 565,
+    "foreground_dice": 0.8151101327469433,
+    "miou": 0.5251674631087907,
+    "macc": 0.6714789687409239,
+    "mae": 0.050971687789511895,
+    "r2": 0.7937510108938194
+  }
+}

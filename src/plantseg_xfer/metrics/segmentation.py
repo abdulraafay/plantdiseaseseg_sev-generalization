@@ -37,7 +37,11 @@ def summarize_classes(cm: np.ndarray, include_background: bool = True) -> dict:
     dice = dice_per_class(cm)
     recall = recall_per_class(cm)
 
-    present = ~np.isnan(iou)
+    # A class is "present" if it has ground-truth pixels. Using ~isnan(iou)
+    # instead counts a class that is *predicted but absent from the ground
+    # truth* as present with IoU 0, dragging the mean down -- wrong for open-set
+    # (cross-crop) evaluation, where a held-out crop's classes never appear.
+    present = cm.sum(axis=1) > 0
     selected = present.copy()
     if not include_background and selected.size:
         selected[0] = False

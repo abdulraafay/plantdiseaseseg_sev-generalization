@@ -1,4 +1,4 @@
-"""OOD / referral metrics for the uncertainty study (RQ4 / E9).
+"""OOD / referral metrics for the uncertainty study (RQ4 / E12).
 
 Everything here is label-free except for a single binary flag per image ---
 "is this image from the held-out domain?" --- which the split already provides.

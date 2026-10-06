@@ -1,4 +1,4 @@
-"""Stochastic inference for uncertainty estimation (E9 / RQ4).
+"""Stochastic inference for uncertainty estimation (E12 / RQ4).
 
 Training-free: it reads ``ckpt_best.pt`` and never changes a model state. Two
 flavours:
