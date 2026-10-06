@@ -1,0 +1,144 @@
+{
+  "run_id": "E6_cnxtb_loco-Apple_A2_T1_s0",
+  "split": {
+    "name": "loco",
+    "fold": "Apple"
+  },
+  "mode": "mc_dropout",
+  "passes": 10,
+  "n_ood": 399,
+  "n_id": 586,
+  "auroc": {
+    "entropy": 0.6132,
+    "neg_msp": 0.573,
+    "variance": 0.5639
+  },
+  "referral": {
+    "entropy": [
+      {
+        "coverage": 0.05,
+        "n_referred": 49,
+        "precision": 0.6122,
+        "recall": 0.0752
+      },
+      {
+        "coverage": 0.1,
+        "n_referred": 98,
+        "precision": 0.5612,
+        "recall": 0.1378
+      },
+      {
+        "coverage": 0.2,
+        "n_referred": 197,
+        "precision": 0.5076,
+        "recall": 0.2506
+      },
+      {
+        "coverage": 0.3,
+        "n_referred": 296,
+        "precision": 0.5236,
+        "recall": 0.3885
+      },
+      {
+        "coverage": 0.5,
+        "n_referred": 492,
+        "precision": 0.4919,
+        "recall": 0.6065
+      }
+    ],
+    "neg_msp": [
+      {
+        "coverage": 0.05,
+        "n_referred": 49,
+        "precision": 0.5102,
+        "recall": 0.0627
+      },
+      {
+        "coverage": 0.1,
+        "n_referred": 98,
+        "precision": 0.4898,
+        "recall": 0.1203
+      },
+      {
+        "coverage": 0.2,
+        "n_referred": 197,
+        "precision": 0.467,
+        "recall": 0.2306
+      },
+      {
+        "coverage": 0.3,
+        "n_referred": 296,
+        "precision": 0.4831,
+        "recall": 0.3584
+      },
+      {
+        "coverage": 0.5,
+        "n_referred": 492,
+        "precision": 0.4472,
+        "recall": 0.5514
+      }
+    ],
+    "variance": [
+      {
+        "coverage": 0.05,
+        "n_referred": 49,
+        "precision": 0.5102,
+        "recall": 0.0627
+      },
+      {
+        "coverage": 0.1,
+        "n_referred": 98,
+        "precision": 0.5,
+        "recall": 0.1228
+      },
+      {
+        "coverage": 0.2,
+        "n_referred": 197,
+        "precision": 0.4873,
+        "recall": 0.2406
+      },
+      {
+        "coverage": 0.3,
+        "n_referred": 296,
+        "precision": 0.4966,
+        "recall": 0.3684
+      },
+      {
+        "coverage": 0.5,
+        "n_referred": 492,
+        "precision": 0.4451,
+        "recall": 0.5489
+      }
+    ]
+  },
+  "severity_error": {
+    "spearman_entropy_vs_abs_error": 0.4548,
+    "risk_coverage_entropy": [
+      {
+        "coverage": 0.0,
+        "n_kept": 399,
+        "mae_kept": 0.0595
+      },
+      {
+        "coverage": 0.1,
+        "n_kept": 359,
+        "mae_kept": 0.0533
+      },
+      {
+        "coverage": 0.2,
+        "n_kept": 319,
+        "mae_kept": 0.047
+      },
+      {
+        "coverage": 0.3,
+        "n_kept": 279,
+        "mae_kept": 0.0431
+      },
+      {
+        "coverage": 0.5,
+        "n_kept": 200,
+        "mae_kept": 0.0324
+      }
+    ]
+  }
+}
