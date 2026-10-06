@@ -1,31 +1,44 @@
 # Supervisor progress update — email draft
 
-**Subject:** PlantSeg-Xfer progress update — in-domain results and cross-crop (LOCO) findings
+**Subject:** Quick update on the PlantSeg work
 
 ---
 
 Hi [Supervisor],
 
-Sorry we couldn't connect on the call. A short update on where the project stands
-(the deck and one-page handout are attached).
+Sorry I missed you on the call — here's where things stand, so you're not left
+guessing.
 
-## The experiments, in plain words
+The short version: the model is good at finding disease on the crops it was
+trained on, and it still finds disease on a brand-new crop. But once the crop is
+new, it loses the ability to say *how bad* the disease is. That's the main result,
+and it's held up consistently.
+
+For orientation, here are the experiments, numbered in the order I ran them:
 
 | ID | What it does | Status |
 |---|---|---|
-| E1–E3, E12 | Four models trained and tested on the same crops | done |
-| E4 | Hold out one whole crop at a time (14 crops) — the main cross-crop test | done |
-| E13 | The same cross-crop test, with a stronger model, on 9 crops | done |
-| E4c | "Oracle" control (model also trained on the held-out crop), no extra training | done |
-| E4d | Hold out one disease at a time (its crop still seen) — LDO | running |
-| E5 | Test whether random image changes (augmentation) help | next |
-| E7 | Compare pretrained vs from-scratch training | next |
-| E8 | Pretrain on plant images first | next |
-| E9 | Let the model flag its own unsure cases (referral) | next |
+| E1–E4 | four models trained and tested on the same crops (U-Net, DeepLabV3+, SegFormer, ConvNeXt-B) | done |
+| E5 | hold out one whole crop at a time (14 crops) — the main cross-crop test | done |
+| E6 | the same cross-crop test with a stronger model (9 crops) | done |
+| E7 | "oracle" control: a model that has also seen the held-out crop | done |
+| E8 | hold out one disease at a time, its crop still seen | running |
+| E9 | test whether random image changes (augmentation) help | next |
+| E10 | pretrained vs from-scratch training | next |
+| E11 | pretrain on plant images first | next |
+| E12 | let the model flag its own unsure cases | next |
 
-## In-domain results (RQ1 & RQ2)
+The data needs a quick word. PlantSeg is scraped from the web, so it reuses the
+same photo under different labels. I removed those duplicates by matching image
+fingerprints (a 64-bit dHash) and confirming with a pixel-level difference check
+(MAD ≤ 1), which took out 328 images and left 7,446. I then kept only crops with
+at least two diseases of at least 50 images each, and only diseases with at least
+50 images — giving 14 crops and 58 disease classes. Everything below is trained
+and tested on that trimmed set.
 
-Four models, one training recipe, tested on 1,153 images from crops they had seen:
+On the crops it was trained on, everything works. All four models find the
+disease well (overlap with the true diseased area, 0.74–0.81) and give reliable
+severity numbers (R² 0.65–0.78):
 
 | model | fg Dice | mIoU | MAE | R² |
 |---|---|---|---|---|
@@ -34,44 +47,28 @@ Four models, one training recipe, tested on 1,153 images from crops they had see
 | SegFormer / MiT-B2 | 0.808 | 0.470 | 0.066 | 0.706 |
 | ConvNeXt-B | 0.813 | 0.492 | 0.055 | 0.784 |
 
-Finding the disease (RQ1) and estimating how bad it is (RQ2) both work well when
-the crop was seen in training. (fg Dice = overlap with the true disease area;
-mIoU = the same, averaged over classes; MAE = average error in the severity number;
-R² = how much of the true pattern the model captures.)
+Then I held out one whole crop at a time — 14 crops, DeepLabV3+. Finding the
+disease still works (0.77 → 0.65), but the severity number falls apart
+(R² 0.65 → 0.13). On four of the fourteen crops it was actually worse than just
+guessing that crop's average. And it isn't random: whether the model over- or
+under-reports severity is predicted by how it segments — when it misses disease
+pixels, it under-reports. That held in all 23 runs I've checked.
 
-## Cross-crop results (RQ3)
+A stronger model (ConvNeXt-B) halves the severity loss and fixes all four failing
+crops, but it doesn't remove the systematic under-reporting.
 
-Hold out one whole crop at a time (14 crops), DeepLabV3+/R50: the model still
-finds the disease (fg Dice 0.77 → 0.65), but its severity number becomes
-unreliable (R² 0.65 → 0.13). On 4 of the 14 crops it was worse than simply
-guessing that crop's average severity.
+I also ran two controls. The "oracle" — a model that has also seen the held-out
+crop — shows that Zucchini and Grape are simply hard crops, while Garlic and
+Wheat fail because the crop is new. And holding out a single disease, keeping its
+crop, is much gentler than holding out the whole crop (R² 0.45 vs 0.13). So it's
+really the new crop's appearance that hurts.
 
-## The failure has a clear cause
+Right now the disease hold-out (E8) is running. After it: E9 (does augmentation
+help?), E10 (pretrained vs from scratch), E11 (pretrain on plant images), then
+E12 (letting the model flag its own unsure cases). For E12 I'll retrain the main
+cross-crop model and run it on that.
 
-Whether the model over- or under-reports severity is predicted by *how it
-segments*: when it misses disease pixels (precision higher than recall) it
-under-reports. This held in **23 of 23 runs**. So the error is systematic, not
-random noise.
-
-## A stronger model helps, but only partly
-
-ConvNeXt-B (9 crops) halves the severity loss and fixes all four failing crops,
-but does not remove the systematic under-reporting.
-
-## Two controls
-
-- **Oracle** (model also trained on the held-out crop, no extra training): Zucchini
-  and Grape are simply hard crops — the model fails even when trained on them.
-  The rest fail because the crop is new.
-- **Disease hold-out** (remove one disease, keep its crop): much milder than crop
-  shift (R² 0.45 vs 0.13), so the new crop's appearance is the main cause.
-
-## Running and next
-
-The disease hold-out (LDO) is still running. The plan after that: **E5**
-(augmentation), **E7** (pretraining), **E8** (pretrain on plant images), then
-**E9** (the model flags its own unsure cases). For E9 we will retrain E4 (the main
-model) and run it on that.
+Happy to walk you through the figures whenever suits.
 
 Best,
 Raafay

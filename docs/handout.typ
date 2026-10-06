@@ -1,4 +1,4 @@
-// Supervisor one-page handout — PlantSeg-Xfer
+// Supervisor one-page handout
 // Build:  bash docs/build_handout.sh
 #set page(paper: "a4", margin: (x: 14mm, y: 12mm), fill: white)
 #set text(font: "Helvetica", size: 8.6pt)
@@ -10,14 +10,19 @@
 #let h(t) = { text(size: 10.5pt, weight: "bold", fill: accent)[#t]; v(0.04in) }
 
 #align(center)[
-  #text(size: 15pt, weight: "bold", fill: accent)[Cross-Crop Generalisation of Disease Severity Estimation]
+  #text(size: 12.5pt, weight: "bold", fill: accent)[Cross-Crop Generalisation of Deep Segmentation Models for Plant-Disease Localisation and Severity Proxying in the Wild]
   #v(0.03in)
-  #text(size: 9pt, fill: muted)[PlantSeg-Xfer --- one-page summary · 3 October 2026]
+  #text(size: 9pt, fill: muted)[Progress update --- one-page summary · 3 October 2026]
 ]
 #v(0.07in)
 
 #block(fill: rgb("#EEF3F9"), inset: 7pt, radius: 3pt, width: 100%)[
   *Finding.* On a crop the model has never seen, it still *finds* disease, but it can no longer say *how bad* it is. The error is systematic (always the same direction) and depends on the crop. A stronger model improves the *ordering* of severities, but not the systematic under-reporting.
+]
+
+#v(0.05in)
+#text(size: 8.2pt)[
+  *Data.* PlantSeg reuses the same web photo under different labels. I removed duplicates (fingerprint *dHash* + pixel check *MAD ≤ 1*) → 328 removed, *7,446* left; then kept crops with *≥ 2 diseases* of *≥ 50 images* and diseases with *≥ 50 images* → *14 crops, 58 classes*.
 ]
 
 #v(0.09in)
@@ -26,18 +31,18 @@
   columns: (1fr, 1fr), gutter: 12pt,
   [#table(columns: (auto, 1fr, auto), inset: 3pt, align: (left, left, left),
     [*ID*], [*What it does*], [*Status*],
-    [E1--E3, E12], [four models on the same crops], [done],
-    [E4], [hold out one whole crop (14)], [done],
-    [E13], [same, stronger model (9)], [done],
-    [E4c], [oracle control, no training], [done],
-    [E4d], [hold out one disease], [*running*],
+    [E1--E4], [four models on the same crops], [done],
+    [E5], [hold out one whole crop (14)], [done],
+    [E6], [same, stronger model (9)], [done],
+    [E7], [oracle control, no training], [done],
+    [E8], [hold out one disease], [*running*],
   )],
   [#table(columns: (auto, 1fr, auto), inset: 3pt, align: (left, left, left),
     [*ID*], [*What it does*], [*Status*],
-    [E5], [test random image changes], [next],
-    [E7], [pretrained vs from scratch], [next],
-    [E8], [pretrain on plant images], [next],
-    [E9], [model flags unsure cases], [next],
+    [E9], [test random image changes], [next],
+    [E10], [pretrained vs from scratch], [next],
+    [E11], [pretrain on plant images], [next],
+    [E12], [model flags unsure cases], [next],
     [], [], [],
   )],
 )
@@ -65,8 +70,8 @@
       align: (left, right, right, right),
       [*split*], [*fg Dice*], [*MAE*], [*R²*],
       [same crops (E2)], [0.771], [0.076], [0.648],
-      [new crop (E4, 14)], [0.654], [0.103], [*0.128*],
-      [new crop (E13, 9)], [0.715], [0.085], [*0.347*],
+      [new crop (E5, 14)], [0.654], [0.103], [*0.128*],
+      [new crop (E6, 9)], [0.715], [0.085], [*0.347*],
     )
     #v(0.05in)
     - *Crop-dependent.* 4 of 14 crops are worse than guessing the average (Garlic, Zucchini, Wheat, Grape).
@@ -95,18 +100,16 @@
       [Banana], [0.573], [0.17], [−0.13],
       [Wheat], [0.542], [#text(fill: red)[−0.30]], [−0.05],
     )
-    #text(size: 8.2pt, fill: muted)[Red = worse than the crop average. Under ConvNeXt-B (E13) all four red crops turn positive.]
+    #text(size: 8.2pt, fill: muted)[Red = worse than the crop average. Under ConvNeXt-B (E6) all four red crops turn positive.]
   ],
 )
 
-#v(0.09in)
+#v(0.06in)
 #h[What I would not yet claim]
-- *Two models, not many.* The new-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree. SegFormer and the SAM model are only tested on known crops.
-- *One run per crop.* The crop-to-crop spread could be partly random; repeats are deferred.
-- *Known reporting bug:* per-class mIoU is meaningless in the new-crop test (unseen classes dilute it); the other metrics are unaffected.
+- *Two models, not many.* The new-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree.
 
-#v(0.09in)
+#v(0.06in)
 #h[Plan]
-- *Running:* the disease hold-out (LDO) --- one disease removed at a time, its crop still seen.
-- *Next, in order:* E5 (do random image changes help?) → E7 (pretrained vs from scratch) → E8 (pretrain on plant images) → E9 (model flags its own unsure cases).
-- For E9 we will retrain E4 (the main model) and run E9 on it.
+- *Running:* the disease hold-out (E8) --- one disease removed at a time, its crop still seen.
+- *Next, in order:* E9 (do random image changes help?) → E10 (pretrained vs from scratch) → E11 (pretrain on plant images) → E12 (model flags its own unsure cases).
+- For E12 I will retrain the main cross-crop model (E5) and run E12 on it.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Generate the thesis result figures from the run artefacts.
 
-    uv run --with matplotlib python scripts/11_plots.py
+    uv run --with matplotlib --with adjustText python scripts/11_plots.py
 
 Reads  : runs/<id>/eval_test.json  and  runs/<id>/history.jsonl
 Writes : docs/figures/fig*.pdf   (vector, for the thesis)
@@ -19,6 +19,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNS = ROOT / "runs"
@@ -159,7 +160,7 @@ def fig03_gap() -> None:
         ax.scatter(rng.normal(3, 0.05, len(lo13)), lo13, color=RED, s=24, zorder=3,
                    edgecolor="white", linewidth=0.5)
         ax.set_xticks(xs)
-        ax.set_xticklabels(["in-dom\n(E2)", "LOCO\n(E4, 14)", "in-dom\n(E12)", "LOCO\n(E13, 9)"],
+        ax.set_xticklabels(["in-dom\n(E2)", "LOCO\n(E5, 14)", "in-dom\n(E4)", "LOCO\n(E6, 9)"],
                            fontsize=8.5)
         ax.set_title(lab)
         ax.margins(y=0.18)
@@ -213,28 +214,37 @@ def fig05_mechanism() -> None:
     pts = []
     for r in e4_runs():
         mm = metrics(r)
-        pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E4"))
+        pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E5"))
     for r in e13_runs():
         mm = metrics(r)
-        pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E13"))
+        pts.append((mm["foreground_recall"] - mm["foreground_precision"], mm["bias"], crop_of(r), "E6"))
     xs = np.array([p[0] for p in pts]); ys = np.array([p[1] for p in pts])
     fig, ax = plt.subplots(figsize=(8.2, 5.6))
     ax.axhline(0, color="k", lw=0.8); ax.axvline(0, color="k", lw=0.8)
-    for tag, col, mk in [("E4", BLUE, "o"), ("E13", ORANGE, "s")]:
+    for tag, col, mk in [("E5", BLUE, "o"), ("E6", ORANGE, "s")]:
         sel = [p for p in pts if p[3] == tag]
         ax.scatter([p[0] for p in sel], [p[1] for p in sel], s=72, color=col, marker=mk,
                    edgecolor="white", linewidth=0.8, zorder=3, label=f"{tag} ({len(sel)} folds)")
     slope, intercept = np.polyfit(xs, ys, 1)
     gx = np.linspace(xs.min(), xs.max(), 50)
     ax.plot(gx, slope * gx + intercept, color=RED, lw=1.6, ls="--", zorder=2)
+    texts = []
     for x, yv, lab, tag in pts:
-        if tag == "E4":                     # label one backbone only, to avoid duplicate-crop clutter
-            ax.annotate(lab, (x, yv), textcoords="offset points", xytext=(6, 4), fontsize=7.5)
+        texts.append(ax.text(x, yv, lab, fontsize=7.5,
+                             color=BLUE if tag == "E5" else ORANGE))
+    try:                                     # repel labels so the E5/E6 crop pairs do not collide
+        from adjustText import adjust_text
+        adjust_text(texts, ax=ax, arrowprops=dict(arrowstyle="-", color="0.6", lw=0.5),
+                    expand=(1.15, 1.4))
+    except ImportError:                      # fallback: small offsets (may still overlap)
+        for t in texts:
+            x0, y0 = t.get_position()
+            t.set_position((x0 + 0.006, y0 + 0.004))
     r = float(np.corrcoef(xs, ys)[0, 1])
     nsign = int((np.sign(xs) == np.sign(ys)).sum())
     ax.set(xlabel="recall − precision  (segmentation bias)",
            ylabel="severity bias  (predicted − true)",
-           title=f"Conservative segmentation → under-reported severity\nPearson r = {r:+.2f},  sign agrees in {nsign}/{len(xs)} folds (E4 + E13)")
+           title=f"Conservative segmentation → under-reported severity\nPearson r = {r:+.2f},  sign agrees in {nsign}/{len(xs)} folds (E5 + E6)")
     ax.legend(fontsize=9, frameon=False, loc="lower right")
     save(fig, "fig05_precision_recall_bias")
 
@@ -294,7 +304,7 @@ def fig08_rescue() -> None:
     e13 = {crop_of(r): metrics(r) for r in e13_runs()}
     crops = sorted(e13, key=lambda c: e4[c]["r2"])
     y = np.arange(len(crops))
-    fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.6), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.9), sharey=True)
     for ax, key, lab in [(axes[0], "r2", "severity R²"), (axes[1], "foreground_dice", "foreground Dice")]:
         for i, c in enumerate(crops):
             a, b = e4[c][key], e13[c][key]
@@ -307,9 +317,10 @@ def fig08_rescue() -> None:
     axes[0].set_yticks(y); axes[0].set_yticklabels(crops)
     axes[0].set_title("Severity ranking: every negative fold crosses zero")
     axes[1].set_title("Detection: improved in every crop")
-    axes[0].scatter([], [], color=BLUE, s=58, label="E4 (DeepLabV3+/R50)")
-    axes[0].scatter([], [], color=ORANGE, s=58, label="E13 (ConvNeXt-B)")
-    axes[0].legend(fontsize=9, frameon=False, loc="lower right")
+    handles = [Line2D([], [], marker="o", ls="", color=BLUE, label="E5 (DeepLabV3+/R50)"),
+               Line2D([], [], marker="o", ls="", color=ORANGE, label="E6 (ConvNeXt-B)")]
+    fig.legend(handles=handles, loc="lower center", ncol=2, frameon=False,
+               bbox_to_anchor=(0.5, -0.03), fontsize=11)
     fig.suptitle("A stronger backbone rescues all four negative-R² folds (9 shared crops)", y=1.0)
     save(fig, "fig08_backbone_rescue")
 

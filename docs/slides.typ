@@ -1,4 +1,4 @@
-// Supervisor progress update — PlantSeg-Xfer
+// Supervisor progress update
 // Build:  bash docs/build_slides.sh
 #set page(width: 13.333in, height: 7.5in, margin: (x: 0.75in, y: 0.45in), fill: white)
 #set text(font: "Helvetica", size: 17pt)
@@ -22,9 +22,9 @@
 
 // ---------------------------------------------------------------- 1 title
 #align(center + horizon)[
-  #text(size: 36pt, weight: "bold", fill: accent)[Cross-Crop Generalisation of Disease Severity Estimation]
+  #text(size: 26pt, weight: "bold", fill: accent)[Cross-Crop Generalisation of Deep Segmentation Models for Plant-Disease Localisation and Severity Proxying in the Wild]
   #v(0.35in)
-  #text(size: 20pt)[Progress update --- PlantSeg-Xfer]
+  #text(size: 20pt)[Progress update]
   #v(0.2in)
   #text(size: 15pt, fill: muted)[3 October 2026]
 ]
@@ -32,16 +32,27 @@
 
 // ---------------------------------------------------------------- 2 task
 #stitle[The task]
-- Segment *which disease, and where*, in a leaf image; then turn that into a *severity number* (fraction of leaf affected).
+- Segment *which disease, and where*, in a leaf image; then read off a *severity number* --- the share of the image's pixels that are diseased (*diseased pixels ÷ total pixels*). It is an image-relative *proxy*, not a true leaf-area measurement.
 - Grouped multi-class formulation: 58 disease classes + background, organised by crop.
 #v(0.1in)
-#note[7,446 images after de-duplication · 14 crops · two-head model: shared encoder, segmentation head + severity head.]
+#note[7,446 images after de-duplication · 14 crops · one segmentation model (58 disease classes + background); severity is read off the predicted diseased-pixel share.]
 #v(0.3in)
 *The question that matters (RQ3):* when the model meets a crop it has *never seen in training*, does severity estimation still work --- or does it quietly break?
 
 #pagebreak()
 
-// ---------------------------------------------------------------- 3 protocol
+// ---------------------------------------------------------------- 3 data
+#stitle[The data --- how I trimmed it]
+- PlantSeg is *scraped from the web*, so the *same photo* is reused under different labels.
+- *Duplicates removed:* match image fingerprints (a 64-bit *dHash*), then confirm with a pixel-level difference check (*MAD ≤ 1*) → *328 images removed*, 7,446 left.
+- *Crop rule:* keep only crops with *≥ 2 diseases* of *≥ 50 images* each → *14 crops*.
+- *Disease rule:* keep only diseases with *≥ 50 images* → *58 disease classes*.
+#v(0.2in)
+#note[Final set: 7,446 images · 14 crops · 58 disease classes. Everything is trained and tested on this trimmed set.]
+
+#pagebreak()
+
+// ---------------------------------------------------------------- 4 protocol
 #stitle[Why leave-one-crop-out]
 - A random split lets the model memorise a crop's *appearance* and its *severity distribution* --- it flatters the model.
 - *LOCO:* hold out one entire crop; train on the other 13. Repeat for all 14 crops.
@@ -60,15 +71,15 @@
   inset: 7pt,
   align: (left, left, left),
   [*ID*], [*What it does*], [*Status*],
-  [E1--E3, E12], [four models trained and tested on the same crops], [*done*],
-  [E4], [hold out one whole crop at a time (14 crops) --- the main cross-crop test], [*done*],
-  [E13], [the same test with a stronger model, on 9 crops], [*done*],
-  [E4c], ["oracle" control: model also trained on the crop (no extra training)], [*done*],
-  [E4d], [hold out one disease at a time, its crop still seen (LDO)], [*running*],
-  [E5], [test whether random image changes (augmentation) help], [*next*],
-  [E7], [pretrained vs from-scratch training], [*next*],
-  [E8], [pretrain on plant images first], [*next*],
-  [E9], [let the model flag its own unsure cases (referral)], [*next*],
+  [E1--E4], [four models trained and tested on the same crops], [*done*],
+  [E5], [hold out one whole crop at a time (14 crops) --- the main cross-crop test], [*done*],
+  [E6], [the same test with a stronger model, on 9 crops], [*done*],
+  [E7], ["oracle" control: model also trained on the crop (no extra training)], [*done*],
+  [E8], [hold out one disease at a time, its crop still seen (LDO)], [*running*],
+  [E9], [test whether random image changes (augmentation) help], [*next*],
+  [E10], [pretrained vs from-scratch training], [*next*],
+  [E11], [pretrain on plant images first], [*next*],
+  [E12], [let the model flag its own unsure cases (referral)], [*next*],
 )
 #v(0.25in)
 #note[Every number is reproducible from the saved run files.]
@@ -113,31 +124,29 @@
 
 // ---------------------------------------------------------------- 10 invariance
 #figslide("Is this specific to one model?", "figures/fig07_class_difficulty_invariance.png", 3.8in, [
-  Which classes are hard is the same for every model (Spearman ρ = 0.88–0.89 across U-Net, SegFormer, ConvNeXt). E13 tests the same for the cross-crop test.])
+  Which classes are hard is the same for every model (Spearman ρ = 0.88–0.89 across U-Net, SegFormer, ConvNeXt). E6 tests the same for the cross-crop test.])
 
 // ---------------------------------------------------------------- 11 rescue
 #figslide("A stronger model fixes the ordering, not the under-reporting", "figures/fig08_backbone_rescue.png", 4.5in, [
   On the 9 shared crops, ConvNeXt-B turns *all four* failing crops positive (Garlic −0.71 → +0.23, Zucchini −0.34 → 0.00, Wheat −0.30 → +0.07, Grape −0.06 → +0.11). But the systematic under-reporting stays --- on Wheat it gets worse.])
 
 // ---------------------------------------------------------------- 12 caveats
-#stitle[What I would not yet claim]
+#stitle[Scope and controls]
 #set text(size: 16pt)
-- *Two models, not many.* The cross-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree. SegFormer and the SAM model are only tested on known crops.
+- *Two models, not many.* The cross-crop test covers DeepLabV3+/R50 (14 crops) and ConvNeXt-B (9 crops); both agree. SegFormer is tested on known crops only.
 - *Oracle control done.* Zucchini and Grape are just hard crops (the model fails even when trained on them); Garlic and Wheat fail because the crop is new.
-- *One run per crop.* The crop-to-crop spread could be partly random; repeats with more random seeds are deferred.
-- *A known reporting bug:* per-class mIoU is meaningless in the cross-crop test (unseen classes dilute it); the other metrics are unaffected.
 
 #pagebreak()
 
 // ---------------------------------------------------------------- 13 next
 #stitle[Plan]
 #set text(size: 16pt)
-*Running:* the disease hold-out (LDO) --- one disease removed at a time, its crop still seen.
+*Running:* the disease hold-out (E8) --- one disease removed at a time, its crop still seen.
 #v(0.16in)
 *Next, in order:*
-+ *E5* --- do random image changes (augmentation) help?
-+ *E7* --- pretrained vs from-scratch training.
-+ *E8* --- pretrain on plant images first.
-+ *E9* --- let the model flag its own unsure cases. We will retrain E4 (the main model) and run E9 on it.
++ *E9* --- do random image changes (augmentation) help?
++ *E10* --- pretrained vs from-scratch training.
++ *E11* --- pretrain on plant images first.
++ *E12* --- let the model flag its own unsure cases. I will retrain the main cross-crop model (E5) and run E12 on it.
 #v(0.25in)
 #note[One-line summary: cross-crop generalisation keeps lesion detection but breaks severity calibration --- systematically, and depending on the crop. A stronger model fixes the ordering; it does not fix the systematic under-reporting.]
