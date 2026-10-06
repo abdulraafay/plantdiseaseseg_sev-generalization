@@ -1,0 +1,19 @@
+{
+  "run_id": "E13a_emsam_std_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7472079736132374,
+  "best_iteration": 13000,
+  "device": "cuda",
+  "seconds": 5469.8,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 632,
+    "foreground_dice": 0.7334980034320577,
+    "miou": 0.27185840653391097,
+    "macc": 0.4664683316185654,
+    "mae": 0.10521210296244561,
+    "r2": 0.34672060073274646
+  }
+}
