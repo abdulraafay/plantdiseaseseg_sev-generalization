@@ -117,8 +117,13 @@ def test_cost_model_scales_linearly_with_iterations():
 
 def test_tiers_are_cumulative_and_ordered():
     doc = budget()["per_tier"]
+    # tiers are cumulative: each includes everything below it
     assert doc["core"]["runs"] < doc["recommended"]["runs"] < doc["full"]["runs"]
-    assert doc["core"]["t4_hours"] < doc["recommended"]["t4_hours"] < doc["full"]["t4_hours"]
+    # cost never decreases as the tier widens. It may *tie* between two tiers when
+    # the wider tier's contents are all deferred (pending) -- e.g. after the E8
+    # sweep is deferred behind the stratified pilot, "full" adds no runnable work
+    # beyond "recommended". Strict increase is not guaranteed by design.
+    assert doc["core"]["t4_hours"] <= doc["recommended"]["t4_hours"] <= doc["full"]["t4_hours"]
     assert doc["core"]["ready"] >= 40
 
 

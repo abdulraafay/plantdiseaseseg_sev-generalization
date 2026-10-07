@@ -114,6 +114,44 @@ LDO_EXTRA: list[str] = [
     "Tomato::tomato early blight",
 ]
 
+# LDO stratified pilot (pre-registered 2026-10-07). LDO_CORE/LDO_EXTRA above were
+# the original crop-matched selection (the 6 LOCO-subset crops x 2 diseases);
+# they are kept for the record but superseded by this rule.
+#
+# Rule: rank the 58 disease classes by training-set size (n_train), then take the
+# 7 lowest, the 7 closest to the median, and the 7 highest. Three bands make the
+# severity cost of an unseen disease readable as a *trend* against how much data
+# the disease had, instead of one number from an arbitrary subset. n_train is a
+# property of the dataset fixed before any model was trained, so it cannot leak
+# test information into the selection (unlike selecting on in-domain R2, which
+# shares images with the LDO test set).
+LDO_STRATIFIED: list[str] = [
+    # rarest 7  (n_train 34-39)
+    "Ginger::ginger sheath blight",
+    "Lettuce::lettuce downy mildew",
+    "Rice::rice blast",
+    "Zucchini::zucchini bacterial wilt",
+    "Peach::peach scab",
+    "Maple::maple tar spot",
+    "Zucchini::zucchini yellow mosaic virus",
+    # median 7  (n_train 55-63; median is 59)
+    "Cabbage::cabbage black rot",
+    "Grape::grape black rot",
+    "Garlic::garlic leaf blight",
+    "Soybean::soybean mosaic",
+    "Tomato::tomato septoria leaf spot",
+    "Wheat::wheat stem rust",
+    "Peach::peach brown rot",
+    # highest 7 (n_train 104-224)
+    "Cucumber::cucumber powdery mildew",
+    "Apple::apple scab",
+    "Wheat::wheat powdery mildew",
+    "Grape::grape downy mildew",
+    "Wheat::wheat head scab",
+    "Wheat::wheat stripe rust",
+    "Citrus::citrus canker",
+]
+
 # the key A0-vs-A2 comparison is repeated over 3 seeds on these folds
 SEED_FOLDS: list[str] = ["Apple", "Tomato"]
 SEEDS: list[int] = [0, 1, 2]
@@ -397,16 +435,19 @@ def plan() -> list[RunSpec]:
         note="EMSAM capacity variant: multi-scale decoder + wider MAA adapters")
 
     # ---- E8: leave-disease-out, the unconfounded disease-shift test ------
-    for fold in LDO_CORE:
+    # Selected set: the stratified pilot (LDO_STRATIFIED). The remaining folds
+    # stay in the plan but are marked pending, so the sweep can be extended once
+    # the trend has been reviewed. Folds already trained remain complete --
+    # run_matrix.sh skips by runs/<id>/status.json, not by this flag.
+    for fold in LDO_STRATIFIED:
         add("E8", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
-            note="disease held out, crop still trained on")
-    for fold in LDO_EXTRA:
-        add("E8", "recommended", "dlv3", "leave_disease_out", fold, "A2", "T1",
-            note="disease held out, crop still trained on")
-    already = set(LDO_CORE) | set(LDO_EXTRA)
-    for fold in [f for f in ldo_folds() if f not in already]:
+            note="stratified LDO pilot (training-size band)")
+    for fold in [f for f in ldo_folds() if f not in set(LDO_STRATIFIED)]:
         add("E8", "full", "dlv3", "leave_disease_out", fold, "A2", "T1",
-            note="the complete leave-disease-out sweep")
+            status="pending",
+            reason="deferred 2026-10-07: outside the stratified pilot; extend "
+                   "after the trend is reviewed",
+            note="remaining leave-disease-out folds")
 
     return runs
 

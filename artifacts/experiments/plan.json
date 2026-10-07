@@ -2503,40 +2503,148 @@
       "note": "EMSAM capacity variant: multi-scale decoder + wider MAA adapters"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Ginger_ginger_sheath_blight_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Apple::apple black rot",
+      "fold": "Ginger::ginger sheath blight",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Ginger_ginger_sheath_blight_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Corn_corn_rust_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Corn::corn rust",
+      "fold": "Lettuce::lettuce downy mildew",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_rust_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Rice::rice blast",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Zucchini::zucchini bacterial wilt",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Peach_peach_scab_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Peach::peach scab",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Peach_peach_scab_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Maple_maple_tar_spot_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Maple::maple tar spot",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Maple_maple_tar_spot_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Zucchini::zucchini yellow mosaic virus",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Cabbage::cabbage black rot",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Grape_grape_black_rot_A2_T1_s0",
@@ -2554,66 +2662,120 @@
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Grape_grape_black_rot_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Garlic_garlic_leaf_blight_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Potato::potato late blight",
+      "fold": "Garlic::garlic leaf blight",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Garlic_garlic_leaf_blight_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_rust_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Soybean::soybean rust",
+      "fold": "Soybean::soybean mosaic",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_rust_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_late_blight_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0",
       "exp": "E8",
       "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Tomato::tomato late blight",
+      "fold": "Tomato::tomato septoria leaf spot",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_late_blight_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Wheat::wheat stem rust",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Peach_peach_brown_rot_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Peach::peach brown rot",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Peach_peach_brown_rot_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0",
+      "exp": "E8",
+      "tier": "core",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Cucumber::cucumber powdery mildew",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "ready",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0.yaml",
+      "reason": "",
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Apple_apple_scab_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
@@ -2626,97 +2788,115 @@
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Apple_apple_scab_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Corn::corn gray leaf spot",
+      "fold": "Wheat::wheat powdery mildew",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Grape::grape leaf spot",
+      "fold": "Grape::grape downy mildew",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Potato_potato_early_blight_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Potato::potato early blight",
+      "fold": "Wheat::wheat head scab",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Potato_potato_early_blight_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Soybean::soybean frog eye leaf spot",
+      "fold": "Wheat::wheat stripe rust",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_early_blight_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0",
       "exp": "E8",
-      "tier": "recommended",
+      "tier": "core",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Tomato::tomato early blight",
+      "fold": "Citrus::citrus canker",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
       "status": "ready",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_early_blight_A2_T1_s0.yaml",
+      "config": "configs/generated/E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0.yaml",
       "reason": "",
-      "note": "disease held out, crop still trained on"
+      "note": "stratified LDO pilot (training-size band)"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Apple::apple black rot",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Apple_apple_mosaic_virus_A2_T1_s0",
@@ -2730,11 +2910,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Apple_apple_mosaic_virus_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Apple_apple_rust_A2_T1_s0",
@@ -2748,11 +2928,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Apple_apple_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Banana_banana_black_leaf_streak_A2_T1_s0",
@@ -2766,11 +2946,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Banana_banana_black_leaf_streak_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0",
@@ -2784,11 +2964,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Bean_bean_rust_A2_T1_s0",
@@ -2802,11 +2982,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Bean_bean_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Bell_pepper_bell_pepper_blossom_end_rot_A2_T1_s0",
@@ -2820,29 +3000,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Bell_pepper_bell_pepper_blossom_end_rot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Cabbage::cabbage black rot",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Cherry_cherry_leaf_spot_A2_T1_s0",
@@ -2856,29 +3018,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Cherry_cherry_leaf_spot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Citrus::citrus canker",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Citrus_citrus_greening_disease_A2_T1_s0",
@@ -2892,11 +3036,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Citrus_citrus_greening_disease_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Coffee_coffee_berry_blotch_A2_T1_s0",
@@ -2910,11 +3054,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Coffee_coffee_berry_blotch_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Coffee_coffee_leaf_rust_A2_T1_s0",
@@ -2928,11 +3072,29 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Coffee_coffee_leaf_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Corn::corn gray leaf spot",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0",
@@ -2946,11 +3108,29 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Corn_corn_rust_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Corn::corn rust",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_rust_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Corn_corn_smut_A2_T1_s0",
@@ -2964,11 +3144,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Corn_corn_smut_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_angular_leaf_spot_A2_T1_s0",
@@ -2982,11 +3162,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Cucumber_cucumber_angular_leaf_spot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_bacterial_wilt_A2_T1_s0",
@@ -3000,47 +3180,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Cucumber_cucumber_bacterial_wilt_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Cucumber::cucumber powdery mildew",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Garlic_garlic_leaf_blight_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Garlic::garlic leaf blight",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Garlic_garlic_leaf_blight_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Garlic_garlic_rust_A2_T1_s0",
@@ -3054,101 +3198,29 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Garlic_garlic_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Ginger_ginger_sheath_blight_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0",
       "exp": "E8",
       "tier": "full",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Ginger::ginger sheath blight",
+      "fold": "Grape::grape leaf spot",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Ginger_ginger_sheath_blight_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Grape::grape downy mildew",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Lettuce::lettuce downy mildew",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Maple_maple_tar_spot_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Maple::maple tar spot",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Maple_maple_tar_spot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Peach_peach_brown_rot_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Peach::peach brown rot",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Peach_peach_brown_rot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "config": "configs/generated/E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Peach_peach_leaf_curl_A2_T1_s0",
@@ -3162,47 +3234,47 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Peach_peach_leaf_curl_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Peach_peach_scab_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Potato_potato_early_blight_A2_T1_s0",
       "exp": "E8",
       "tier": "full",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Peach::peach scab",
+      "fold": "Potato::potato early blight",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Peach_peach_scab_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "config": "configs/generated/E8_dlv3r50_ldo-Potato_potato_early_blight_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0",
       "exp": "E8",
       "tier": "full",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Rice::rice blast",
+      "fold": "Potato::potato late blight",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "config": "configs/generated/E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Soybean_soybean_bacterial_blight_A2_T1_s0",
@@ -3216,11 +3288,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_bacterial_blight_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Soybean_soybean_downy_mildew_A2_T1_s0",
@@ -3234,29 +3306,47 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_downy_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
-      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0",
+      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0",
       "exp": "E8",
       "tier": "full",
       "arch": "deeplabv3plus",
       "encoder": "resnet50",
       "split_name": "leave_disease_out",
-      "fold": "Soybean::soybean mosaic",
+      "fold": "Soybean::soybean frog eye leaf spot",
       "aug": "A2",
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Soybean_soybean_rust_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Soybean::soybean rust",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Soybean_soybean_rust_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Squash_squash_powdery_mildew_A2_T1_s0",
@@ -3270,11 +3360,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Squash_squash_powdery_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Tomato_tomato_bacterial_leaf_spot_A2_T1_s0",
@@ -3288,11 +3378,47 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_bacterial_leaf_spot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_early_blight_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Tomato::tomato early blight",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_early_blight_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
+    },
+    {
+      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_late_blight_A2_T1_s0",
+      "exp": "E8",
+      "tier": "full",
+      "arch": "deeplabv3plus",
+      "encoder": "resnet50",
+      "split_name": "leave_disease_out",
+      "fold": "Tomato::tomato late blight",
+      "aug": "A2",
+      "transfer": "T1",
+      "seed": 0,
+      "max_iters": 20000,
+      "status": "pending",
+      "t4_hours": 4.4,
+      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_late_blight_A2_T1_s0.yaml",
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Tomato_tomato_leaf_mold_A2_T1_s0",
@@ -3306,29 +3432,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_leaf_mold_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Tomato::tomato septoria leaf spot",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Tomato_tomato_yellow_leaf_curl_virus_A2_T1_s0",
@@ -3342,11 +3450,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Tomato_tomato_yellow_leaf_curl_virus_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Wheat_wheat_bacterial_leaf_streak_black_chaff_A2_T1_s0",
@@ -3360,29 +3468,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_bacterial_leaf_streak_black_chaff_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Wheat::wheat head scab",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Wheat_wheat_leaf_rust_A2_T1_s0",
@@ -3396,11 +3486,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_leaf_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Wheat_wheat_loose_smut_A2_T1_s0",
@@ -3414,29 +3504,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_loose_smut_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Wheat::wheat powdery mildew",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Wheat_wheat_septoria_blotch_A2_T1_s0",
@@ -3450,65 +3522,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_septoria_blotch_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Wheat::wheat stem rust",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Wheat::wheat stripe rust",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Zucchini::zucchini bacterial wilt",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     },
     {
       "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_powdery_mildew_A2_T1_s0",
@@ -3522,29 +3540,11 @@
       "transfer": "T1",
       "seed": 0,
       "max_iters": 20000,
-      "status": "ready",
+      "status": "pending",
       "t4_hours": 4.4,
       "config": "configs/generated/E8_dlv3r50_ldo-Zucchini_zucchini_powdery_mildew_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
-    },
-    {
-      "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0",
-      "exp": "E8",
-      "tier": "full",
-      "arch": "deeplabv3plus",
-      "encoder": "resnet50",
-      "split_name": "leave_disease_out",
-      "fold": "Zucchini::zucchini yellow mosaic virus",
-      "aug": "A2",
-      "transfer": "T1",
-      "seed": 0,
-      "max_iters": 20000,
-      "status": "ready",
-      "t4_hours": 4.4,
-      "config": "configs/generated/E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0.yaml",
-      "reason": "",
-      "note": "the complete leave-disease-out sweep"
+      "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed",
+      "note": "remaining leave-disease-out folds"
     }
   ],
   "budget": {
@@ -3555,28 +3555,28 @@
     },
     "per_tier": {
       "core": {
-        "runs": 52,
-        "ready": 40,
+        "runs": 67,
+        "ready": 55,
         "pending": 12,
-        "t4_hours": 257.6,
-        "h100_hours": 32.2,
-        "usd": 89.84
+        "t4_hours": 323.6,
+        "h100_hours": 40.4,
+        "usd": 112.86
       },
       "recommended": {
-        "runs": 88,
-        "ready": 62,
+        "runs": 97,
+        "ready": 71,
         "pending": 26,
-        "t4_hours": 363.6,
-        "h100_hours": 45.4,
-        "usd": 126.81
+        "t4_hours": 403.2,
+        "h100_hours": 50.4,
+        "usd": 140.62
       },
       "full": {
         "runs": 197,
-        "ready": 108,
-        "pending": 89,
-        "t4_hours": 566.0,
-        "h100_hours": 70.7,
-        "usd": 197.39
+        "ready": 71,
+        "pending": 126,
+        "t4_hours": 403.2,
+        "h100_hours": 50.4,
+        "usd": 140.62
       }
     },
     "pending": [
@@ -4024,6 +4024,191 @@
         "run_id": "E13c_emsam2_std_A2_T1_s0",
         "exp": "E13c",
         "reason": "parked 2026-10-06: EMSAM/SAM arm is out of the supervisor-aligned critical path; take/drop decision deferred (nothing removed)"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Apple_apple_mosaic_virus_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Apple_apple_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Banana_banana_black_leaf_streak_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Bean_bean_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Bell_pepper_bell_pepper_blossom_end_rot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Cherry_cherry_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Citrus_citrus_greening_disease_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Coffee_coffee_berry_blotch_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Coffee_coffee_leaf_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Corn_corn_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Corn_corn_smut_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_angular_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_bacterial_wilt_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Garlic_garlic_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Peach_peach_leaf_curl_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Potato_potato_early_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Potato_potato_late_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Soybean_soybean_bacterial_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Soybean_soybean_downy_mildew_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Soybean_soybean_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Squash_squash_powdery_mildew_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Tomato_tomato_bacterial_leaf_spot_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Tomato_tomato_early_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Tomato_tomato_late_blight_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Tomato_tomato_leaf_mold_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Tomato_tomato_yellow_leaf_curl_virus_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Wheat_wheat_bacterial_leaf_streak_black_chaff_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Wheat_wheat_leaf_rust_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Wheat_wheat_loose_smut_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Wheat_wheat_septoria_blotch_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
+      },
+      {
+        "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_powdery_mildew_A2_T1_s0",
+        "exp": "E8",
+        "reason": "deferred 2026-10-07: outside the stratified pilot; extend after the trend is reviewed"
       }
     ]
   }
