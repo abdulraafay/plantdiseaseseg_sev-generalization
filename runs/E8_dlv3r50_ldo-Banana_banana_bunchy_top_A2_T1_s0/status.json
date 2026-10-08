@@ -1,10 +1,19 @@
 {
   "run_id": "E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0",
-  "state": "running",
-  "iteration": 18000,
+  "state": "done",
+  "iteration": 20000,
   "max_iters": 20000,
-  "best_score": 0.7664908428497695,
-  "best_iteration": 18000,
+  "best_score": 0.7739615920074759,
+  "best_iteration": 19000,
   "device": "cuda",
-  "seconds": 0.0
+  "seconds": 305.2,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 625,
+    "foreground_dice": 0.7714424940602358,
+    "miou": 0.41467250365599684,
+    "macc": 0.6031961969418265,
+    "mae": 0.0724517333984375,
+    "r2": 0.6549425417695137
+  }
 }

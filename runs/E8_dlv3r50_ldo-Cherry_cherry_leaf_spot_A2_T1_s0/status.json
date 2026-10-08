@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cherry_cherry_leaf_spot_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7646874315691272,
+  "best_iteration": 15000,
+  "device": "cuda",
+  "seconds": 2671.4,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 624,
+    "foreground_dice": 0.7622596200470223,
+    "miou": 0.39528834781701105,
+    "macc": 0.5639262477441277,
+    "mae": 0.07288455963134766,
+    "r2": 0.6402688006424384
+  }
+}

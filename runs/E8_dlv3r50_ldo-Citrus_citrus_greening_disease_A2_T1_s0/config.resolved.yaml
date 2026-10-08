@@ -1,0 +1,57 @@
+run:
+  id: E8_dlv3r50_ldo-Citrus_citrus_greening_disease_A2_T1_s0
+  seed: 0
+  tags:
+  - E8
+  - full
+  - A2
+  - T1
+  - leave_disease_out
+  out_dir: runs
+  device: auto
+data:
+  root: null
+  manifest: artifacts/manifest.csv
+  class_map: artifacts/class_map.json
+  split:
+    name: leave_disease_out
+    fold: Citrus::citrus greening disease
+  image_size:
+  - 512
+  - 512
+  num_workers: 32
+  sampler: shuffle
+model:
+  arch: deeplabv3plus
+  encoder: resnet50
+  encoder_weights: imagenet
+  classes: auto
+loss:
+  name: ce_dice
+  class_weights: auto
+  ignore_index: 255
+  dice_weight: 0.5
+  class_weight_max_ratio: 15.0
+optim:
+  name: adamw
+  lr: 6.0e-05
+  weight_decay: 0.01
+  max_iters: 20000
+  batch_size: 8
+  grad_clip: 1.0
+  amp: true
+  adapter_lr_mult: 1.0
+  eval_every: 1000
+  log_every: 50
+  checkpoint_every: 2000
+  sched:
+    type: poly
+    power: 0.9
+    warmup_iters: 1500
+aug:
+  rung: A2
+eval:
+  bootstrap_n: 1000
+  selection: training_domain_val
+  selection_metric: foreground_dice
+  max_val_batches: null
