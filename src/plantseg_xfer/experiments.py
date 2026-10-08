@@ -435,19 +435,17 @@ def plan() -> list[RunSpec]:
         note="EMSAM capacity variant: multi-scale decoder + wider MAA adapters")
 
     # ---- E8: leave-disease-out, the unconfounded disease-shift test ------
-    # Selected set: the stratified pilot (LDO_STRATIFIED). The remaining folds
-    # stay in the plan but are marked pending, so the sweep can be extended once
-    # the trend has been reviewed. Folds already trained remain complete --
-    # run_matrix.sh skips by runs/<id>/status.json, not by this flag.
+    # Full sweep over all 58 disease classes. The first 21 are the stratified
+    # pilot (LDO_STRATIFIED). The pilot's trend was reviewed on 2026-10-08 and the
+    # decision was to complete the sweep: a stratified sample can support a range
+    # claim but not an unbiased average, and the headline comparison against
+    # crop-shift needs the average.
     for fold in LDO_STRATIFIED:
         add("E8", "core", "dlv3", "leave_disease_out", fold, "A2", "T1",
             note="stratified LDO pilot (training-size band)")
     for fold in [f for f in ldo_folds() if f not in set(LDO_STRATIFIED)]:
         add("E8", "full", "dlv3", "leave_disease_out", fold, "A2", "T1",
-            status="pending",
-            reason="deferred 2026-10-07: outside the stratified pilot; extend "
-                   "after the trend is reviewed",
-            note="remaining leave-disease-out folds")
+            note="remainder of the full leave-disease-out sweep")
 
     return runs
 
