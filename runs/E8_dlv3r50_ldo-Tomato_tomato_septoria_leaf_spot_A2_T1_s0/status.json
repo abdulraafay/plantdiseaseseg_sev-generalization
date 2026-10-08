@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7690334331945538,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2678.8,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 620,
+    "foreground_dice": 0.7690334331945538,
+    "miou": 0.42587157674897747,
+    "macc": 0.6015320195959258,
+    "mae": 0.06994216672835811,
+    "r2": 0.6623975556026639
+  }
+}

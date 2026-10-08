@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7722623042329468,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 3946.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 626,
+    "foreground_dice": 0.7697373365319221,
+    "miou": 0.4318186676516997,
+    "macc": 0.6195171844427756,
+    "mae": 0.07099473362151808,
+    "r2": 0.6606344288599328
+  }
+}

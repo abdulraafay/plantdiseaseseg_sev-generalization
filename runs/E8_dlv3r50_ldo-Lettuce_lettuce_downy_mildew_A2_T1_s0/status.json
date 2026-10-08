@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7676254082562447,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2723.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 627,
+    "foreground_dice": 0.7659499898290468,
+    "miou": 0.41944911042864097,
+    "macc": 0.598474629118331,
+    "mae": 0.07165175685852149,
+    "r2": 0.6312202207516886
+  }
+}

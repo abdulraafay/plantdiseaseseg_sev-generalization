@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7676599246311443,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2662.3,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 621,
+    "foreground_dice": 0.7643995574256462,
+    "miou": 0.42024693607997626,
+    "macc": 0.6253557412978676,
+    "mae": 0.07830933403469706,
+    "r2": 0.6287701937486923
+  }
+}

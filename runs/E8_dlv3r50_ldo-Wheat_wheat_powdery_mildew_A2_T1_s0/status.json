@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7663536738380842,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2676.2,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 608,
+    "foreground_dice": 0.7647741322174622,
+    "miou": 0.4305853911667265,
+    "macc": 0.6100972971942658,
+    "mae": 0.06874299049377441,
+    "r2": 0.6484857515481623
+  }
+}

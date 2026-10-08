@@ -1,0 +1,1638 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Soybean::soybean mosaic"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 88,
+    "num_classes": 59,
+    "miou": 0.40824055928779923,
+    "mdice": 0.44948505669899047,
+    "macc": 0.47932172282468904,
+    "aacc": 0.6260578415610574,
+    "n_classes_present": 2,
+    "foreground_iou": 0.6236909728553759,
+    "foreground_dice": 0.7682385174052806,
+    "foreground_precision": 0.8962138369557177,
+    "foreground_recall": 0.6722449510495486,
+    "mae": 0.10460077632557262,
+    "r2": 0.2261667544364082,
+    "bias": -0.08670065619728783,
+    "per_class": {
+      "iou": [
+        0.8164811185755985,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.8989701133979809,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9586434456493781,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        15065375,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8003297,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Soybean",
+          "n": 88,
+          "mae": 0.104601,
+          "mae_norm": 0.301501,
+          "mean_gt": 0.346934,
+          "mean_pred": 0.260233,
+          "bias": -0.086701
+        }
+      ],
+      "disease": [
+        {
+          "name": "soybean mosaic",
+          "n": 88,
+          "mae": 0.104601,
+          "mae_norm": 0.301501,
+          "mean_gt": 0.346934,
+          "mean_pred": 0.260233,
+          "bias": -0.086701
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.7665428784815347,
+      "lo": 0.7249460667404674,
+      "hi": 0.8070575627852811,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.40809773092427126,
+      "lo": 0.3924788271105365,
+      "hi": 0.42221007712837283,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.10472170504656705,
+      "lo": 0.08206168088045987,
+      "hi": 0.13035594008185644,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 0,
+      "n_eval": 88,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 8003297
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "soybean_mosaic_Baidu_0059.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.419277,
+      "pred_sev": 0.565533
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0089.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.044853,
+      "pred_sev": 0.107899
+    },
+    {
+      "name": "soybean_mosaic_Bing_0000.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.32716,
+      "pred_sev": 0.279335
+    },
+    {
+      "name": "soybean_mosaic_Bing_0010.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.224316,
+      "pred_sev": 0.070011
+    },
+    {
+      "name": "soybean_mosaic_Bing_0013.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.273388,
+      "pred_sev": 0.087452
+    },
+    {
+      "name": "soybean_mosaic_Bing_0018.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.226814,
+      "pred_sev": 0.188847
+    },
+    {
+      "name": "soybean_mosaic_Bing_0036.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.120461,
+      "pred_sev": 0.086575
+    },
+    {
+      "name": "soybean_mosaic_Bing_0062.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.486732,
+      "pred_sev": 0.431019
+    },
+    {
+      "name": "soybean_mosaic_Bing_0076.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.561123,
+      "pred_sev": 0.479485
+    },
+    {
+      "name": "soybean_mosaic_Bing_0105.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.491436,
+      "pred_sev": 0.348824
+    },
+    {
+      "name": "soybean_mosaic_Bing_0108.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.643417,
+      "pred_sev": 0.652931
+    },
+    {
+      "name": "soybean_mosaic_Bing_0112.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.321404,
+      "pred_sev": 0.198086
+    },
+    {
+      "name": "soybean_mosaic_Bing_0118.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.031139,
+      "pred_sev": 0.028305
+    },
+    {
+      "name": "soybean_mosaic_Bing_0124.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.772434,
+      "pred_sev": 0.745522
+    },
+    {
+      "name": "soybean_mosaic_Bing_0231.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.120296,
+      "pred_sev": 0.090832
+    },
+    {
+      "name": "soybean_mosaic_Google_0010.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.111607,
+      "pred_sev": 0.117268
+    },
+    {
+      "name": "soybean_mosaic_Google_0372.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.280632,
+      "pred_sev": 0.257847
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0002.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.236683,
+      "pred_sev": 0.084095
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0005.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.437092,
+      "pred_sev": 0.257717
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0006.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.35173,
+      "pred_sev": 0.249393
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0019.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.222797,
+      "pred_sev": 0.453728
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0026.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.343178,
+      "pred_sev": 0.257957
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0031.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.247952,
+      "pred_sev": 0.024963
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0035.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.483925,
+      "pred_sev": 0.513844
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0037.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.482685,
+      "pred_sev": 0.294369
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0038.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.399387,
+      "pred_sev": 0.279507
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0067.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.514744,
+      "pred_sev": 0.48888
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0074.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.411629,
+      "pred_sev": 0.253654
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0090.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.112587,
+      "pred_sev": 0.130871
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0098.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.205585,
+      "pred_sev": 0.091198
+    },
+    {
+      "name": "soybean_mosaic_Bing_0001.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.419567,
+      "pred_sev": 0.426643
+    },
+    {
+      "name": "soybean_mosaic_Bing_0014.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.1759,
+      "pred_sev": 0.159897
+    },
+    {
+      "name": "soybean_mosaic_Bing_0015.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.280781,
+      "pred_sev": 0.260902
+    },
+    {
+      "name": "soybean_mosaic_Bing_0017.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.348801,
+      "pred_sev": 0.338314
+    },
+    {
+      "name": "soybean_mosaic_Bing_0026.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.116032,
+      "pred_sev": 0.104286
+    },
+    {
+      "name": "soybean_mosaic_Bing_0027.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.602932,
+      "pred_sev": 0.035507
+    },
+    {
+      "name": "soybean_mosaic_Bing_0028.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.530907,
+      "pred_sev": 0.183949
+    },
+    {
+      "name": "soybean_mosaic_Bing_0040.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.278152,
+      "pred_sev": 0.184357
+    },
+    {
+      "name": "soybean_mosaic_Bing_0041.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.95293,
+      "pred_sev": 0.394943
+    },
+    {
+      "name": "soybean_mosaic_Bing_0042.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.194122,
+      "pred_sev": 0.149826
+    },
+    {
+      "name": "soybean_mosaic_Bing_0044.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.280682,
+      "pred_sev": 0.256889
+    },
+    {
+      "name": "soybean_mosaic_Bing_0047.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.352757,
+      "pred_sev": 0.170609
+    },
+    {
+      "name": "soybean_mosaic_Bing_0050.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.531021,
+      "pred_sev": 0.346298
+    },
+    {
+      "name": "soybean_mosaic_Bing_0059.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.42757,
+      "pred_sev": 0.419132
+    },
+    {
+      "name": "soybean_mosaic_Bing_0078.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.477215,
+      "pred_sev": 0.075668
+    },
+    {
+      "name": "soybean_mosaic_Bing_0080.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.458656,
+      "pred_sev": 0.445942
+    },
+    {
+      "name": "soybean_mosaic_Bing_0102.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.261501,
+      "pred_sev": 0.276192
+    },
+    {
+      "name": "soybean_mosaic_Bing_0106.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.122913,
+      "pred_sev": 0.120754
+    },
+    {
+      "name": "soybean_mosaic_Bing_0113.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.151989,
+      "pred_sev": 0.191368
+    },
+    {
+      "name": "soybean_mosaic_Bing_0140.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.321266,
+      "pred_sev": 0.202564
+    },
+    {
+      "name": "soybean_mosaic_Bing_0142.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.379524,
+      "pred_sev": 0.094193
+    },
+    {
+      "name": "soybean_mosaic_Bing_0144.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.243664,
+      "pred_sev": 0.127243
+    },
+    {
+      "name": "soybean_mosaic_Bing_0145.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.406216,
+      "pred_sev": 0.332745
+    },
+    {
+      "name": "soybean_mosaic_Bing_0146.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.583862,
+      "pred_sev": 0.416069
+    },
+    {
+      "name": "soybean_mosaic_Bing_0153.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.536304,
+      "pred_sev": 0.532898
+    },
+    {
+      "name": "soybean_mosaic_Bing_0155.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.344433,
+      "pred_sev": 0.222431
+    },
+    {
+      "name": "soybean_mosaic_Bing_0156.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.308277,
+      "pred_sev": 0.187851
+    },
+    {
+      "name": "soybean_mosaic_Bing_0158.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.670509,
+      "pred_sev": 0.634266
+    },
+    {
+      "name": "soybean_mosaic_Bing_0182.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.356087,
+      "pred_sev": 0.075825
+    },
+    {
+      "name": "soybean_mosaic_Bing_0195.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.615711,
+      "pred_sev": 0.672028
+    },
+    {
+      "name": "soybean_mosaic_Bing_0196.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.405495,
+      "pred_sev": 0.232742
+    },
+    {
+      "name": "soybean_mosaic_Bing_0212.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.19709,
+      "pred_sev": 0.266621
+    },
+    {
+      "name": "soybean_mosaic_Bing_0219.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.262512,
+      "pred_sev": 0.274334
+    },
+    {
+      "name": "soybean_mosaic_Bing_0253.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.48317,
+      "pred_sev": 0.221111
+    },
+    {
+      "name": "soybean_mosaic_Bing_0255.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.304764,
+      "pred_sev": 0.250381
+    },
+    {
+      "name": "soybean_mosaic_Google_0002.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.387081,
+      "pred_sev": 0.356895
+    },
+    {
+      "name": "soybean_mosaic_Google_0025.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.659401,
+      "pred_sev": 0.662991
+    },
+    {
+      "name": "soybean_mosaic_Google_0053.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.118763,
+      "pred_sev": 0.064995
+    },
+    {
+      "name": "soybean_mosaic_Google_0058.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.110641,
+      "pred_sev": 0.035553
+    },
+    {
+      "name": "soybean_mosaic_Google_0090.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.502861,
+      "pred_sev": 0.43774
+    },
+    {
+      "name": "soybean_mosaic_Google_0147.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.1423,
+      "pred_sev": 0.014183
+    },
+    {
+      "name": "soybean_mosaic_Google_0162.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.21241,
+      "pred_sev": 0.215473
+    },
+    {
+      "name": "soybean_mosaic_Google_0188.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.451828,
+      "pred_sev": 0.353123
+    },
+    {
+      "name": "soybean_mosaic_Google_0200.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.134727,
+      "pred_sev": 0.094898
+    },
+    {
+      "name": "soybean_mosaic_Google_0246.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.330601,
+      "pred_sev": 0.241268
+    },
+    {
+      "name": "soybean_mosaic_Google_0276.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.533363,
+      "pred_sev": 0.414665
+    },
+    {
+      "name": "soybean_mosaic_Google_0320.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.624393,
+      "pred_sev": 0.135132
+    },
+    {
+      "name": "soybean_mosaic_Google_0369.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.505741,
+      "pred_sev": 0.275833
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0046.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.132183,
+      "pred_sev": 0.020561
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0077.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.301811,
+      "pred_sev": 0.298878
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0149.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.194649,
+      "pred_sev": 0.075302
+    },
+    {
+      "name": "soybean_mosaic_Baidu_0164.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.273914,
+      "pred_sev": 0.352444
+    },
+    {
+      "name": "soybean_mosaic_Bing_0082.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.36932,
+      "pred_sev": 0.365459
+    },
+    {
+      "name": "soybean_mosaic_Bing_0143.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.220268,
+      "pred_sev": 0.207123
+    },
+    {
+      "name": "soybean_mosaic_Bing_0217.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.31765,
+      "pred_sev": 0.22089
+    },
+    {
+      "name": "soybean_mosaic_Bing_0226.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.541103,
+      "pred_sev": 0.489845
+    },
+    {
+      "name": "soybean_mosaic_Google_0071.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.125122,
+      "pred_sev": 0.122185
+    },
+    {
+      "name": "soybean_mosaic_Google_0350.jpg",
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "gt_sev": 0.050247,
+      "pred_sev": 0.044338
+    }
+  ]
+}

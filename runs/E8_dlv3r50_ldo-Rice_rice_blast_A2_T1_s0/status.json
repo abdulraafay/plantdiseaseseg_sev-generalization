@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7708980364712669,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2685.9,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 629,
+    "foreground_dice": 0.7686211511970406,
+    "miou": 0.4233721491875233,
+    "macc": 0.6006779323944771,
+    "mae": 0.07203111512103785,
+    "r2": 0.6699907759629337
+  }
+}

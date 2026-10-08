@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7667263497309862,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2695.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 610,
+    "foreground_dice": 0.7667263497309862,
+    "miou": 0.411393172806706,
+    "macc": 0.5928790179611158,
+    "mae": 0.07428964083311988,
+    "r2": 0.6419304454478987
+  }
+}

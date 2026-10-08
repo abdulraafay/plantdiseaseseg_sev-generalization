@@ -1,0 +1,1708 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Apple_apple_rust_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Apple::apple rust"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 17000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 98,
+    "num_classes": 59,
+    "miou": 0.4572045925222653,
+    "mdice": 0.47764563197248805,
+    "macc": 0.48530566725940205,
+    "aacc": 0.8446525262326611,
+    "n_classes_present": 2,
+    "foreground_iou": 0.49106716439975595,
+    "foreground_dice": 0.6586787988151291,
+    "foreground_precision": 0.7489239790172562,
+    "foreground_recall": 0.587843751743467,
+    "mae": 0.06461509393185985,
+    "r2": 0.4638750451805861,
+    "bias": -0.027911789563237404,
+    "per_class": {
+      "iou": [
+        0.9144091850445306,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN
+      ],
+      "dice": [
+        0.9552912639449761,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN
+      ],
+      "recall": [
+        0.9706113345188041,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        22356238,
+        0,
+        0,
+        3333874,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Apple",
+          "n": 98,
+          "mae": 0.064615,
+          "mae_norm": 0.49791,
+          "mean_gt": 0.129773,
+          "mean_pred": 0.101861,
+          "bias": -0.027912
+        }
+      ],
+      "disease": [
+        {
+          "name": "apple rust",
+          "n": 98,
+          "mae": 0.064615,
+          "mae_norm": 0.49791,
+          "mean_gt": 0.129773,
+          "mean_pred": 0.101861,
+          "bias": -0.027912
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6560652258047365,
+      "lo": 0.5748316199104415,
+      "hi": 0.7232320414188372,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.4570820916214017,
+      "lo": 0.44453128432489675,
+      "hi": 0.4671015120073544,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.0648693287129305,
+      "lo": 0.047631638390677314,
+      "hi": 0.08518536236821389,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 0,
+      "n_eval": 98,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 3333874
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "apple_rust_147.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.012009,
+      "pred_sev": 0.011181
+    },
+    {
+      "name": "apple_rust_152.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.106503,
+      "pred_sev": 0.012245
+    },
+    {
+      "name": "apple_rust_177.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.031815,
+      "pred_sev": 0.073032
+    },
+    {
+      "name": "apple_rust_2.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.281441,
+      "pred_sev": 0.055798
+    },
+    {
+      "name": "apple_rust_33.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.089417,
+      "pred_sev": 0.037636
+    },
+    {
+      "name": "apple_rust_4.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.546131,
+      "pred_sev": 0.352173
+    },
+    {
+      "name": "apple_rust_49.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.037449,
+      "pred_sev": 0.020126
+    },
+    {
+      "name": "apple_rust_6.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.598885,
+      "pred_sev": 0.505863
+    },
+    {
+      "name": "apple_rust_71.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.008625,
+      "pred_sev": 0.027706
+    },
+    {
+      "name": "apple_rust_74.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.037792,
+      "pred_sev": 0.016724
+    },
+    {
+      "name": "apple_rust_95.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.079769,
+      "pred_sev": 0.032776
+    },
+    {
+      "name": "apple_rust_96.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.104828,
+      "pred_sev": 0.04351
+    },
+    {
+      "name": "apple_rust_google_0007.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.186409,
+      "pred_sev": 0.118057
+    },
+    {
+      "name": "apple_rust_google_0011.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.00251,
+      "pred_sev": 0.006828
+    },
+    {
+      "name": "apple_rust_google_0019.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.172413,
+      "pred_sev": 0.205524
+    },
+    {
+      "name": "apple_rust_google_0035.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.534317,
+      "pred_sev": 0.296993
+    },
+    {
+      "name": "apple_rust_google_0037.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.167274,
+      "pred_sev": 0.085846
+    },
+    {
+      "name": "apple_rust_google_0049.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.032593,
+      "pred_sev": 0.034935
+    },
+    {
+      "name": "apple_rust_google_0058.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.051723,
+      "pred_sev": 0.023521
+    },
+    {
+      "name": "apple_rust_google_0147.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.090157,
+      "pred_sev": 0.057159
+    },
+    {
+      "name": "apple_rust_google_0201.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.190548,
+      "pred_sev": 0.145603
+    },
+    {
+      "name": "apple_rust_google_0215.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.101028,
+      "pred_sev": 0.118191
+    },
+    {
+      "name": "apple_rust_10.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.270767,
+      "pred_sev": 0.041924
+    },
+    {
+      "name": "apple_rust_102.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.01688,
+      "pred_sev": 0.001408
+    },
+    {
+      "name": "apple_rust_106.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.086514,
+      "pred_sev": 0.028114
+    },
+    {
+      "name": "apple_rust_107.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.729721,
+      "pred_sev": 0.659306
+    },
+    {
+      "name": "apple_rust_114.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.08736,
+      "pred_sev": 0.056995
+    },
+    {
+      "name": "apple_rust_12.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.190506,
+      "pred_sev": 0.008595
+    },
+    {
+      "name": "apple_rust_124.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.043652,
+      "pred_sev": 0.014599
+    },
+    {
+      "name": "apple_rust_13.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.003757,
+      "pred_sev": 0.001907
+    },
+    {
+      "name": "apple_rust_150.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.043678,
+      "pred_sev": 0.042156
+    },
+    {
+      "name": "apple_rust_151.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.010738,
+      "pred_sev": 0.032234
+    },
+    {
+      "name": "apple_rust_153.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.035656,
+      "pred_sev": 0.025578
+    },
+    {
+      "name": "apple_rust_155.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.075909,
+      "pred_sev": 0.035423
+    },
+    {
+      "name": "apple_rust_162.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.141216,
+      "pred_sev": 0.267326
+    },
+    {
+      "name": "apple_rust_173.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.030586,
+      "pred_sev": 0.014946
+    },
+    {
+      "name": "apple_rust_178.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.041302,
+      "pred_sev": 0.056328
+    },
+    {
+      "name": "apple_rust_181.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.040546,
+      "pred_sev": 0.052044
+    },
+    {
+      "name": "apple_rust_20.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.230415,
+      "pred_sev": 0.046658
+    },
+    {
+      "name": "apple_rust_21.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.003532,
+      "pred_sev": 0.002945
+    },
+    {
+      "name": "apple_rust_27.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.087559,
+      "pred_sev": 0.060131
+    },
+    {
+      "name": "apple_rust_28.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.069958,
+      "pred_sev": 0.010368
+    },
+    {
+      "name": "apple_rust_30.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.03014,
+      "pred_sev": 0.05352
+    },
+    {
+      "name": "apple_rust_35.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.01685,
+      "pred_sev": 0.024574
+    },
+    {
+      "name": "apple_rust_36.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.388039,
+      "pred_sev": 0.407082
+    },
+    {
+      "name": "apple_rust_40.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.050838,
+      "pred_sev": 0.022762
+    },
+    {
+      "name": "apple_rust_41.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.109066,
+      "pred_sev": 0.015278
+    },
+    {
+      "name": "apple_rust_42.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.206512,
+      "pred_sev": 0.174797
+    },
+    {
+      "name": "apple_rust_47.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.134098,
+      "pred_sev": 0.064903
+    },
+    {
+      "name": "apple_rust_50.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.015526,
+      "pred_sev": 0.013248
+    },
+    {
+      "name": "apple_rust_52.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.047737,
+      "pred_sev": 0.034275
+    },
+    {
+      "name": "apple_rust_60.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.213448,
+      "pred_sev": 0.021393
+    },
+    {
+      "name": "apple_rust_61.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.065655,
+      "pred_sev": 0.100262
+    },
+    {
+      "name": "apple_rust_66.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.191757,
+      "pred_sev": 0.158459
+    },
+    {
+      "name": "apple_rust_67.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.07753,
+      "pred_sev": 0.076752
+    },
+    {
+      "name": "apple_rust_69.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.107395,
+      "pred_sev": 0.005363
+    },
+    {
+      "name": "apple_rust_7.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.376411,
+      "pred_sev": 0.265938
+    },
+    {
+      "name": "apple_rust_73.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.191677,
+      "pred_sev": 0.063217
+    },
+    {
+      "name": "apple_rust_76.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.042038,
+      "pred_sev": 0.010468
+    },
+    {
+      "name": "apple_rust_78.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.01368,
+      "pred_sev": 0.011703
+    },
+    {
+      "name": "apple_rust_8.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.579838,
+      "pred_sev": 0.419331
+    },
+    {
+      "name": "apple_rust_9.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.364964,
+      "pred_sev": 0.099224
+    },
+    {
+      "name": "apple_rust_92.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.085991,
+      "pred_sev": 0.049923
+    },
+    {
+      "name": "apple_rust_93.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.629227,
+      "pred_sev": 0.401718
+    },
+    {
+      "name": "apple_rust_94.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.042568,
+      "pred_sev": 0.026482
+    },
+    {
+      "name": "apple_rust_98.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.08234,
+      "pred_sev": 0.05196
+    },
+    {
+      "name": "apple_rust_google_0008.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.08799,
+      "pred_sev": 0.360462
+    },
+    {
+      "name": "apple_rust_google_0027.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.083778,
+      "pred_sev": 0.190876
+    },
+    {
+      "name": "apple_rust_google_0031.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.037804,
+      "pred_sev": 0.043289
+    },
+    {
+      "name": "apple_rust_google_0054.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.004333,
+      "pred_sev": 0.004608
+    },
+    {
+      "name": "apple_rust_google_0057.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.011711,
+      "pred_sev": 0.012447
+    },
+    {
+      "name": "apple_rust_google_0065.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.022408,
+      "pred_sev": 0.019318
+    },
+    {
+      "name": "apple_rust_google_0069.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.462486,
+      "pred_sev": 0.254398
+    },
+    {
+      "name": "apple_rust_google_0073.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.144714,
+      "pred_sev": 0.124447
+    },
+    {
+      "name": "apple_rust_google_0083.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.060043,
+      "pred_sev": 0.19825
+    },
+    {
+      "name": "apple_rust_google_0092.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.005363,
+      "pred_sev": 0.011784
+    },
+    {
+      "name": "apple_rust_google_0094.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.059853,
+      "pred_sev": 0.012276
+    },
+    {
+      "name": "apple_rust_google_0095.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.015434,
+      "pred_sev": 0.094517
+    },
+    {
+      "name": "apple_rust_google_0121.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.025734,
+      "pred_sev": 0.013725
+    },
+    {
+      "name": "apple_rust_google_0135.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.022923,
+      "pred_sev": 0.014427
+    },
+    {
+      "name": "apple_rust_google_0139.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.058418,
+      "pred_sev": 0.029366
+    },
+    {
+      "name": "apple_rust_google_0172.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.078716,
+      "pred_sev": 0.785156
+    },
+    {
+      "name": "apple_rust_google_0175.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.012489,
+      "pred_sev": 0.013996
+    },
+    {
+      "name": "apple_rust_google_0191.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.168156,
+      "pred_sev": 0.04425
+    },
+    {
+      "name": "apple_rust_google_0203.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.240246,
+      "pred_sev": 0.296654
+    },
+    {
+      "name": "apple_rust_google_0238.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.055962,
+      "pred_sev": 0.005764
+    },
+    {
+      "name": "apple_rust_1.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.006748,
+      "pred_sev": 0.002548
+    },
+    {
+      "name": "apple_rust_159.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.013824,
+      "pred_sev": 0.015495
+    },
+    {
+      "name": "apple_rust_19.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.145184,
+      "pred_sev": 0.10038
+    },
+    {
+      "name": "apple_rust_3.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.251785,
+      "pred_sev": 0.178001
+    },
+    {
+      "name": "apple_rust_31.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.01577,
+      "pred_sev": 0.012878
+    },
+    {
+      "name": "apple_rust_44.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.338928,
+      "pred_sev": 0.350521
+    },
+    {
+      "name": "apple_rust_55.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.010994,
+      "pred_sev": 0.006123
+    },
+    {
+      "name": "apple_rust_68.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.099731,
+      "pred_sev": 0.054253
+    },
+    {
+      "name": "apple_rust_84.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.002876,
+      "pred_sev": 0.000618
+    },
+    {
+      "name": "apple_rust_google_0013.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.033142,
+      "pred_sev": 0.010586
+    },
+    {
+      "name": "apple_rust_google_0028.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.308876,
+      "pred_sev": 0.308868
+    },
+    {
+      "name": "apple_rust_google_0111.jpg",
+      "plant": "Apple",
+      "disease": "apple rust",
+      "gt_sev": 0.064087,
+      "pred_sev": 0.099037
+    }
+  ]
+}

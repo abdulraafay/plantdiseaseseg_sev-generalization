@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7720977569903977,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2699.6,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 625,
+    "foreground_dice": 0.7710795608348747,
+    "miou": 0.4111131513778703,
+    "macc": 0.5854854760293738,
+    "mae": 0.07140679321289063,
+    "r2": 0.6433046318819016
+  }
+}

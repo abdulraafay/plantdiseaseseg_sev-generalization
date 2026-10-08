@@ -1,0 +1,144 @@
+OK: all 89 frozen files verified
+tier=full  exp=E8  runs=58  dry_run=0
+  cost unit: T4-GPU-hours at max_iters=20000, 512^2, batch 8, AMP
+  assumed 8 T4-hours per H100-hour, USD 2.79/H100-hour
+  note: per-run constants are planning priors, not measurements; measure the real cost on your GPU with scripts/08_measure.py
+  
+  tier          runs  ready  pending     T4-h  H100-h      USD
+  ------------------------------------------------------------
+  core            67     55       12    323.6    40.4   112.86
+  recommended     97     71       26    403.2    50.4   140.62
+  full           197    108       89    566.0    70.7   197.39
+  ------------------------------------------------------------
+  tiers are cumulative: 'recommended' includes 'core'.
+  
+  pending (in the plan, not runnable yet):
+    E7_dlv3r50_oracle-Apple_A2_T1_s0                     evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard
+    E7_dlv3r50_oracle-Tomato_A2_T1_s0                    evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard
+    E7_dlv3r50_oracle-Wheat_A2_T1_s0                     evaluation-only: re-score the in-domain checkpoint (scripts/12_oracle.py); oracle train/val == standard
+    E7_dlv3r50_shuffled_A2_T1_s0                         requires a shuffled random split (needs a pre-registration amendment)
+    E14_dlv3r50_loco-Apple_A5_T1_s0                      A5 generative augmentation is not implemented
+    E14_dlv3r50_loco-Corn_A5_T1_s0                       A5 generative augmentation is not implemented
+    E14_dlv3r50_loco-Grape_A5_T1_s0                      A5 generative augmentation is not implemented
+    E14_dlv3r50_loco-Potato_A5_T1_s0                     A5 generative augmentation is not implemented
+    E14_dlv3r50_loco-Soybean_A5_T1_s0                    A5 generative augmentation is not implemented
+    E14_dlv3r50_loco-Tomato_A5_T1_s0                     A5 generative augmentation is not implemented
+    E17_dlv3r50_loco-Apple_A0_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Apple_A0_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Apple_A2_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Apple_A2_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Tomato_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Tomato_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Tomato_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Tomato_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Banana_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Banana_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Banana_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Banana_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Citrus_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Citrus_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Citrus_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Citrus_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Coffee_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Coffee_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Coffee_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Coffee_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Corn_A0_T1_s1                       seed replicates deferred for now
+    E17_dlv3r50_loco-Corn_A0_T1_s2                       seed replicates deferred for now
+    E17_dlv3r50_loco-Corn_A2_T1_s1                       seed replicates deferred for now
+    E17_dlv3r50_loco-Corn_A2_T1_s2                       seed replicates deferred for now
+    E17_dlv3r50_loco-Cucumber_A0_T1_s1                   seed replicates deferred for now
+    E17_dlv3r50_loco-Cucumber_A0_T1_s2                   seed replicates deferred for now
+    E17_dlv3r50_loco-Cucumber_A2_T1_s1                   seed replicates deferred for now
+    E17_dlv3r50_loco-Cucumber_A2_T1_s2                   seed replicates deferred for now
+    E17_dlv3r50_loco-Garlic_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Garlic_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Garlic_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Garlic_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Grape_A0_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Grape_A0_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Grape_A2_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Grape_A2_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Peach_A0_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Peach_A0_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Peach_A2_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Peach_A2_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Potato_A0_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Potato_A0_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Potato_A2_T1_s1                     seed replicates deferred for now
+    E17_dlv3r50_loco-Potato_A2_T1_s2                     seed replicates deferred for now
+    E17_dlv3r50_loco-Soybean_A0_T1_s1                    seed replicates deferred for now
+    E17_dlv3r50_loco-Soybean_A0_T1_s2                    seed replicates deferred for now
+    E17_dlv3r50_loco-Soybean_A2_T1_s1                    seed replicates deferred for now
+    E17_dlv3r50_loco-Soybean_A2_T1_s2                    seed replicates deferred for now
+    E17_dlv3r50_loco-Wheat_A0_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Wheat_A0_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Wheat_A2_T1_s1                      seed replicates deferred for now
+    E17_dlv3r50_loco-Wheat_A2_T1_s2                      seed replicates deferred for now
+    E17_dlv3r50_loco-Zucchini_A0_T1_s1                   seed replicates deferred for now
+    E17_dlv3r50_loco-Zucchini_A0_T1_s2                   seed replicates deferred for now
+    E17_dlv3r50_loco-Zucchini_A2_T1_s1                   seed replicates deferred for now
+    E17_dlv3r50_loco-Zucchini_A2_T1_s2                   seed replicates deferred for now
+    E11_dlv3r50_std_A2_T2_s0                             needs a PlantVillage/PlantDoc pretraining stage
+    E15_segb2_loco-Apple_A2_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Corn_A2_T1_s0                         parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Grape_A2_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Potato_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Soybean_A2_T1_s0                      parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Tomato_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Banana_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Citrus_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Coffee_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Cucumber_A2_T1_s0                     parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Garlic_A2_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Peach_A2_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Wheat_A2_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Zucchini_A2_T1_s0                     parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Apple_A0_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Corn_A0_T1_s0                         parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Grape_A0_T1_s0                        parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Potato_A0_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Soybean_A0_T1_s0                      parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E15_segb2_loco-Tomato_A0_T1_s0                       parked 2026-10-06: cut for now in the supervisor-aligned scope review; full drop decision deferred (nothing removed)
+    E16_samb_std_A2_T1_s0                                SAM + LoRA is not implemented in models/factory.py
+    E13c_emsam2_std_A2_T1_s0                             parked 2026-10-06: EMSAM/SAM arm is out of the supervisor-aligned critical path; take/drop decision deferred (nothing removed)
+
+SKIP (done)   E8_dlv3r50_ldo-Ginger_ginger_sheath_blight_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Lettuce_lettuce_downy_mildew_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Rice_rice_blast_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Zucchini_zucchini_bacterial_wilt_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Peach_peach_scab_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Maple_maple_tar_spot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Zucchini_zucchini_yellow_mosaic_virus_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Grape_grape_black_rot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Garlic_garlic_leaf_blight_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Soybean_soybean_mosaic_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Tomato_tomato_septoria_leaf_spot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Peach_peach_brown_rot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Apple_apple_scab_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Wheat_wheat_powdery_mildew_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Wheat_wheat_stripe_rust_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Apple_apple_black_rot_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Apple_apple_mosaic_virus_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Apple_apple_rust_A2_T1_s0
+SKIP (done)   E8_dlv3r50_ldo-Banana_banana_black_leaf_streak_A2_T1_s0
+=== E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0  2026-10-08 08:37:52 UTC ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+08:38:07 | INFO    | plantseg_xfer.train | run E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0 | device=cuda amp=True | train=4029 val=625 | classes=59
+08:38:08 | INFO    | plantseg_xfer.train | resumed E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0 at iteration 18000 (best 0.7665 @18000, 18 eval records)
+08:38:24 | INFO    | plantseg_xfer.train | iter 18050/20000 | loss 0.1317 | lr 7.92e-06 | 16.1s
+08:38:29 | INFO    | plantseg_xfer.train | iter 18100/20000 | loss 0.1818 | lr 7.74e-06 | 21.8s
+08:38:35 | INFO    | plantseg_xfer.train | iter 18150/20000 | loss 0.1569 | lr 7.55e-06 | 27.7s
+08:38:41 | INFO    | plantseg_xfer.train | iter 18200/20000 | loss 0.1396 | lr 7.37e-06 | 33.5s
+08:38:47 | INFO    | plantseg_xfer.train | iter 18250/20000 | loss 0.1128 | lr 7.19e-06 | 39.2s
+08:38:52 | INFO    | plantseg_xfer.train | iter 18300/20000 | loss 0.1588 | lr 7.00e-06 | 45.1s
+08:38:58 | INFO    | plantseg_xfer.train | iter 18350/20000 | loss 0.1550 | lr 6.81e-06 | 50.9s
+08:39:04 | INFO    | plantseg_xfer.train | iter 18400/20000 | loss 0.1522 | lr 6.63e-06 | 56.7s
+08:39:10 | INFO    | plantseg_xfer.train | iter 18450/20000 | loss 0.1070 | lr 6.44e-06 | 62.5s
+08:39:15 | INFO    | plantseg_xfer.train | iter 18500/20000 | loss 0.1012 | lr 6.25e-06 | 67.3s

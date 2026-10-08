@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Citrus_citrus_canker_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7741538908445039,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2695.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 599,
+    "foreground_dice": 0.7741538908445039,
+    "miou": 0.4216566738313344,
+    "macc": 0.5767673315986379,
+    "mae": 0.06871024435868048,
+    "r2": 0.68032311037428
+  }
+}

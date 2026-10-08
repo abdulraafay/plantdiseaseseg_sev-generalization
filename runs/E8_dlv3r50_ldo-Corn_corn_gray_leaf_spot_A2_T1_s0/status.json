@@ -1,10 +1,19 @@
 {
   "run_id": "E8_dlv3r50_ldo-Corn_corn_gray_leaf_spot_A2_T1_s0",
-  "state": "running",
-  "iteration": 15000,
+  "state": "done",
+  "iteration": 20000,
   "max_iters": 20000,
-  "best_score": 0.7518662070339883,
-  "best_iteration": 15000,
+  "best_score": 0.7624011985807126,
+  "best_iteration": 19000,
   "device": "cuda",
-  "seconds": 2057.3
+  "seconds": 2773.2,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 622,
+    "foreground_dice": 0.7623323304464741,
+    "miou": 0.4076947427638076,
+    "macc": 0.5808024948572307,
+    "mae": 0.07113499043455461,
+    "r2": 0.6535667135015177
+  }
 }

@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7577293509845134,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2697.3,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 611,
+    "foreground_dice": 0.7577293509845134,
+    "miou": 0.4005048680911333,
+    "macc": 0.5797898678751797,
+    "mae": 0.07526472001145983,
+    "r2": 0.6129925718633367
+  }
+}

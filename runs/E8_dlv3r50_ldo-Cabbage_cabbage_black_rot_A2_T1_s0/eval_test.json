@@ -1,0 +1,1638 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cabbage_cabbage_black_rot_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Cabbage::cabbage black rot"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 88,
+    "num_classes": 59,
+    "miou": 0.4464634198132755,
+    "mdice": 0.47171756506063034,
+    "macc": 0.4678924557810922,
+    "aacc": 0.8275772441517223,
+    "n_classes_present": 2,
+    "foreground_iou": 0.424455772427546,
+    "foreground_dice": 0.5959550035087322,
+    "foreground_precision": 0.5630739173342252,
+    "foreground_recall": 0.632914476883045,
+    "mae": 0.05774740739302202,
+    "r2": -0.5571090054216383,
+    "bias": 0.01434248143976385,
+    "per_class": {
+      "iou": [
+        0.892926839626551,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9434351301212607,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9357849115621844,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        20401171,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2667501,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Cabbage",
+          "n": 88,
+          "mae": 0.057747,
+          "mae_norm": 0.499402,
+          "mean_gt": 0.115633,
+          "mean_pred": 0.129976,
+          "bias": 0.014342
+        }
+      ],
+      "disease": [
+        {
+          "name": "cabbage black rot",
+          "n": 88,
+          "mae": 0.057747,
+          "mae_norm": 0.499402,
+          "mean_gt": 0.115633,
+          "mean_pred": 0.129976,
+          "bias": 0.014342
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.5949957237153759,
+      "lo": 0.5350452650820189,
+      "hi": 0.6500265835574177,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.44639598770522204,
+      "lo": 0.4356128082440833,
+      "hi": 0.4558505530315806,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.05765306125987659,
+      "lo": 0.040940725803375246,
+      "hi": 0.07633148431777953,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 0,
+      "n_eval": 88,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 2667501
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "cabbage_black_rot_Bing_0002.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.073566,
+      "pred_sev": 0.184872
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0006.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.068893,
+      "pred_sev": 0.067776
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0007.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.031803,
+      "pred_sev": 0.02589
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0018.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.097069,
+      "pred_sev": 0.102177
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0019.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.037571,
+      "pred_sev": 0.068108
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0039.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.404057,
+      "pred_sev": 0.130188
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0052.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.022209,
+      "pred_sev": 0.011059
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0070.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.140976,
+      "pred_sev": 0.204506
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0080.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.087067,
+      "pred_sev": 0.081558
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0097.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.167107,
+      "pred_sev": 0.164299
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0106.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.051563,
+      "pred_sev": 0.120087
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0114.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.073879,
+      "pred_sev": 0.328323
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0195.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.011372,
+      "pred_sev": 0.400654
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0210.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.01833,
+      "pred_sev": 0.026657
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0217.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.035442,
+      "pred_sev": 0.015079
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0218 - Copy.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.194424,
+      "pred_sev": 0.113537
+    },
+    {
+      "name": "cabbage_black_rot_Google_0101.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.164055,
+      "pred_sev": 0.06842
+    },
+    {
+      "name": "cabbage_black_rot_Google_0262.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.075951,
+      "pred_sev": 0.100021
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0000.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.069607,
+      "pred_sev": 0.077385
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0003.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.145187,
+      "pred_sev": 0.204174
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0005.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.043747,
+      "pred_sev": 0.04734
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0009.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.047882,
+      "pred_sev": 0.03355
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0010.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.238693,
+      "pred_sev": 0.299568
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0011.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.237583,
+      "pred_sev": 0.243595
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0013.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.161255,
+      "pred_sev": 0.135056
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0016.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.237766,
+      "pred_sev": 0.218781
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0029.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.147255,
+      "pred_sev": 0.073135
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0030.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.407551,
+      "pred_sev": 0.330044
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0035.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.155197,
+      "pred_sev": 0.362953
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0036.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.053715,
+      "pred_sev": 0.047462
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0038.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.193623,
+      "pred_sev": 0.253754
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0042.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.079105,
+      "pred_sev": 0.079468
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0047.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.199402,
+      "pred_sev": 0.214054
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0049.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.355316,
+      "pred_sev": 0.321369
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0050.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.18132,
+      "pred_sev": 0.190716
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0056.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.087273,
+      "pred_sev": 0.074226
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0062.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.053165,
+      "pred_sev": 0.066139
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0065.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.031979,
+      "pred_sev": 0.038925
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0072.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.016491,
+      "pred_sev": 0.083084
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0073.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.08482,
+      "pred_sev": 0.12389
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0075.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.169189,
+      "pred_sev": 0.182892
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0079.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.233009,
+      "pred_sev": 0.234051
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0088.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.085041,
+      "pred_sev": 0.030701
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0089.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.042767,
+      "pred_sev": 0.030571
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0090.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.124474,
+      "pred_sev": 0.11412
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0107.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.172688,
+      "pred_sev": 0.183659
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0110.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.055126,
+      "pred_sev": 0.028492
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0113.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.107052,
+      "pred_sev": 0.105232
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0117.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.190739,
+      "pred_sev": 0.144211
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0131.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.101139,
+      "pred_sev": 0.099445
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0132.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.036057,
+      "pred_sev": 0.038883
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0135.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.016987,
+      "pred_sev": 0.108257
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0144.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.115524,
+      "pred_sev": 0.154774
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0146.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.116234,
+      "pred_sev": 0.094288
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0166.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.076469,
+      "pred_sev": 0.053482
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0170.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.083538,
+      "pred_sev": 0.042408
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0178.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.224739,
+      "pred_sev": 0.166096
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0183.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.123177,
+      "pred_sev": 0.123096
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0191.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.29705,
+      "pred_sev": 0.060337
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0211.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.079258,
+      "pred_sev": 0.112267
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0218.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.069752,
+      "pred_sev": 0.096874
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0228.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.044041,
+      "pred_sev": 0.03101
+    },
+    {
+      "name": "cabbage_black_rot_Google_0024.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.105434,
+      "pred_sev": 0.043205
+    },
+    {
+      "name": "cabbage_black_rot_Google_0050.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.060413,
+      "pred_sev": 0.054771
+    },
+    {
+      "name": "cabbage_black_rot_Google_0060.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.151787,
+      "pred_sev": 0.079575
+    },
+    {
+      "name": "cabbage_black_rot_Google_0070.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.089996,
+      "pred_sev": 0.123062
+    },
+    {
+      "name": "cabbage_black_rot_Google_0091.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.077866,
+      "pred_sev": 0.018101
+    },
+    {
+      "name": "cabbage_black_rot_Google_0094.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.173985,
+      "pred_sev": 0.124878
+    },
+    {
+      "name": "cabbage_black_rot_Google_0117.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.187256,
+      "pred_sev": 0.175457
+    },
+    {
+      "name": "cabbage_black_rot_Google_0156.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.044392,
+      "pred_sev": 0.014977
+    },
+    {
+      "name": "cabbage_black_rot_Google_0171.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.052113,
+      "pred_sev": 0.276966
+    },
+    {
+      "name": "cabbage_black_rot_Google_0175.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.10125,
+      "pred_sev": 0.10606
+    },
+    {
+      "name": "cabbage_black_rot_Google_0187.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.093094,
+      "pred_sev": 0.05685
+    },
+    {
+      "name": "cabbage_black_rot_Google_0229.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.089668,
+      "pred_sev": 0.326458
+    },
+    {
+      "name": "cabbage_black_rot_Google_0259.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.162865,
+      "pred_sev": 0.106678
+    },
+    {
+      "name": "cabbage_black_rot_Google_0304.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.032913,
+      "pred_sev": 0.057861
+    },
+    {
+      "name": "cabbage_black_rot_Google_0315.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.043579,
+      "pred_sev": 0.051994
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0024.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.044632,
+      "pred_sev": 0.075191
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0045.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.036842,
+      "pred_sev": 0.074329
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0057.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.068695,
+      "pred_sev": 0.058292
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0060.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.052574,
+      "pred_sev": 0.106216
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0076.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.151421,
+      "pred_sev": 0.0928
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0087.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.105598,
+      "pred_sev": 0.512756
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0101.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.15657,
+      "pred_sev": 0.1017
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0115.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.163208,
+      "pred_sev": 0.133018
+    },
+    {
+      "name": "cabbage_black_rot_Bing_0213.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.077427,
+      "pred_sev": 0.058338
+    },
+    {
+      "name": "cabbage_black_rot_Google_0067.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.045261,
+      "pred_sev": 0.426041
+    },
+    {
+      "name": "cabbage_black_rot_Google_0090.jpg",
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "gt_sev": 0.259556,
+      "pred_sev": 0.215244
+    }
+  ]
+}

@@ -1,0 +1,2030 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_powdery_mildew_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Cucumber::cucumber powdery mildew"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 144,
+    "num_classes": 59,
+    "miou": 0.2454425661854073,
+    "mdice": 0.2937195454571821,
+    "macc": 0.3394640657786305,
+    "aacc": 0.47555017471313477,
+    "n_classes_present": 3,
+    "foreground_iou": 0.6307751778370183,
+    "foreground_dice": 0.773589378118507,
+    "foreground_precision": 0.6598298550597418,
+    "foreground_recall": 0.9347465652808571,
+    "mae": 0.16798681683010525,
+    "r2": -0.08823582233194238,
+    "bias": 0.1475139723883735,
+    "per_class": {
+      "iou": [
+        0.710456818800755,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.02587087975546703,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.8307217241518841,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.05043691221966213,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.7358668854730074,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.282525311862884,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        24383815,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28939,
+        0,
+        13335982,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Cucumber",
+          "n": 144,
+          "mae": 0.167987,
+          "mae_norm": 0.474473,
+          "mean_gt": 0.354049,
+          "mean_pred": 0.501563,
+          "bias": 0.147514
+        }
+      ],
+      "disease": [
+        {
+          "name": "cucumber powdery mildew",
+          "n": 144,
+          "mae": 0.167987,
+          "mae_norm": 0.474473,
+          "mean_gt": 0.354049,
+          "mean_pred": 0.501563,
+          "bias": 0.147514
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.7728622462783278,
+      "lo": 0.7418390710949321,
+      "hi": 0.8015497281074505,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.2904766070312225,
+      "lo": 0.23616015346902264,
+      "hi": 0.36695818172446787,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.1681328669918908,
+      "lo": 0.145986455016666,
+      "hi": 0.19115451243188644,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.02587087975546703,
+      "dice": 0.05043691221966213,
+      "recall": 0.282525311862884,
+      "pixels": 28939
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 0,
+      "n_eval": 144,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 13335982
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "cucumber_powdery_mildew_10.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.649918,
+      "pred_sev": 0.522923
+    },
+    {
+      "name": "cucumber_powdery_mildew_125.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.50824,
+      "pred_sev": 0.668701
+    },
+    {
+      "name": "cucumber_powdery_mildew_178.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.484337,
+      "pred_sev": 0.679916
+    },
+    {
+      "name": "cucumber_powdery_mildew_183.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.006508,
+      "pred_sev": 0.362122
+    },
+    {
+      "name": "cucumber_powdery_mildew_197.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.011196,
+      "pred_sev": 0.052498
+    },
+    {
+      "name": "cucumber_powdery_mildew_198.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.205441,
+      "pred_sev": 0.051346
+    },
+    {
+      "name": "cucumber_powdery_mildew_227.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.151627,
+      "pred_sev": 0.288372
+    },
+    {
+      "name": "cucumber_powdery_mildew_26.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.265488,
+      "pred_sev": 0.258251
+    },
+    {
+      "name": "cucumber_powdery_mildew_28.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.004833,
+      "pred_sev": 0.146393
+    },
+    {
+      "name": "cucumber_powdery_mildew_32.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.390656,
+      "pred_sev": 0.697788
+    },
+    {
+      "name": "cucumber_powdery_mildew_35.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.302963,
+      "pred_sev": 0.600086
+    },
+    {
+      "name": "cucumber_powdery_mildew_38.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.046268,
+      "pred_sev": 0.149834
+    },
+    {
+      "name": "cucumber_powdery_mildew_58.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.350739,
+      "pred_sev": 0.518593
+    },
+    {
+      "name": "cucumber_powdery_mildew_59.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.312756,
+      "pred_sev": 0.434227
+    },
+    {
+      "name": "cucumber_powdery_mildew_64.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.371284,
+      "pred_sev": 0.605492
+    },
+    {
+      "name": "cucumber_powdery_mildew_69.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.150333,
+      "pred_sev": 0.788837
+    },
+    {
+      "name": "cucumber_powdery_mildew_70.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.052906,
+      "pred_sev": 0.782154
+    },
+    {
+      "name": "cucumber_powdery_mildew_73.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.00951,
+      "pred_sev": 0.146957
+    },
+    {
+      "name": "cucumber_powdery_mildew_77.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.244106,
+      "pred_sev": 0.554554
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0000.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.535797,
+      "pred_sev": 0.575188
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0042.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.346577,
+      "pred_sev": 0.434986
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0080.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.859501,
+      "pred_sev": 0.916569
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0090.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.532166,
+      "pred_sev": 0.617256
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0104.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.450233,
+      "pred_sev": 0.49025
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0119.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.32373,
+      "pred_sev": 0.746178
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0159.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.294609,
+      "pred_sev": 0.297676
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0188.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.475685,
+      "pred_sev": 0.511097
+    },
+    {
+      "name": "cucumber_powdery_mildew_11.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.328709,
+      "pred_sev": 0.343407
+    },
+    {
+      "name": "cucumber_powdery_mildew_12.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.292702,
+      "pred_sev": 0.429752
+    },
+    {
+      "name": "cucumber_powdery_mildew_121.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.314342,
+      "pred_sev": 0.619701
+    },
+    {
+      "name": "cucumber_powdery_mildew_122.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.51437,
+      "pred_sev": 0.68586
+    },
+    {
+      "name": "cucumber_powdery_mildew_123.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.529125,
+      "pred_sev": 0.666798
+    },
+    {
+      "name": "cucumber_powdery_mildew_124.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.362087,
+      "pred_sev": 0.561466
+    },
+    {
+      "name": "cucumber_powdery_mildew_126.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.677414,
+      "pred_sev": 0.766006
+    },
+    {
+      "name": "cucumber_powdery_mildew_127.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.437664,
+      "pred_sev": 0.511486
+    },
+    {
+      "name": "cucumber_powdery_mildew_130.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.086239,
+      "pred_sev": 0.396065
+    },
+    {
+      "name": "cucumber_powdery_mildew_132.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.518845,
+      "pred_sev": 0.575943
+    },
+    {
+      "name": "cucumber_powdery_mildew_134.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.0345,
+      "pred_sev": 0.278198
+    },
+    {
+      "name": "cucumber_powdery_mildew_135.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.588196,
+      "pred_sev": 0.466503
+    },
+    {
+      "name": "cucumber_powdery_mildew_138.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.059818,
+      "pred_sev": 0.113003
+    },
+    {
+      "name": "cucumber_powdery_mildew_140.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.497307,
+      "pred_sev": 0.708244
+    },
+    {
+      "name": "cucumber_powdery_mildew_141.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.562847,
+      "pred_sev": 0.692753
+    },
+    {
+      "name": "cucumber_powdery_mildew_143.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.224171,
+      "pred_sev": 0.63393
+    },
+    {
+      "name": "cucumber_powdery_mildew_144.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.656948,
+      "pred_sev": 0.831417
+    },
+    {
+      "name": "cucumber_powdery_mildew_145.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.275616,
+      "pred_sev": 0.261105
+    },
+    {
+      "name": "cucumber_powdery_mildew_146.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.307671,
+      "pred_sev": 0.535313
+    },
+    {
+      "name": "cucumber_powdery_mildew_150.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.577183,
+      "pred_sev": 0.762672
+    },
+    {
+      "name": "cucumber_powdery_mildew_151.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.508133,
+      "pred_sev": 0.533314
+    },
+    {
+      "name": "cucumber_powdery_mildew_152.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.111073,
+      "pred_sev": 0.33839
+    },
+    {
+      "name": "cucumber_powdery_mildew_153.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.450939,
+      "pred_sev": 0.434113
+    },
+    {
+      "name": "cucumber_powdery_mildew_154.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.124443,
+      "pred_sev": 0.072502
+    },
+    {
+      "name": "cucumber_powdery_mildew_159.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.643867,
+      "pred_sev": 0.718391
+    },
+    {
+      "name": "cucumber_powdery_mildew_16.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.14978,
+      "pred_sev": 0.4431
+    },
+    {
+      "name": "cucumber_powdery_mildew_160.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.426022,
+      "pred_sev": 0.5755
+    },
+    {
+      "name": "cucumber_powdery_mildew_161.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.304523,
+      "pred_sev": 0.406841
+    },
+    {
+      "name": "cucumber_powdery_mildew_162.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.246891,
+      "pred_sev": 0.41927
+    },
+    {
+      "name": "cucumber_powdery_mildew_167.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.539471,
+      "pred_sev": 0.721649
+    },
+    {
+      "name": "cucumber_powdery_mildew_169.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.328323,
+      "pred_sev": 0.780773
+    },
+    {
+      "name": "cucumber_powdery_mildew_17.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.539276,
+      "pred_sev": 0.598598
+    },
+    {
+      "name": "cucumber_powdery_mildew_170.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.06007,
+      "pred_sev": 0.437786
+    },
+    {
+      "name": "cucumber_powdery_mildew_180.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.683018,
+      "pred_sev": 0.672642
+    },
+    {
+      "name": "cucumber_powdery_mildew_19.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.449661,
+      "pred_sev": 0.486771
+    },
+    {
+      "name": "cucumber_powdery_mildew_191.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.07748,
+      "pred_sev": 0.036381
+    },
+    {
+      "name": "cucumber_powdery_mildew_193.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.175316,
+      "pred_sev": 0.702557
+    },
+    {
+      "name": "cucumber_powdery_mildew_194.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.437531,
+      "pred_sev": 0.524723
+    },
+    {
+      "name": "cucumber_powdery_mildew_2.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.710896,
+      "pred_sev": 0.744717
+    },
+    {
+      "name": "cucumber_powdery_mildew_20.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.330467,
+      "pred_sev": 0.547035
+    },
+    {
+      "name": "cucumber_powdery_mildew_203.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.360493,
+      "pred_sev": 0.296783
+    },
+    {
+      "name": "cucumber_powdery_mildew_21.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.800999,
+      "pred_sev": 0.875301
+    },
+    {
+      "name": "cucumber_powdery_mildew_213.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.01305,
+      "pred_sev": 0.275257
+    },
+    {
+      "name": "cucumber_powdery_mildew_218.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.70586,
+      "pred_sev": 0.664421
+    },
+    {
+      "name": "cucumber_powdery_mildew_223.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.324936,
+      "pred_sev": 0.584007
+    },
+    {
+      "name": "cucumber_powdery_mildew_229.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.135429,
+      "pred_sev": 0.332741
+    },
+    {
+      "name": "cucumber_powdery_mildew_23.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.038254,
+      "pred_sev": 0.125935
+    },
+    {
+      "name": "cucumber_powdery_mildew_230.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.312305,
+      "pred_sev": 0.725349
+    },
+    {
+      "name": "cucumber_powdery_mildew_233.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.19199,
+      "pred_sev": 0.462772
+    },
+    {
+      "name": "cucumber_powdery_mildew_3.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.804089,
+      "pred_sev": 0.580757
+    },
+    {
+      "name": "cucumber_powdery_mildew_33.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.011467,
+      "pred_sev": 0.097603
+    },
+    {
+      "name": "cucumber_powdery_mildew_36.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.659775,
+      "pred_sev": 0.775612
+    },
+    {
+      "name": "cucumber_powdery_mildew_37.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.104309,
+      "pred_sev": 0.126377
+    },
+    {
+      "name": "cucumber_powdery_mildew_39.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.518127,
+      "pred_sev": 0.713348
+    },
+    {
+      "name": "cucumber_powdery_mildew_4.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.37746,
+      "pred_sev": 0.143234
+    },
+    {
+      "name": "cucumber_powdery_mildew_42.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.067593,
+      "pred_sev": 0.463932
+    },
+    {
+      "name": "cucumber_powdery_mildew_45.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.713238,
+      "pred_sev": 0.858395
+    },
+    {
+      "name": "cucumber_powdery_mildew_46.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.09478,
+      "pred_sev": 0.363628
+    },
+    {
+      "name": "cucumber_powdery_mildew_47.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.30275,
+      "pred_sev": 0.563595
+    },
+    {
+      "name": "cucumber_powdery_mildew_48.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.11021,
+      "pred_sev": 0.530201
+    },
+    {
+      "name": "cucumber_powdery_mildew_5.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.070599,
+      "pred_sev": 0.172802
+    },
+    {
+      "name": "cucumber_powdery_mildew_50.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.519875,
+      "pred_sev": 0.585247
+    },
+    {
+      "name": "cucumber_powdery_mildew_51.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.18235,
+      "pred_sev": 0.31073
+    },
+    {
+      "name": "cucumber_powdery_mildew_52.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.505512,
+      "pred_sev": 0.657207
+    },
+    {
+      "name": "cucumber_powdery_mildew_54.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.380806,
+      "pred_sev": 0.487537
+    },
+    {
+      "name": "cucumber_powdery_mildew_56.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.013245,
+      "pred_sev": 0.314007
+    },
+    {
+      "name": "cucumber_powdery_mildew_6.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.43111,
+      "pred_sev": 0.597698
+    },
+    {
+      "name": "cucumber_powdery_mildew_62.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.378193,
+      "pred_sev": 0.474274
+    },
+    {
+      "name": "cucumber_powdery_mildew_65.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.338718,
+      "pred_sev": 0.628536
+    },
+    {
+      "name": "cucumber_powdery_mildew_67.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.548103,
+      "pred_sev": 0.622726
+    },
+    {
+      "name": "cucumber_powdery_mildew_7.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.027451,
+      "pred_sev": 0.818535
+    },
+    {
+      "name": "cucumber_powdery_mildew_71.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.397842,
+      "pred_sev": 0.573769
+    },
+    {
+      "name": "cucumber_powdery_mildew_72.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.146561,
+      "pred_sev": 0.69165
+    },
+    {
+      "name": "cucumber_powdery_mildew_8.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.533669,
+      "pred_sev": 0.51844
+    },
+    {
+      "name": "cucumber_powdery_mildew_86.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.378578,
+      "pred_sev": 0.502972
+    },
+    {
+      "name": "cucumber_powdery_mildew_9.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.379002,
+      "pred_sev": 0.418518
+    },
+    {
+      "name": "cucumber_powdery_mildew_92.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.535202,
+      "pred_sev": 0.812195
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0004.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.242325,
+      "pred_sev": 0.576153
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0010.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.328648,
+      "pred_sev": 0.386852
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0012.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.549179,
+      "pred_sev": 0.702339
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0014.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.11945,
+      "pred_sev": 0.465542
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0019.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.353851,
+      "pred_sev": 0.439865
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0021.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.462067,
+      "pred_sev": 0.607422
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0035.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.473774,
+      "pred_sev": 0.560863
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0036.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.183556,
+      "pred_sev": 0.221107
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0038.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.598042,
+      "pred_sev": 0.665504
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0047.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.276756,
+      "pred_sev": 0.028851
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0060.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.411385,
+      "pred_sev": 0.678001
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0061.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.285072,
+      "pred_sev": 0.457424
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0066.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.288574,
+      "pred_sev": 0.30064
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0067.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.110394,
+      "pred_sev": 0.25206
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0068.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.021469,
+      "pred_sev": 0.091785
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0074.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.375675,
+      "pred_sev": 0.532059
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0075.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.533916,
+      "pred_sev": 0.674026
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0076.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.254051,
+      "pred_sev": 0.373802
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0081.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.175877,
+      "pred_sev": 0.663128
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0103.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.495277,
+      "pred_sev": 0.611088
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0110.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.819248,
+      "pred_sev": 0.803173
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0113.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.895706,
+      "pred_sev": 0.911831
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0116.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.548492,
+      "pred_sev": 0.741684
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0124.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.520187,
+      "pred_sev": 0.715195
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0146.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.423882,
+      "pred_sev": 0.568645
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0175.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.565948,
+      "pred_sev": 0.672626
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0196.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.064613,
+      "pred_sev": 0.097527
+    },
+    {
+      "name": "cucumber_powdery_mildew_129.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.310333,
+      "pred_sev": 0.703079
+    },
+    {
+      "name": "cucumber_powdery_mildew_133.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.527027,
+      "pred_sev": 0.591312
+    },
+    {
+      "name": "cucumber_powdery_mildew_137.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.797619,
+      "pred_sev": 0.803791
+    },
+    {
+      "name": "cucumber_powdery_mildew_14.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.394684,
+      "pred_sev": 0.47134
+    },
+    {
+      "name": "cucumber_powdery_mildew_188.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.301151,
+      "pred_sev": 0.444061
+    },
+    {
+      "name": "cucumber_powdery_mildew_25.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.005478,
+      "pred_sev": 0.056141
+    },
+    {
+      "name": "cucumber_powdery_mildew_40.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.15696,
+      "pred_sev": 0.069603
+    },
+    {
+      "name": "cucumber_powdery_mildew_75.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.303925,
+      "pred_sev": 0.349567
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0003.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.484402,
+      "pred_sev": 0.624382
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0048.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.336601,
+      "pred_sev": 0.431984
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0051.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.493362,
+      "pred_sev": 0.50462
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0083.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.272045,
+      "pred_sev": 0.333511
+    },
+    {
+      "name": "cucumber_powdery_mildew_google_0111.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "gt_sev": 0.327858,
+      "pred_sev": 0.363541
+    }
+  ]
+}

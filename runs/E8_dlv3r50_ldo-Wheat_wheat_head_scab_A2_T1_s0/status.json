@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_head_scab_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7736775674702656,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2680.9,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 611,
+    "foreground_dice": 0.7736775674702656,
+    "miou": 0.4328224140788524,
+    "macc": 0.6149379513277728,
+    "mae": 0.07046761645427897,
+    "r2": 0.6508422746039695
+  }
+}

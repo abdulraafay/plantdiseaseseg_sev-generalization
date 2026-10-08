@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_stem_rust_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7735364609859017,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2672.8,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 621,
+    "foreground_dice": 0.7735364609859017,
+    "miou": 0.4200604816344871,
+    "macc": 0.5955625638084289,
+    "mae": 0.0681147490914509,
+    "r2": 0.6771154665718334
+  }
+}

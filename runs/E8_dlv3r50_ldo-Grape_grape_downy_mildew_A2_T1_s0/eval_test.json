@@ -1,0 +1,2485 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Grape_grape_downy_mildew_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Grape::grape downy mildew"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 209,
+    "num_classes": 59,
+    "miou": 0.42522923666716744,
+    "mdice": 0.45959338487715246,
+    "macc": 0.4795363758947152,
+    "aacc": 0.7451390900680323,
+    "n_classes_present": 2,
+    "foreground_iou": 0.4859056684415996,
+    "foreground_dice": 0.6540195367195978,
+    "foreground_precision": 0.7956909652077502,
+    "foreground_recall": 0.555172087057259,
+    "mae": 0.10455920935817883,
+    "r2": 0.21983832618362686,
+    "bias": -0.06742676365318481,
+    "per_class": {
+      "iou": [
+        0.8504584733343349,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9191867697543049,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9590727517894304,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        42566898,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12221198,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Grape",
+          "n": 209,
+          "mae": 0.104559,
+          "mae_norm": 0.468743,
+          "mean_gt": 0.223063,
+          "mean_pred": 0.155636,
+          "bias": -0.067427
+        }
+      ],
+      "disease": [
+        {
+          "name": "grape downy mildew",
+          "n": 209,
+          "mae": 0.104559,
+          "mae_norm": 0.468743,
+          "mean_gt": 0.223063,
+          "mean_pred": 0.155636,
+          "bias": -0.067427
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6528930021017957,
+      "lo": 0.6122239266893258,
+      "hi": 0.6906085703378619,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.4251877355098916,
+      "lo": 0.416975370935748,
+      "hi": 0.4328849177000953,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.10470123475362239,
+      "lo": 0.09078347648730117,
+      "hi": 0.11848506699338485,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 0,
+      "n_eval": 209,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 12221198
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "grape_downy_mildew_115.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.09066,
+      "pred_sev": 0.032379
+    },
+    {
+      "name": "grape_downy_mildew_131.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.129868,
+      "pred_sev": 0.01667
+    },
+    {
+      "name": "grape_downy_mildew_144.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.410328,
+      "pred_sev": 0.254753
+    },
+    {
+      "name": "grape_downy_mildew_146.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.094563,
+      "pred_sev": 0.004211
+    },
+    {
+      "name": "grape_downy_mildew_152.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.346268,
+      "pred_sev": 0.12336
+    },
+    {
+      "name": "grape_downy_mildew_164.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.230659,
+      "pred_sev": 0.186604
+    },
+    {
+      "name": "grape_downy_mildew_190.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.080601,
+      "pred_sev": 0.006516
+    },
+    {
+      "name": "grape_downy_mildew_202.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.244682,
+      "pred_sev": 0.199951
+    },
+    {
+      "name": "grape_downy_mildew_203.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.118462,
+      "pred_sev": 0.185398
+    },
+    {
+      "name": "grape_downy_mildew_223.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.353165,
+      "pred_sev": 0.446419
+    },
+    {
+      "name": "grape_downy_mildew_238.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.483376,
+      "pred_sev": 0.52924
+    },
+    {
+      "name": "grape_downy_mildew_251.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.279625,
+      "pred_sev": 0.364422
+    },
+    {
+      "name": "grape_downy_mildew_272.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.355255,
+      "pred_sev": 0.464603
+    },
+    {
+      "name": "grape_downy_mildew_275.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157349,
+      "pred_sev": 0.015629
+    },
+    {
+      "name": "grape_downy_mildew_29.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.294147,
+      "pred_sev": 0.099815
+    },
+    {
+      "name": "grape_downy_mildew_42.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.497276,
+      "pred_sev": 0.56517
+    },
+    {
+      "name": "grape_downy_mildew_49.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.063797,
+      "pred_sev": 0.42979
+    },
+    {
+      "name": "grape_downy_mildew_64.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.15202,
+      "pred_sev": 0.021564
+    },
+    {
+      "name": "grape_downy_mildew_71.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.427406,
+      "pred_sev": 0.221062
+    },
+    {
+      "name": "grape_downy_mildew_82.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.053173,
+      "pred_sev": 0.172771
+    },
+    {
+      "name": "grape_downy_mildew_google_0001.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.092316,
+      "pred_sev": 0.027924
+    },
+    {
+      "name": "grape_downy_mildew_google_0006.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.287437,
+      "pred_sev": 0.075851
+    },
+    {
+      "name": "grape_downy_mildew_google_0013.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.176956,
+      "pred_sev": 0.206444
+    },
+    {
+      "name": "grape_downy_mildew_google_0026.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.064228,
+      "pred_sev": 0.204185
+    },
+    {
+      "name": "grape_downy_mildew_google_0032.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.198154,
+      "pred_sev": 0.164005
+    },
+    {
+      "name": "grape_downy_mildew_google_0033.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.013977,
+      "pred_sev": 0.008801
+    },
+    {
+      "name": "grape_downy_mildew_google_0052.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.33239,
+      "pred_sev": 0.172745
+    },
+    {
+      "name": "grape_downy_mildew_google_0067.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.205055,
+      "pred_sev": 0.082737
+    },
+    {
+      "name": "grape_downy_mildew_google_0090.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.088722,
+      "pred_sev": 0.015678
+    },
+    {
+      "name": "grape_downy_mildew_google_0095.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.04018,
+      "pred_sev": 0.032703
+    },
+    {
+      "name": "grape_downy_mildew_google_0096.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.169857,
+      "pred_sev": 0.159771
+    },
+    {
+      "name": "grape_downy_mildew_google_0110.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.04351,
+      "pred_sev": 0.062325
+    },
+    {
+      "name": "grape_downy_mildew_google_0133.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.332771,
+      "pred_sev": 0.007259
+    },
+    {
+      "name": "grape_downy_mildew_google_0143.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.082676,
+      "pred_sev": 0.028618
+    },
+    {
+      "name": "grape_downy_mildew_google_0193.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.068951,
+      "pred_sev": 0.010208
+    },
+    {
+      "name": "grape_downy_mildew_google_0194.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.159348,
+      "pred_sev": 0.112873
+    },
+    {
+      "name": "grape_downy_mildew_google_0206.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.183228,
+      "pred_sev": 0.187008
+    },
+    {
+      "name": "grape_downy_mildew_google_0256.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.288509,
+      "pred_sev": 0.294426
+    },
+    {
+      "name": "grape_downy_mildew_google_0274.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.138912,
+      "pred_sev": 0.20192
+    },
+    {
+      "name": "grape_downy_mildew_google_0294.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.216621,
+      "pred_sev": 0.10173
+    },
+    {
+      "name": "grape_downy_mildew_google_0415.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.294651,
+      "pred_sev": 0.241524
+    },
+    {
+      "name": "grape_downy_mildew_1.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.264778,
+      "pred_sev": 0.28376
+    },
+    {
+      "name": "grape_downy_mildew_102.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.136467,
+      "pred_sev": 0.037342
+    },
+    {
+      "name": "grape_downy_mildew_103.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.106148,
+      "pred_sev": 0.049004
+    },
+    {
+      "name": "grape_downy_mildew_105.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.844429,
+      "pred_sev": 0.830818
+    },
+    {
+      "name": "grape_downy_mildew_106.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.135284,
+      "pred_sev": 0.013199
+    },
+    {
+      "name": "grape_downy_mildew_108.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157455,
+      "pred_sev": 0.1161
+    },
+    {
+      "name": "grape_downy_mildew_109.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.039104,
+      "pred_sev": 0.037426
+    },
+    {
+      "name": "grape_downy_mildew_11.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.089943,
+      "pred_sev": 0.039997
+    },
+    {
+      "name": "grape_downy_mildew_114.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.047443,
+      "pred_sev": 0.011662
+    },
+    {
+      "name": "grape_downy_mildew_116.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.207394,
+      "pred_sev": 0.204895
+    },
+    {
+      "name": "grape_downy_mildew_12.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.106274,
+      "pred_sev": 0.069473
+    },
+    {
+      "name": "grape_downy_mildew_122.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.092453,
+      "pred_sev": 0.005028
+    },
+    {
+      "name": "grape_downy_mildew_127.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.145313,
+      "pred_sev": 0.137379
+    },
+    {
+      "name": "grape_downy_mildew_145.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.237377,
+      "pred_sev": 0.179775
+    },
+    {
+      "name": "grape_downy_mildew_148.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.182388,
+      "pred_sev": 0.072533
+    },
+    {
+      "name": "grape_downy_mildew_155.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.467369,
+      "pred_sev": 0.357372
+    },
+    {
+      "name": "grape_downy_mildew_156.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.035351,
+      "pred_sev": 0.143116
+    },
+    {
+      "name": "grape_downy_mildew_160.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.225292,
+      "pred_sev": 0.153149
+    },
+    {
+      "name": "grape_downy_mildew_163.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.280346,
+      "pred_sev": 0.080887
+    },
+    {
+      "name": "grape_downy_mildew_165.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.06023,
+      "pred_sev": 0.009342
+    },
+    {
+      "name": "grape_downy_mildew_17.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.220261,
+      "pred_sev": 0.258125
+    },
+    {
+      "name": "grape_downy_mildew_171.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.388145,
+      "pred_sev": 0.238529
+    },
+    {
+      "name": "grape_downy_mildew_173.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157578,
+      "pred_sev": 0.054512
+    },
+    {
+      "name": "grape_downy_mildew_174.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.093899,
+      "pred_sev": 0.046211
+    },
+    {
+      "name": "grape_downy_mildew_175.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.510006,
+      "pred_sev": 0.007851
+    },
+    {
+      "name": "grape_downy_mildew_18.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.052002,
+      "pred_sev": 0.148338
+    },
+    {
+      "name": "grape_downy_mildew_181.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.120914,
+      "pred_sev": 0.012985
+    },
+    {
+      "name": "grape_downy_mildew_182.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.072762,
+      "pred_sev": 0.00478
+    },
+    {
+      "name": "grape_downy_mildew_183.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.281467,
+      "pred_sev": 0.23016
+    },
+    {
+      "name": "grape_downy_mildew_188.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.287148,
+      "pred_sev": 0.308037
+    },
+    {
+      "name": "grape_downy_mildew_189.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.334579,
+      "pred_sev": 0.364899
+    },
+    {
+      "name": "grape_downy_mildew_191.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.33345,
+      "pred_sev": 0.185474
+    },
+    {
+      "name": "grape_downy_mildew_192.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.054504,
+      "pred_sev": 0.026329
+    },
+    {
+      "name": "grape_downy_mildew_193.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.151276,
+      "pred_sev": 0.036934
+    },
+    {
+      "name": "grape_downy_mildew_199.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.138973,
+      "pred_sev": 0.056473
+    },
+    {
+      "name": "grape_downy_mildew_2.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.347839,
+      "pred_sev": 0.540901
+    },
+    {
+      "name": "grape_downy_mildew_201.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.2481,
+      "pred_sev": 0.052486
+    },
+    {
+      "name": "grape_downy_mildew_204.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.231197,
+      "pred_sev": 0.164505
+    },
+    {
+      "name": "grape_downy_mildew_206.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.357464,
+      "pred_sev": 0.103466
+    },
+    {
+      "name": "grape_downy_mildew_208.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.270863,
+      "pred_sev": 0.03199
+    },
+    {
+      "name": "grape_downy_mildew_21.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.033646,
+      "pred_sev": 0.016258
+    },
+    {
+      "name": "grape_downy_mildew_211.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.411133,
+      "pred_sev": 0.065361
+    },
+    {
+      "name": "grape_downy_mildew_212.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.102417,
+      "pred_sev": 0.005173
+    },
+    {
+      "name": "grape_downy_mildew_214.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.045765,
+      "pred_sev": 0.067692
+    },
+    {
+      "name": "grape_downy_mildew_215.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.060966,
+      "pred_sev": 0.028797
+    },
+    {
+      "name": "grape_downy_mildew_218.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.172379,
+      "pred_sev": 0.175152
+    },
+    {
+      "name": "grape_downy_mildew_221.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.144051,
+      "pred_sev": 0.033916
+    },
+    {
+      "name": "grape_downy_mildew_225.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.102215,
+      "pred_sev": 0.128658
+    },
+    {
+      "name": "grape_downy_mildew_228.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.362568,
+      "pred_sev": 0.487892
+    },
+    {
+      "name": "grape_downy_mildew_232.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.257259,
+      "pred_sev": 0.114525
+    },
+    {
+      "name": "grape_downy_mildew_243.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.594158,
+      "pred_sev": 0.304932
+    },
+    {
+      "name": "grape_downy_mildew_244.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.229935,
+      "pred_sev": 0.072376
+    },
+    {
+      "name": "grape_downy_mildew_247.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.138206,
+      "pred_sev": 0.012142
+    },
+    {
+      "name": "grape_downy_mildew_248.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.329018,
+      "pred_sev": 0.456062
+    },
+    {
+      "name": "grape_downy_mildew_25.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.308285,
+      "pred_sev": 0.095512
+    },
+    {
+      "name": "grape_downy_mildew_256.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.244949,
+      "pred_sev": 0.250404
+    },
+    {
+      "name": "grape_downy_mildew_258.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.102505,
+      "pred_sev": 0.0368
+    },
+    {
+      "name": "grape_downy_mildew_261.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.317776,
+      "pred_sev": 0.063278
+    },
+    {
+      "name": "grape_downy_mildew_269.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157902,
+      "pred_sev": 0.019882
+    },
+    {
+      "name": "grape_downy_mildew_27.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.352036,
+      "pred_sev": 0.259876
+    },
+    {
+      "name": "grape_downy_mildew_274.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.269657,
+      "pred_sev": 0.294334
+    },
+    {
+      "name": "grape_downy_mildew_277.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.097549,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "grape_downy_mildew_36.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.699501,
+      "pred_sev": 0.486954
+    },
+    {
+      "name": "grape_downy_mildew_37.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.187,
+      "pred_sev": 0.085793
+    },
+    {
+      "name": "grape_downy_mildew_40.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.620247,
+      "pred_sev": 0.638058
+    },
+    {
+      "name": "grape_downy_mildew_50.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.193771,
+      "pred_sev": 0.152248
+    },
+    {
+      "name": "grape_downy_mildew_55.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.056599,
+      "pred_sev": 0.011528
+    },
+    {
+      "name": "grape_downy_mildew_56.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.503761,
+      "pred_sev": 0.36808
+    },
+    {
+      "name": "grape_downy_mildew_57.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.20298,
+      "pred_sev": 0.152546
+    },
+    {
+      "name": "grape_downy_mildew_6.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.080917,
+      "pred_sev": 0.171902
+    },
+    {
+      "name": "grape_downy_mildew_63.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.096901,
+      "pred_sev": 0.010784
+    },
+    {
+      "name": "grape_downy_mildew_65.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.052334,
+      "pred_sev": 0.019638
+    },
+    {
+      "name": "grape_downy_mildew_68.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.203186,
+      "pred_sev": 0.03384
+    },
+    {
+      "name": "grape_downy_mildew_69.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.067383,
+      "pred_sev": 0.041237
+    },
+    {
+      "name": "grape_downy_mildew_72.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.545753,
+      "pred_sev": 0.464478
+    },
+    {
+      "name": "grape_downy_mildew_73.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.185703,
+      "pred_sev": 0.078094
+    },
+    {
+      "name": "grape_downy_mildew_74.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.440907,
+      "pred_sev": 0.01685
+    },
+    {
+      "name": "grape_downy_mildew_76.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.459156,
+      "pred_sev": 0.352409
+    },
+    {
+      "name": "grape_downy_mildew_79.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.255554,
+      "pred_sev": 0.095249
+    },
+    {
+      "name": "grape_downy_mildew_8.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.093216,
+      "pred_sev": 0.003914
+    },
+    {
+      "name": "grape_downy_mildew_80.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.386383,
+      "pred_sev": 0.258244
+    },
+    {
+      "name": "grape_downy_mildew_83.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.207829,
+      "pred_sev": 0.051704
+    },
+    {
+      "name": "grape_downy_mildew_85.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.12225,
+      "pred_sev": 0.162205
+    },
+    {
+      "name": "grape_downy_mildew_86.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.102074,
+      "pred_sev": 0.010452
+    },
+    {
+      "name": "grape_downy_mildew_87.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.431473,
+      "pred_sev": 0.293724
+    },
+    {
+      "name": "grape_downy_mildew_88.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.554184,
+      "pred_sev": 0.446228
+    },
+    {
+      "name": "grape_downy_mildew_93.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.638737,
+      "pred_sev": 0.603024
+    },
+    {
+      "name": "grape_downy_mildew_96.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.316654,
+      "pred_sev": 0.084957
+    },
+    {
+      "name": "grape_downy_mildew_97.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.137615,
+      "pred_sev": 0.122345
+    },
+    {
+      "name": "grape_downy_mildew_google_0000.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.145351,
+      "pred_sev": 0.133804
+    },
+    {
+      "name": "grape_downy_mildew_google_0003.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.083237,
+      "pred_sev": 0.064217
+    },
+    {
+      "name": "grape_downy_mildew_google_0004.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.368595,
+      "pred_sev": 0.276112
+    },
+    {
+      "name": "grape_downy_mildew_google_0010.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.083973,
+      "pred_sev": 0.134693
+    },
+    {
+      "name": "grape_downy_mildew_google_0012.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.576012,
+      "pred_sev": 0.316399
+    },
+    {
+      "name": "grape_downy_mildew_google_0016.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.010757,
+      "pred_sev": 0.018368
+    },
+    {
+      "name": "grape_downy_mildew_google_0019.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.315437,
+      "pred_sev": 0.005241
+    },
+    {
+      "name": "grape_downy_mildew_google_0023.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.039204,
+      "pred_sev": 0.021893
+    },
+    {
+      "name": "grape_downy_mildew_google_0025.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.156609,
+      "pred_sev": 0.13168
+    },
+    {
+      "name": "grape_downy_mildew_google_0027.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.084759,
+      "pred_sev": 0.057285
+    },
+    {
+      "name": "grape_downy_mildew_google_0036.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.12867,
+      "pred_sev": 0.001167
+    },
+    {
+      "name": "grape_downy_mildew_google_0044.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.078728,
+      "pred_sev": 0.039337
+    },
+    {
+      "name": "grape_downy_mildew_google_0046.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.232925,
+      "pred_sev": 0.355469
+    },
+    {
+      "name": "grape_downy_mildew_google_0048.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.009499,
+      "pred_sev": 0.018929
+    },
+    {
+      "name": "grape_downy_mildew_google_0054.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.07589,
+      "pred_sev": 0.064198
+    },
+    {
+      "name": "grape_downy_mildew_google_0060.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.299652,
+      "pred_sev": 0.117344
+    },
+    {
+      "name": "grape_downy_mildew_google_0071.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.125034,
+      "pred_sev": 0.045013
+    },
+    {
+      "name": "grape_downy_mildew_google_0072.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.299484,
+      "pred_sev": 0.208736
+    },
+    {
+      "name": "grape_downy_mildew_google_0078.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.220913,
+      "pred_sev": 0.584358
+    },
+    {
+      "name": "grape_downy_mildew_google_0079.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.535557,
+      "pred_sev": 0.501511
+    },
+    {
+      "name": "grape_downy_mildew_google_0086.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157425,
+      "pred_sev": 0.511555
+    },
+    {
+      "name": "grape_downy_mildew_google_0087.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.389191,
+      "pred_sev": 0.294228
+    },
+    {
+      "name": "grape_downy_mildew_google_0098.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.527653,
+      "pred_sev": 0.070293
+    },
+    {
+      "name": "grape_downy_mildew_google_0109.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.130451,
+      "pred_sev": 0.124889
+    },
+    {
+      "name": "grape_downy_mildew_google_0111.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.28323,
+      "pred_sev": 0.044533
+    },
+    {
+      "name": "grape_downy_mildew_google_0113.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.444538,
+      "pred_sev": 0.286377
+    },
+    {
+      "name": "grape_downy_mildew_google_0117.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.192074,
+      "pred_sev": 0.011528
+    },
+    {
+      "name": "grape_downy_mildew_google_0125.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.340649,
+      "pred_sev": 0.474316
+    },
+    {
+      "name": "grape_downy_mildew_google_0128.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.016075,
+      "pred_sev": 0.005161
+    },
+    {
+      "name": "grape_downy_mildew_google_0132.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.211697,
+      "pred_sev": 0.216049
+    },
+    {
+      "name": "grape_downy_mildew_google_0137.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.013733,
+      "pred_sev": 0.014198
+    },
+    {
+      "name": "grape_downy_mildew_google_0140.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.223083,
+      "pred_sev": 0.063137
+    },
+    {
+      "name": "grape_downy_mildew_google_0158.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.189728,
+      "pred_sev": 0.087826
+    },
+    {
+      "name": "grape_downy_mildew_google_0161.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.121529,
+      "pred_sev": 0.103184
+    },
+    {
+      "name": "grape_downy_mildew_google_0163.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.25074,
+      "pred_sev": 0.1726
+    },
+    {
+      "name": "grape_downy_mildew_google_0166.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.153545,
+      "pred_sev": 0.069614
+    },
+    {
+      "name": "grape_downy_mildew_google_0171.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.13802,
+      "pred_sev": 0.068268
+    },
+    {
+      "name": "grape_downy_mildew_google_0177.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.237751,
+      "pred_sev": 0.011799
+    },
+    {
+      "name": "grape_downy_mildew_google_0178.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.13271,
+      "pred_sev": 0.089516
+    },
+    {
+      "name": "grape_downy_mildew_google_0180.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.1343,
+      "pred_sev": 0.459038
+    },
+    {
+      "name": "grape_downy_mildew_google_0187.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.400391,
+      "pred_sev": 0.278767
+    },
+    {
+      "name": "grape_downy_mildew_google_0192.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.003021,
+      "pred_sev": 0.003941
+    },
+    {
+      "name": "grape_downy_mildew_google_0196.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.015781,
+      "pred_sev": 3.8e-05
+    },
+    {
+      "name": "grape_downy_mildew_google_0199.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.157322,
+      "pred_sev": 0.001183
+    },
+    {
+      "name": "grape_downy_mildew_google_0200.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.143406,
+      "pred_sev": 0.016228
+    },
+    {
+      "name": "grape_downy_mildew_google_0219.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.075592,
+      "pred_sev": 0.035728
+    },
+    {
+      "name": "grape_downy_mildew_google_0225.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.391159,
+      "pred_sev": 0.304161
+    },
+    {
+      "name": "grape_downy_mildew_google_0232.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.202839,
+      "pred_sev": 0.161774
+    },
+    {
+      "name": "grape_downy_mildew_google_0255.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.099926,
+      "pred_sev": 0.044113
+    },
+    {
+      "name": "grape_downy_mildew_google_0261.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.069901,
+      "pred_sev": 0.06282
+    },
+    {
+      "name": "grape_downy_mildew_google_0264.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.419769,
+      "pred_sev": 0.018829
+    },
+    {
+      "name": "grape_downy_mildew_google_0313.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.48008,
+      "pred_sev": 0.451622
+    },
+    {
+      "name": "grape_downy_mildew_google_0319.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.071472,
+      "pred_sev": 0.031826
+    },
+    {
+      "name": "grape_downy_mildew_google_0350.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.838184,
+      "pred_sev": 0.230484
+    },
+    {
+      "name": "grape_downy_mildew_google_0360.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.088032,
+      "pred_sev": 0.011948
+    },
+    {
+      "name": "grape_downy_mildew_google_0379.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.600346,
+      "pred_sev": 0.306042
+    },
+    {
+      "name": "grape_downy_mildew_google_0406.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.293903,
+      "pred_sev": 0.285522
+    },
+    {
+      "name": "grape_downy_mildew_google_0466.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.585285,
+      "pred_sev": 0.327831
+    },
+    {
+      "name": "grape_downy_mildew_121.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.230804,
+      "pred_sev": 0.03336
+    },
+    {
+      "name": "grape_downy_mildew_150.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.49374,
+      "pred_sev": 0.313553
+    },
+    {
+      "name": "grape_downy_mildew_161.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.034706,
+      "pred_sev": 0.014416
+    },
+    {
+      "name": "grape_downy_mildew_162.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.104256,
+      "pred_sev": 0.024178
+    },
+    {
+      "name": "grape_downy_mildew_178.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.072426,
+      "pred_sev": 0.055122
+    },
+    {
+      "name": "grape_downy_mildew_194.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.075771,
+      "pred_sev": 0.024639
+    },
+    {
+      "name": "grape_downy_mildew_220.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.220779,
+      "pred_sev": 0.235352
+    },
+    {
+      "name": "grape_downy_mildew_230.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.198589,
+      "pred_sev": 0.017448
+    },
+    {
+      "name": "grape_downy_mildew_231.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.110905,
+      "pred_sev": 0.006931
+    },
+    {
+      "name": "grape_downy_mildew_260.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.131401,
+      "pred_sev": 0.161293
+    },
+    {
+      "name": "grape_downy_mildew_266.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.259769,
+      "pred_sev": 0.068504
+    },
+    {
+      "name": "grape_downy_mildew_28.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.681248,
+      "pred_sev": 0.630157
+    },
+    {
+      "name": "grape_downy_mildew_google_0034.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.208309,
+      "pred_sev": 0.444351
+    },
+    {
+      "name": "grape_downy_mildew_google_0115.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.293556,
+      "pred_sev": 0.311623
+    },
+    {
+      "name": "grape_downy_mildew_google_0122.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.10041,
+      "pred_sev": 0.072636
+    },
+    {
+      "name": "grape_downy_mildew_google_0157.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.121998,
+      "pred_sev": 0.107437
+    },
+    {
+      "name": "grape_downy_mildew_google_0184.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.250576,
+      "pred_sev": 0.220306
+    },
+    {
+      "name": "grape_downy_mildew_google_0212.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.053909,
+      "pred_sev": 0.061394
+    },
+    {
+      "name": "grape_downy_mildew_google_0231.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.041012,
+      "pred_sev": 0.013668
+    },
+    {
+      "name": "grape_downy_mildew_google_0242.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.139397,
+      "pred_sev": 0.069973
+    },
+    {
+      "name": "grape_downy_mildew_google_0365.jpg",
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "gt_sev": 0.170956,
+      "pred_sev": 0.145103
+    }
+  ]
+}
