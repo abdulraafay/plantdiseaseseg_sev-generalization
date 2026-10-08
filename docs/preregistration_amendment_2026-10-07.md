@@ -77,6 +77,29 @@ disease be read as a trend: if the middle band sits between the other two, the
 effect is monotone in data size; if it does not, the effect is not a simple
 function of data size.
 
+## Decision (8 October 2026) — complete the full sweep
+
+The pilot's trend was reviewed on 19 of 21 folds and the decision was to **run
+all 58 classes**. Reasoning:
+
+- The pilot showed a **non-monotone** pattern (rarest −0.78, median +0.15,
+  highest −0.88), which is *not* a data-size effect: the highest band contains
+  two Wheat diseases, both strongly negative, and Wheat is a known-hard crop
+  from the crop-shift experiment. Removing Wheat lifts that band to +0.19.
+- A stratified sample cannot support an unbiased average, and the headline
+  comparison against crop-shift needs one.
+- Crop identity confounds the data-size bands, and only the full sweep can
+  separate them.
+
+The 37 remaining folds therefore move from `pending` to `ready` (full tier).
+Status at the decision point: 8 folds done before the pilot, 19 added by the
+pilot, **31 remaining**.
+
+**Correction.** The `n_test` column above used the *standard split's* test
+counts. The LDO test set is actually **all images of the held-out disease**
+(50–209), not the standard-split subset (10–64). The selection rule is
+unaffected; only the description was wrong.
+
 ## What this sample can and cannot support
 
 - **Can**: a statement about the *trend* of disease-shift severity cost across the
