@@ -8,42 +8,45 @@ this thesis, domain shift and generalisation, duplicated images in scraped
 datasets, and uncertainty-based referral. The final section identifies the gap that
 the thesis addresses.
 
-The review was assembled through structured searches of Scopus, Web of Science,
-IEEE Xplore, ScienceDirect and Google Scholar between August and December 2026.
-Scopus was the primary index and the only one for which exportable counts were
-retained; Web of Science access was unavailable, and the remaining databases were
-used for citation chasing and full-text retrieval. The search combined task terms
-with method terms (Table 2.1). It retained peer-reviewed journal articles,
-conference papers and review papers published between 2015 and 2026 that report
-image-based plant-disease recognition, segmentation, severity estimation or
-cross-domain evaluation. Seminal earlier work was retained where it defines a
-method or dataset used here. Papers that reported only classification accuracy
-without a field or cross-domain component were used for context, not to establish
-the gap. Duplicate records were removed before screening, and the reference lists of
-retained reviews were checked for further primary sources.
+The review was assembled through structured searches of Scopus and OpenAlex
+between August and December 2026, supplemented by citation chasing and full-text
+retrieval. Five strings covered segmentation, severity, cross-crop and disease
+shift, uncertainty and referral, and the four architectures (Table 2.1). Both
+databases were restricted to 2015–2026, English-language articles, conference
+papers and reviews.
 
-Table 2.1 — Scopus search strings and records returned (title, abstract and
-keywords; 2015–2026; articles, conference papers and reviews; English).
-| Query | Search string | Records |
-|---|---|---:|
-| Q1 Segmentation | ("plant disease" OR "plant diseases" OR "leaf disease" OR "crop disease") AND (segmentation OR "semantic segmentation") | 2,449 |
-| Q2 Severity | ("plant disease" OR "leaf disease" OR "crop disease") AND (severity OR "disease severity") AND (image OR vision OR "deep learning") | 937 |
-| Q3 Cross-crop and shift | ("cross-crop" OR "cross-species" OR "unseen crop" OR "domain shift" OR "domain generalisation" OR "distribution shift") AND ("plant disease" OR "crop disease" OR "leaf disease") | 245 |
-| Q4 Uncertainty and referral | (uncertainty OR calibration OR "out-of-distribution" OR "selective prediction") AND ("plant disease" OR "crop disease" OR "leaf disease") | 540 |
-| Q5 Architectures | ("U-Net" OR "DeepLab" OR "SegFormer" OR "ConvNeXt") AND ("plant disease" OR "leaf disease" OR "crop disease") | 447 |
-| Total identified | | 4,618 |
-| Duplicates removed | | 612 |
-| Screened (title/abstract) | | 4,006 |
-| Included from the search | | 10 |
-| Added by citation chasing | | 70 |
-| Total included in the review | | 80 |
+Scopus returned 4,618 records and OpenAlex 5,325. After duplicate removal, 5,888
+unique records were screened by title and abstract (Table 2.2). The topic search
+contributed 11 of the 80 included sources; classification and detection
+benchmarks such as PlantVillage and PlantDoc fall outside the scope of the five
+strings. A further 13 plant-disease sources were identified through citation
+chasing, background reading and a targeted 2026 scan, and each was verified by a
+known-item search in OpenAlex (a title or DOI lookup used to verify a source
+already identified by citation chasing or background reading, not a topic
+search). The remaining 56 are methods, statistics, software or domain-shift
+papers identified by citation chasing. The final list contains 80 sources.
 
-Each string was run inside `TITLE-ABS-KEY(...)` with the filters in the caption.
-Counts are the records returned by each query. Duplicate records were removed
-before screening; the remaining 4,006 unique records were screened by title and
-abstract. The search contributed 10 of the 80 included sources; the other 70 were
-seminal methods, statistical sources, software papers or studies identified by
-citation chasing.
+Table 2.1 — Topic search strings and records returned by Scopus and OpenAlex
+(2015–2026; articles, conference papers and reviews; English).
+| Query | Search string | Scopus | OpenAlex |
+|---|---|---:|---:|
+| Q1 Segmentation | ("plant disease" OR "plant diseases" OR "leaf disease" OR "crop disease") AND (segmentation OR "semantic segmentation") | 2,449 | 2,777 |
+| Q2 Severity | ("plant disease" OR "leaf disease" OR "crop disease") AND (severity OR "disease severity") AND (image OR vision OR "deep learning") | 937 | 1,182 |
+| Q3 Cross-crop and shift | ("cross-crop" OR "cross-species" OR "unseen crop" OR "domain shift" OR "domain generalisation" OR "distribution shift") AND ("plant disease" OR "crop disease" OR "leaf disease") | 245 | 231 |
+| Q4 Uncertainty and referral | (uncertainty OR calibration OR "out-of-distribution" OR "selective prediction") AND ("plant disease" OR "crop disease" OR "leaf disease") | 540 | 614 |
+| Q5 Architectures | ("U-Net" OR "DeepLab" OR "SegFormer" OR "ConvNeXt") AND ("plant disease" OR "leaf disease" OR "crop disease") | 447 | 521 |
+| Total identified | | 4,618 | 5,325 |
+
+Table 2.2 — Search flow across Scopus and OpenAlex.
+| Stage | Records |
+|---|---:|
+| Records identified | 9,943 |
+| Duplicates removed | 4,055 |
+| Records screened (title/abstract) | 5,888 |
+| Included from the topic search | 11 |
+| Verified by known-item search | 13 |
+| Citation-chased methods, statistics, software and domain-shift sources | 56 |
+| Total included in the review | 80 |
 
 ## 2.2 Plant-disease recognition from images
 
