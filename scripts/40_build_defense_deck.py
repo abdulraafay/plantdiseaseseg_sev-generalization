@@ -140,14 +140,14 @@ accent.fill.solid(); accent.fill.fore_color.rgb = TEAL; accent.line.fill.backgro
 text(s, 1.18, 1.10, 11.2, 1.9,
      "Cross-Crop Generalisation of Deep Segmentation for Plant-Disease Localisation and Severity Estimation",
      34, True, WHITE, spacing=1.02)
-text(s, 1.18, 3.25, 10.8, 0.45, "Final video presentation  ·  MSc Research Project",
-     18, False, RGBColor(0xBD, 0xD7, 0xEE))
-text(s, 1.18, 4.15, 7.0, 0.45, "Syed Abdul Raafay", 20, True, WHITE)
+text(s, 1.18, 3.25, 10.8, 0.45, "Final video presentation  ·  Master of Science in Machine Learning and AI",
+     17, False, RGBColor(0xBD, 0xD7, 0xEE))
+text(s, 1.18, 4.15, 8.8, 0.45, "Syed Abdul Raafay  ·  Student ID 1229743", 18, True, WHITE)
 text(s, 1.18, 4.65, 8.0, 0.38, "Supervisor: Dr Gunjan Chhabra", 14, False, RGBColor(0xBD, 0xD7, 0xEE))
 text(s, 1.18, 5.05, 9.0, 0.38,
      "School of Computer Science and Mathematics  ·  Liverpool John Moores University  ·  December 2026",
      11, False, RGBColor(0xA9, 0xC4, 0xDF))
-notes(s, "Hello. My name is Syed Abdul Raafay. My thesis asks a practical question: when a segmentation model is deployed on a crop it has never seen, does the severity number it produces still mean anything? The short answer is that the mask travels much better than the number. I will show how I tested that, why it happens, and what it means for deployment.")
+notes(s, "Hello. My name is Syed Abdul Raafay, student ID 1229743. My thesis asks a practical question: when a segmentation model is deployed on a crop it has never seen, does the severity number it produces still mean anything? The short answer is that the mask travels much better than the number. I will show how I tested that, why it happens, and what it means for deployment.")
 
 
 # ---------------------------------------------------------------- 2 problem
@@ -511,7 +511,7 @@ text(s, 1.00, 6.33, 11.35, 0.45,
      "No single lever fixes severity. The honest answer is validation on the deployment crop, not a bigger model.",
      13, True, GREEN, anchor=MSO_ANCHOR.MIDDLE)
 footer(s, 11)
-notes(s, "What helps? Capacity helps: ConvNeXt-B lifts the cross-crop R² from 0.163 to 0.347 and removes the negative folds, but it does not close the gap. Augmentation does not help here: A0 beats A1 beats A2, though the ablation is a single-seed screen and A2 is the weakest rung used in the headline. Pretraining matters under a matched budget: the from-scratch model has a negative R² in-domain and −1.61 cross-crop. Uncertainty gives a moderate triage signal: AUROC 0.66–0.70, 1.7× enrichment at a 5% review budget, and a 23% cut in retained-image MAE at 50%, against 0% for random and 75–78% for an oracle. It is a triage tool, not a solution.")
+notes(s, "What helps? Capacity helps: ConvNeXt-B lifts the cross-crop R² from 0.163 to 0.347 and removes the negative folds, but it does not close the gap. Augmentation did not help in this setup: A0 beats A1 beats A2, though the ablation is a single-seed screen and A2 is the weakest rung used in the headline. Pretraining matters under a matched budget: the from-scratch model has a negative R² in-domain and −1.61 cross-crop. Uncertainty gives a moderate triage signal: AUROC 0.66–0.70, 1.7× enrichment at a 5% review budget, and a 23% cut in retained-image MAE at 50%, against 0% for random and 75–78% for an oracle. It is a triage tool, not a solution.")
 
 
 # ---------------------------------------------------------------- 12 conclusion
@@ -543,7 +543,7 @@ text(s, 0.72, 6.65, 11.9, 0.25,
      "The contribution is the combination: corpus, controlled comparison, mechanism and referral.",
      9, False, GRAY, italic=True)
 footer(s, 12)
-notes(s, "So the answers are: RQ1, localisation transfers on average, but it is weakest on small lesions. RQ2, severity does not; it is compressed toward the mean. RQ3, capacity helps, augmentation does not, pretraining matters. RQ4, uncertainty gives a moderate referral signal. The contribution is the cleaned corpus, the controlled four-arm comparison, the separation of localisation from severity, the mechanism, and the referral analysis. Five objectives are met; the sixth is partly met.")
+notes(s, "So the answers are: RQ1, localisation transfers on average, but it is weakest on small lesions. RQ2, severity does not; it is compressed toward the mean. RQ3, capacity helps, augmentation did not help in this setup, pretraining matters. RQ4, uncertainty gives a moderate referral signal. The contribution is the cleaned corpus, the controlled four-arm comparison, the separation of localisation from severity, the mechanism, and the referral analysis. Five objectives are met; the sixth is partly met.")
 
 
 # ---------------------------------------------------------------- 13 reflection

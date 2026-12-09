@@ -1,4 +1,4 @@
-# Final video defence — shooting script (v52)
+# Final video defence — shooting script (v53)
 
 **Thesis:** *Cross-Crop Generalisation of Deep Segmentation for Plant-Disease Localisation and Severity Estimation*
 **Presenter:** Syed Abdul Raafay
@@ -53,11 +53,11 @@
 
 ### Slide 1 — Title (0:00–0:40)
 
-**On screen:** thesis title, your name, supervisor, school, date.
+**On screen:** thesis title, your name, student ID, programme, supervisor, school, date.
 
 **Say:**
 
-> Hello. My name is Syed Abdul Raafay. My thesis asks a practical question: when a segmentation model is deployed on a crop it has never seen, does the severity number it produces still mean anything?
+> Hello. My name is Syed Abdul Raafay, student ID 1229743. My thesis asks a practical question: when a segmentation model is deployed on a crop it has never seen, does the severity number it produces still mean anything?
 >
 > The short answer is that the mask travels much better than the number. I will show how I tested that, why it happens, and what it means for deployment.
 
@@ -217,7 +217,7 @@
 
 > What helps? Capacity helps. ConvNeXt-B lifts the cross-crop R-squared from 0.163 to 0.347 and removes the negative folds, but it does not close the gap.
 >
-> Augmentation does not help here. A0 beats A1 beats A2: 0.346, 0.273, 0.210. The ablation is a single-seed screen, so I report it as a screen, not a definitive test.
+> Augmentation did not help in this setup. A0 beats A1 beats A2: 0.346, 0.273, 0.210. The ablation is a single-seed screen, so I report it as a screen, not a definitive test.
 >
 > Pretraining matters under a matched budget. The from-scratch model has a negative R-squared in-domain and minus 1.61 cross-crop. Uncertainty gives a moderate triage signal: AUROC 0.66 to 0.70, 1.7 times enrichment at a 5 percent review budget, and a 23 percent cut in retained-image MAE at 50 percent, against 0 percent for random and 75 to 78 percent for an oracle. It is a triage tool, not a solution.
 
@@ -231,7 +231,7 @@
 
 **Say:**
 
-> So the answers are: RQ1, localisation transfers on average, but it is weakest on small lesions. RQ2, severity does not; it is compressed toward the mean. RQ3, capacity helps, augmentation does not, pretraining matters. RQ4, uncertainty gives a moderate referral signal.
+> So the answers are: RQ1, localisation transfers on average, but it is weakest on small lesions. RQ2, severity does not; it is compressed toward the mean. RQ3, capacity helps, augmentation did not help in this setup, pretraining matters. RQ4, uncertainty gives a moderate referral signal.
 >
 > The contribution is the cleaned corpus, the controlled four-arm comparison, the separation of localisation from severity, the mechanism, and the referral analysis.
 >
@@ -273,7 +273,7 @@
 | 8 | In-domain works | Dice 0.74–0.81 · R² 0.65–0.78 |
 | 9 | Localisation survives; severity does not | 0.755 → 0.656 · 0.484 → 0.163 · 4/14 |
 | 10 | Compressed, not offset | 0.917 · 0.729 → 0.859 · ρ +0.962 |
-| 11 | Capacity helps; augmentation does not | 0.163 → 0.347 · A0>A1>A2 |
+| 11 | Capacity helps; augmentation did not help here | 0.163 → 0.347 · A0>A1>A2 |
 | 12 | Answers and contribution | 0.755→0.656 · 0.484→0.163 |
 | 13 | Limits, next steps, lesson | 339 · one seed · 9 folds |
 
