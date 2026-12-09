@@ -265,7 +265,7 @@ Zhao, C., Li, C., Wang, X., Wu, X., Du, Y., Chai, H., Cai, T., Xiang, H. and Jia
 
 # Appendix B: Ethics and Data-Use Statement
 
-This study used only the public PlantSeg v7 release (Wei et al. 2026), available from Zenodo at https://doi.org/10.5281/zenodo.17719108, containing 7,774 in-the-wild image–mask pairs. The data descriptor states that the image data were licensed for free use in research and that the dataset is released under CC BY-NC 4.0. No human participants, personally identifiable information, animals, or primary data collection were involved; the study is a secondary analysis of a public, non-personal dataset. The dataset was used within the non-commercial terms of its licence, and all images reproduced in this thesis are attributed to Wei et al. (2026).
+This study used only the public PlantSeg v7 release (Wei et al. 2026), available from Zenodo at https://doi.org/10.5281/zenodo.17719108, containing 7,774 in-the-wild image–mask pairs. The data descriptor states that the image data were licensed for free use in research and that the dataset is released under CC BY-NC 4.0. No human participants, personally identifiable information, animals, or primary data collection were involved; the study is a secondary analysis of a public, non-personal dataset. The dataset was used within the non-commercial terms of its licence, and all images reproduced in this thesis are attributed to Wei et al. (2026). The release was accessed on 9 December 2026.
 
 As the dataset does not contain any human participants or personal data, it is therefore outside the scope of ethical review, and no ethical approval was required.
 
@@ -279,7 +279,7 @@ All training and evaluation ran on a single NVIDIA L40S GPU with 48 GB of memory
 under Linux (kernel 6.8), CUDA 13.0 and driver 595.91.07. The software stack was
 Python 3.11.10, PyTorch 2.14.1+cu130, torchvision 0.29.1, NumPy 2.4.6, SciPy
 1.17.1, pandas 3.0.6, Albumentations 2.0.8 and timm 1.0.30. The resolved environment
-is archived as `artifacts/environment.lock` in the project repository. The analysis code is available at https://github.com/abdulraafay/plantdiseaseseg_sev-generalization, and the PlantSeg v7 dataset is available at https://doi.org/10.5281/zenodo.17719108.
+is archived as `artifacts/environment.lock` in the project repository. The analysis code is available at https://github.com/abdulraafay/plantdiseaseseg_sev-generalization, and the PlantSeg v7 dataset is available at https://doi.org/10.5281/zenodo.17719108 (accessed 9 December 2026).
 
 The 111 completed runs used 88.7 GPU-hours in total. Every run wrote a resolved
 configuration, a status record and its evaluation output, so each number in

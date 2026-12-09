@@ -620,12 +620,13 @@ def add_declaration(doc: Document) -> None:
         "this thesis are available at "
         "https://github.com/abdulraafay/plantdiseaseseg_sev-generalization. "
         "The PlantSeg v7 dataset is available at "
-        "https://doi.org/10.5281/zenodo.17719108."
+        "https://doi.org/10.5281/zenodo.17719108. "
+        "Both resources were accessed on 9 December 2026."
     )
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     doc.add_paragraph()
     p = doc.add_paragraph()
-    r = p.add_run("Statement on the use of generative AI")
+    r = p.add_run("Statement on the use of AI")
     r.bold = True
     r.font.size = Pt(11)
     p = doc.add_paragraph()
@@ -633,7 +634,7 @@ def add_declaration(doc: Document) -> None:
         "Generative AI tools were used as support tools during this project, "
         "not as substitutes for the author's work. Their use was confined to "
         "language editing and grammar checking; exploratory literature "
-        "searches and summarisation, with every cited claim checked against "
+        "searches, with every cited claim checked against "
         "the primary source; exploring appropriate statistical tests and "
         "debugging analysis code; and checking formatting and consistency. "
         "No confidential, personal or unpublished third-party data were "
