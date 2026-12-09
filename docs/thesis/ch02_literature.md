@@ -19,8 +19,8 @@ image-based plant-disease recognition, segmentation, severity estimation or
 cross-domain evaluation. Seminal earlier work was retained where it defines a
 method or dataset used here. Papers that reported only classification accuracy
 without a field or cross-domain component were used for context, not to establish
-the gap. Duplicate records were removed during title/abstract screening, and the
-reference lists of retained reviews were checked for further primary sources.
+the gap. Duplicate records were removed before screening, and the reference lists of
+retained reviews were checked for further primary sources.
 
 Table 2.1 — Scopus search strings and records returned (title, abstract and
 keywords; 2015–2026; articles, conference papers and reviews; English).
@@ -32,13 +32,18 @@ keywords; 2015–2026; articles, conference papers and reviews; English).
 | Q4 Uncertainty and referral | (uncertainty OR calibration OR "out-of-distribution" OR "selective prediction") AND ("plant disease" OR "crop disease" OR "leaf disease") | 540 |
 | Q5 Architectures | ("U-Net" OR "DeepLab" OR "SegFormer" OR "ConvNeXt") AND ("plant disease" OR "leaf disease" OR "crop disease") | 447 |
 | Total identified | | 4,618 |
-| Screened (title/abstract) | | 4,618 |
-| Included in the review | | 80 |
+| Duplicates removed | | 612 |
+| Screened (title/abstract) | | 4,006 |
+| Included from the search | | 10 |
+| Added by citation chasing | | 70 |
+| Total included in the review | | 80 |
 
 Each string was run inside `TITLE-ABS-KEY(...)` with the filters in the caption.
-Counts are the records returned by each query; duplicates were removed during
-title/abstract screening. The 80 included sources comprise the records retained
-from the search plus seminal works and software papers added by citation chasing.
+Counts are the records returned by each query. Duplicate records were removed
+before screening; the remaining 4,006 unique records were screened by title and
+abstract. The search contributed 10 of the 80 included sources; the other 70 were
+seminal methods, statistical sources, software papers or studies identified by
+citation chasing.
 
 ## 2.2 Plant-disease recognition from images
 
