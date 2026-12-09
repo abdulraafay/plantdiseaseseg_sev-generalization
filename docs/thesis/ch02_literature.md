@@ -9,11 +9,13 @@ datasets, and uncertainty-based referral. The final section identifies the gap t
 the thesis addresses.
 
 The review was assembled through structured searches of Scopus and OpenAlex
-between August and December 2026, supplemented by citation chasing and full-text
-retrieval. Five strings covered segmentation, severity, cross-crop and disease
-shift, uncertainty and referral, and the four architectures (Table 2.1). Both
-databases were restricted to 2015–2026, English-language articles, conference
-papers and reviews.
+between August and December 2026. Five strings covered segmentation, severity,
+cross-crop and disease shift, uncertainty and referral, and the four architectures
+(Table 2.1). Both databases were restricted to 2015–2026, English-language
+articles, conference papers and reviews. Full texts were obtained through the
+publisher platforms and the LJMU library link resolver; IEEE Xplore and
+ScienceDirect supplied the IEEE and Elsevier papers, and the resolver routed the
+remaining publishers.
 
 Scopus returned 4,618 records and OpenAlex 5,325. After duplicate removal, 5,888
 unique records were screened by title and abstract (Table 2.2). The topic search
