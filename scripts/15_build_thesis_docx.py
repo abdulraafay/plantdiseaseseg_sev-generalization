@@ -613,7 +613,7 @@ def add_declaration(doc: Document) -> None:
         "qualification at this or any other university or other institute of "
         "learning."
     )
-    doc.add_paragraph(
+    p = doc.add_paragraph(
         "The work presented in this thesis is my own. Where I have consulted "
         "the work of others, it is clearly attributed. The experimental code, "
         "configuration files and result records that support every number in "
@@ -622,6 +622,7 @@ def add_declaration(doc: Document) -> None:
         "The PlantSeg v7 dataset is available at "
         "https://doi.org/10.5281/zenodo.17719108."
     )
+    p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     doc.add_paragraph()
     p = doc.add_paragraph()
     r = p.add_run("Statement on the use of generative AI")

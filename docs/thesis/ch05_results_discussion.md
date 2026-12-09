@@ -433,8 +433,9 @@ bias coefficient = 2 / (*v* + 1/*v* + *u*^2)                        (5.2)
 where the *scale shift* `v` in Equation 5.2 is the ratio of the two standard deviations (1 =
 perfect). The *location shift* `u` is the normalised difference of the two means
 (0 = perfect). CCC = 1 is perfect agreement, and a constant predictor gives
-CCC = 0. Bock et al. (2020) describe CCC above roughly 0.90 as excellent agreement
-in measurement science, and that threshold is used here.
+CCC = 0. Bock et al. (2020) report that CCC values above about 0.90 are often
+treated as excellent agreement in measurement science, while noting that other
+criteria are more conservative; that threshold is used here.
 
 Table 5.10 — Severity agreement (Lin's CCC) and its components per condition.
 | condition | CCC (95 % CI) | precision *r* | scale shift | location shift | bias coef |
@@ -558,7 +559,7 @@ as uncertain would be useful. The uncertainty analysis gave a moderate but
 positive answer.
 
 Table 5.12 — Uncertainty-based referral: AUROC by score and arm.
-| arm | AUROC (entropy) | AUROC (MSP) | AUROC (variance) | spearman(entropy, \|severity error\|) |
+| arm | AUROC (entropy) | AUROC (MSP) | AUROC (variance) | Spearman(entropy, \|severity error\|) |
 |---|---|---|---|---|
 | ConvNeXt-B (9 folds) | 0.664 [0.600, 0.723] | 0.635 [0.569, 0.697] | 0.622 [0.563, 0.681] | 0.338 |
 | DeepLabV3+ A0 (6 folds) | 0.697 [0.633, 0.747] | 0.664 [0.591, 0.718] | 0.615 [0.544, 0.669] | 0.372 |
@@ -596,6 +597,10 @@ Table 5.13 — Risk–coverage: severity MAE of retained images as the most unce
 | 20 % | 0.076 | 0.075 | 0.085 | 0.042 |
 | 30 % | 0.073 | 0.071 | 0.085 | 0.034 |
 | 50 % | 0.066 | 0.059 | 0.085 | 0.021 |
+
+Reductions are computed from unrounded fold means. For ConvNeXt-B the exact
+values are 0.0851 and 0.0658, a 22.7% reduction reported as 23%; recomputing
+from the rounded table values (0.085 and 0.066) gives 22%.
 
 The signal was crop-dependent. Entropy detected Corn (AUROC 0.80), Grape (0.76)
 and Tomato (0.73) well, but was near chance on Garlic (0.55) and Potato (0.50).
