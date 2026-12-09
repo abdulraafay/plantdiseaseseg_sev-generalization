@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7678114081134915,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2802.2,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 623,
+    "foreground_dice": 0.7678114081134915,
+    "miou": 0.4028761939212856,
+    "macc": 0.5842954388637094,
+    "mae": 0.07368730082749173,
+    "r2": 0.6600857271097612
+  }
+}

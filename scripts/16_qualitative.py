@@ -199,7 +199,7 @@ def main() -> None:
 
     outdir = PROJECT_ROOT / args.out
     outdir.mkdir(parents=True, exist_ok=True)
-    fig, axes = plt.subplots(len(examples), 3, figsize=(10.5, 3.6 * len(examples)))
+    fig, axes = plt.subplots(len(examples), 3, figsize=(8.8, 2.35 * len(examples)))
     for r, ex in enumerate(examples):
         panels = [("Input", ex["_img"]),
                   ("Ground truth", overlay(ex["_img"], ex["_gt"] != 0, GT_COLOUR)),
@@ -209,14 +209,14 @@ def main() -> None:
             ax.imshow(im)
             ax.set_xticks([]); ax.set_yticks([])
             if r == 0:
-                ax.set_title(title, fontsize=11)
+                ax.set_title(title, fontsize=12)
         axes[r, 0].set_ylabel(
             f"{ex['label']}\n{ex['fold']}\nsev {ex['gt']:.2f}→{ex['pred']:.2f}\n"
             f"fg Dice {ex['fg_dice']:.2f}\ncrop R² {ex['r2']:+.2f}",
-            fontsize=9, rotation=0, ha="right", va="center", labelpad=70)
+            fontsize=10.5, rotation=0, ha="right", va="center", labelpad=62)
     fig.suptitle("Cross-crop qualitative examples (held-out crop, never seen in training)",
                  fontsize=13)
-    fig.tight_layout(rect=(0.05, 0, 1, 0.98))
+    fig.tight_layout(rect=(0.07, 0, 1, 0.98))
     for ext in ("png", "pdf"):
         fig.savefig(outdir / f"qualitative_panel.{ext}", dpi=170)
     plt.close(fig)

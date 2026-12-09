@@ -1,0 +1,2058 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_angular_leaf_spot_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Cucumber::cucumber angular leaf spot"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 148,
+    "num_classes": 59,
+    "miou": 0.3658930700966079,
+    "mdice": 0.42256149486885847,
+    "macc": 0.41143358567255545,
+    "aacc": 0.49870872497558594,
+    "n_classes_present": 2,
+    "foreground_iou": 0.6353687747811505,
+    "foreground_dice": 0.7770342501081168,
+    "foreground_precision": 0.7479126063367384,
+    "foreground_recall": 0.8085156067309763,
+    "mae": 0.12393221984038481,
+    "r2": 0.499331437185461,
+    "bias": 0.03192058769432274,
+    "per_class": {
+      "iou": [
+        0.7317861401932158,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.8451229897377169,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.8228671713451109,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        23513586,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15283726,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Cucumber",
+          "n": 148,
+          "mae": 0.123932,
+          "mae_norm": 0.314598,
+          "mean_gt": 0.393938,
+          "mean_pred": 0.425858,
+          "bias": 0.031921
+        }
+      ],
+      "disease": [
+        {
+          "name": "cucumber angular leaf spot",
+          "n": 148,
+          "mae": 0.123932,
+          "mae_norm": 0.314598,
+          "mean_gt": 0.393938,
+          "mean_pred": 0.425858,
+          "bias": 0.031921
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.7768187810498587,
+      "lo": 0.7471022370723723,
+      "hi": 0.8052002250523315,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.3661441079608682,
+      "lo": 0.3513154270998786,
+      "hi": 0.38037565118014394,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.12373980741243105,
+      "lo": 0.1041432625538594,
+      "hi": 0.14385642038809285,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 0,
+      "n_eval": 148,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 15283726
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "cucumber_angular_leaf_spot_1.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.477562,
+      "pred_sev": 0.716969
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_130.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.478596,
+      "pred_sev": 0.591824
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_141.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.431065,
+      "pred_sev": 0.459637
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_154.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.837959,
+      "pred_sev": 0.876286
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_156.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.321884,
+      "pred_sev": 0.574272
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_172.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.219959,
+      "pred_sev": 0.258663
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_175.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.156784,
+      "pred_sev": 0.337696
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_20.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.097424,
+      "pred_sev": 0.354973
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_214.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.295712,
+      "pred_sev": 0.565075
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_217.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.532619,
+      "pred_sev": 0.552319
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_243.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.590065,
+      "pred_sev": 0.715023
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_261.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.383183,
+      "pred_sev": 0.269661
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_286.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.282181,
+      "pred_sev": 0.310173
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_292.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.109684,
+      "pred_sev": 0.181999
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_311.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.36298,
+      "pred_sev": 0.24659
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_328.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.496201,
+      "pred_sev": 0.227924
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_33.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.156372,
+      "pred_sev": 0.204494
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_41.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.716801,
+      "pred_sev": 0.663647
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_42.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.419994,
+      "pred_sev": 0.292446
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_48.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.049461,
+      "pred_sev": 0.14299
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_6.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.909538,
+      "pred_sev": 0.906544
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_7.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.137207,
+      "pred_sev": 0.08707
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_75.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.160683,
+      "pred_sev": 0.483562
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_79.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.53791,
+      "pred_sev": 0.175804
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_9.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.690117,
+      "pred_sev": 0.791622
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0018.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.381474,
+      "pred_sev": 0.091213
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0028.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.769897,
+      "pred_sev": 0.788662
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0043.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.385979,
+      "pred_sev": 0.656773
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0083.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.177883,
+      "pred_sev": 0.073215
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0116.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.154522,
+      "pred_sev": 0.079113
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_10.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.195312,
+      "pred_sev": 0.290718
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_104.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.429779,
+      "pred_sev": 0.94532
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_107.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.67918,
+      "pred_sev": 0.700264
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_11.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.238773,
+      "pred_sev": 0.408203
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_112.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.683544,
+      "pred_sev": 0.610477
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_12.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.616867,
+      "pred_sev": 0.557777
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_13.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.188049,
+      "pred_sev": 0.135422
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_132.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.618004,
+      "pred_sev": 0.715981
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_136.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.892262,
+      "pred_sev": 0.681747
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_138.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.865467,
+      "pred_sev": 0.867138
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_139.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.092442,
+      "pred_sev": 0.124035
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_142.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.675068,
+      "pred_sev": 0.532486
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_143.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.513515,
+      "pred_sev": 0.573109
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_145.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.649319,
+      "pred_sev": 0.459648
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_15.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.749443,
+      "pred_sev": 0.130737
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_150.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.159599,
+      "pred_sev": 0.115494
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_151.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.161221,
+      "pred_sev": 0.111813
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_153.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.028831,
+      "pred_sev": 0.265686
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_16.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.208702,
+      "pred_sev": 0.217842
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_160.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.494526,
+      "pred_sev": 0.636269
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_167.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.316914,
+      "pred_sev": 0.393055
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_17.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.239052,
+      "pred_sev": 0.565689
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_170.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.639847,
+      "pred_sev": 0.600704
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_174.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.410343,
+      "pred_sev": 0.512554
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_177.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.354156,
+      "pred_sev": 0.52169
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_18.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.088379,
+      "pred_sev": 0.073551
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_182.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.304943,
+      "pred_sev": 0.325974
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_188.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.382721,
+      "pred_sev": 0.449158
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_19.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.534504,
+      "pred_sev": 0.482441
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_191.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.842354,
+      "pred_sev": 0.868805
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_193.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.05658,
+      "pred_sev": 0.322594
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_197.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.051193,
+      "pred_sev": 0.385632
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_201.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.386246,
+      "pred_sev": 0.098164
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_202.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.064022,
+      "pred_sev": 0.057564
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_204.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.567902,
+      "pred_sev": 0.642864
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_205.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.54385,
+      "pred_sev": 0.579346
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_207.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.143726,
+      "pred_sev": 0.129246
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_219.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.222565,
+      "pred_sev": 0.307869
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_226.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.620796,
+      "pred_sev": 0.883125
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_229.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.833218,
+      "pred_sev": 0.866901
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_231.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.943596,
+      "pred_sev": 0.772465
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_232.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.044456,
+      "pred_sev": 0.252522
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_234.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.055874,
+      "pred_sev": 0.120392
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_242.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.318733,
+      "pred_sev": 0.574627
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_246.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.528572,
+      "pred_sev": 0.5676
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_25.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.035892,
+      "pred_sev": 0.162624
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_253.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.361294,
+      "pred_sev": 0.442516
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_255.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.677025,
+      "pred_sev": 0.757999
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_259.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.445251,
+      "pred_sev": 0.491642
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_26.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.465359,
+      "pred_sev": 0.799072
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_269.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.029732,
+      "pred_sev": 0.031349
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_28.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.25079,
+      "pred_sev": 0.302753
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_280.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.316998,
+      "pred_sev": 0.333366
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_290.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.548271,
+      "pred_sev": 0.630478
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_291.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.454903,
+      "pred_sev": 0.485115
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_295.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.111729,
+      "pred_sev": 0.047989
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_30.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.050522,
+      "pred_sev": 0.165966
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_303.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.13131,
+      "pred_sev": 0.242985
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_322.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.603355,
+      "pred_sev": 0.213936
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_35.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.549538,
+      "pred_sev": 0.586487
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_38.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.171516,
+      "pred_sev": 0.096024
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_39.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.390316,
+      "pred_sev": 0.349892
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_43.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.848598,
+      "pred_sev": 0.890968
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_47.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.483917,
+      "pred_sev": 0.629971
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_54.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.763725,
+      "pred_sev": 0.827274
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_55.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.512772,
+      "pred_sev": 0.635632
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_56.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.110279,
+      "pred_sev": 0.134201
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_57.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.070461,
+      "pred_sev": 0.502583
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_58.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.434032,
+      "pred_sev": 0.681545
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_60.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.422131,
+      "pred_sev": 0.373093
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_61.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.101105,
+      "pred_sev": 0.075867
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_64.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.480896,
+      "pred_sev": 0.469364
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_65.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.244671,
+      "pred_sev": 0.294674
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_67.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.130463,
+      "pred_sev": 0.170727
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_71.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.270969,
+      "pred_sev": 0.510429
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_73.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.264935,
+      "pred_sev": 0.171047
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_74.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.384872,
+      "pred_sev": 0.562115
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_76.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.355312,
+      "pred_sev": 0.51918
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_77.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.519852,
+      "pred_sev": 0.49749
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_78.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.44672,
+      "pred_sev": 0.38456
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_8.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.279438,
+      "pred_sev": 0.244411
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_80.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.584145,
+      "pred_sev": 0.601254
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_85.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.749374,
+      "pred_sev": 0.775864
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0000.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.026814,
+      "pred_sev": 0.294281
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0002.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.416664,
+      "pred_sev": 0.509487
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0010.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.064999,
+      "pred_sev": 0.161545
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0011.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.691929,
+      "pred_sev": 0.886963
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0014.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.263634,
+      "pred_sev": 0.420437
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0016.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.723972,
+      "pred_sev": 0.351189
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0023.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.025349,
+      "pred_sev": 0.040253
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0029.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.576252,
+      "pred_sev": 0.54496
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0035.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.207291,
+      "pred_sev": 0.175247
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0049.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.038685,
+      "pred_sev": 0.05415
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0050.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.520557,
+      "pred_sev": 0.754238
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0055.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.533085,
+      "pred_sev": 0.855274
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0069.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.661915,
+      "pred_sev": 0.611908
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0072.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.484436,
+      "pred_sev": 0.486156
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0073.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.728981,
+      "pred_sev": 0.694061
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0087.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.657883,
+      "pred_sev": 0.596889
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0092.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.623482,
+      "pred_sev": 0.567822
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0108.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.143116,
+      "pred_sev": 0.122791
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0117.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.127052,
+      "pred_sev": 0.059883
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0124.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.628963,
+      "pred_sev": 0.699253
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0129.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.429024,
+      "pred_sev": 0.224804
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_149.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.837841,
+      "pred_sev": 0.319382
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_152.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.038029,
+      "pred_sev": 0.123436
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_210.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.423996,
+      "pred_sev": 0.478062
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_230.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.214405,
+      "pred_sev": 0.193512
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_240.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.060642,
+      "pred_sev": 0.085049
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_247.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.194771,
+      "pred_sev": 0.282639
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_271.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.391235,
+      "pred_sev": 0.25423
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_340.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.091858,
+      "pred_sev": 0.057537
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_5.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.512783,
+      "pred_sev": 0.624943
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_50.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.092861,
+      "pred_sev": 0.400421
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_68.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.356495,
+      "pred_sev": 0.453636
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0008.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.86211,
+      "pred_sev": 0.906178
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0041.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.683075,
+      "pred_sev": 0.145172
+    },
+    {
+      "name": "cucumber_angular_leaf_spot_google_0084.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "gt_sev": 0.559998,
+      "pred_sev": 0.387871
+    }
+  ]
+}

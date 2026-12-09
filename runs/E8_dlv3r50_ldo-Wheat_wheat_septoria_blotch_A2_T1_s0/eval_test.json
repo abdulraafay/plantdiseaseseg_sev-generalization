@@ -1,0 +1,1904 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_septoria_blotch_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Wheat::wheat septoria blotch"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 126,
+    "num_classes": 59,
+    "miou": 0.4509331834497349,
+    "mdice": 0.4742007023183986,
+    "macc": 0.48459091904456586,
+    "aacc": 0.7739566621326265,
+    "n_classes_present": 2,
+    "foreground_iou": 0.6274362316581135,
+    "foreground_dice": 0.7710732002308317,
+    "foreground_precision": 0.8521350525222846,
+    "foreground_recall": 0.7040941719672466,
+    "mae": 0.05528053404792907,
+    "r2": 0.4707370418186483,
+    "bias": -0.034994821699838786,
+    "per_class": {
+      "iou": [
+        0.9018663668994698,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "dice": [
+        0.9484014046367972,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "recall": [
+        0.9691818380891317,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        26376784,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6653360,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Wheat",
+          "n": 126,
+          "mae": 0.055281,
+          "mae_norm": 0.274436,
+          "mean_gt": 0.201433,
+          "mean_pred": 0.166438,
+          "bias": -0.034995
+        }
+      ],
+      "disease": [
+        {
+          "name": "wheat septoria blotch",
+          "n": 126,
+          "mae": 0.055281,
+          "mae_norm": 0.274436,
+          "mean_gt": 0.201433,
+          "mean_pred": 0.166438,
+          "bias": -0.034995
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.7704908481166945,
+      "lo": 0.724252961891872,
+      "hi": 0.8088773582191818,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.45086877054450814,
+      "lo": 0.44029789915936,
+      "hi": 0.45983391973938376,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.05551961259993295,
+      "lo": 0.041097095277574325,
+      "hi": 0.07352657318115234,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 0,
+      "n_eval": 126,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 6653360
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "wheat_septoria_blotch_Baidu_0033.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.036968,
+      "pred_sev": 0.036942
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0098.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.242954,
+      "pred_sev": 0.213978
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0123.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.093292,
+      "pred_sev": 0.093861
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0044.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.242874,
+      "pred_sev": 0.205933
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0021.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.573055,
+      "pred_sev": 0.577229
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0049.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.381287,
+      "pred_sev": 0.34536
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0115.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.306446,
+      "pred_sev": 0.182529
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0309.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.182514,
+      "pred_sev": 0.134136
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (10).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.16502,
+      "pred_sev": 0.146584
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (12).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.116318,
+      "pred_sev": 0.125057
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (129).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.144028,
+      "pred_sev": 0.082203
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (130).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.839592,
+      "pred_sev": 0.101486
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (29).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.297745,
+      "pred_sev": 0.332218
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (35).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.005352,
+      "pred_sev": 0.008961
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (64).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.292599,
+      "pred_sev": 0.193485
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (18).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.191555,
+      "pred_sev": 0.154182
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (23).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.103058,
+      "pred_sev": 0.071632
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (27).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.22366,
+      "pred_sev": 0.132965
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0002.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.137829,
+      "pred_sev": 0.250927
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0003.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.215416,
+      "pred_sev": 0.397949
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0030.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.476295,
+      "pred_sev": 0.439438
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0034.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.094116,
+      "pred_sev": 0.155518
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0035.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.031063,
+      "pred_sev": 0.011902
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0049.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.051105,
+      "pred_sev": 0.092552
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0070.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.252987,
+      "pred_sev": 0.2262
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0075.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.340027,
+      "pred_sev": 0.415897
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0089.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.089855,
+      "pred_sev": 0.133472
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0092.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.260136,
+      "pred_sev": 0.288956
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0152.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.191723,
+      "pred_sev": 0.158386
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0003.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.347298,
+      "pred_sev": 0.202274
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0010.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.056847,
+      "pred_sev": 0.035282
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0011.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.01545,
+      "pred_sev": 0.013966
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0017.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.120033,
+      "pred_sev": 0.132057
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0018.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.247952,
+      "pred_sev": 0.171997
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0031.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.399063,
+      "pred_sev": 0.408875
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0035.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.293633,
+      "pred_sev": 0.175953
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0043.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.294605,
+      "pred_sev": 0.242397
+    },
+    {
+      "name": "wheat_septoria_blotch_Bing_0047.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.161629,
+      "pred_sev": 0.164272
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0005.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.361008,
+      "pred_sev": 0.375137
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0031.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.172134,
+      "pred_sev": 0.158215
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0034.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.101147,
+      "pred_sev": 0.02697
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0040.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.197762,
+      "pred_sev": 0.231224
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0150.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.249023,
+      "pred_sev": 0.167133
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0183.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.159199,
+      "pred_sev": 0.149216
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0197.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.250584,
+      "pred_sev": 0.222683
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0235.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.154926,
+      "pred_sev": 0.109829
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0272.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.026081,
+      "pred_sev": 0.02076
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0280.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.186981,
+      "pred_sev": 0.1908
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0336.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.041145,
+      "pred_sev": 0.028942
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0338.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.066963,
+      "pred_sev": 0.064945
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0340.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.046513,
+      "pred_sev": 0.040653
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0382.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.26429,
+      "pred_sev": 0.233795
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0391.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.019012,
+      "pred_sev": 0.014038
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (107).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.176571,
+      "pred_sev": 0.184631
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (11).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.029385,
+      "pred_sev": 0.047443
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (112).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.146267,
+      "pred_sev": 0.091427
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (114).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.351986,
+      "pred_sev": 0.339138
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (116).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.707352,
+      "pred_sev": 0.67239
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (118).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.192661,
+      "pred_sev": 0.160542
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (121).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.117409,
+      "pred_sev": 0.057156
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (122).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.091366,
+      "pred_sev": 0.073181
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (126).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.24054,
+      "pred_sev": 0.240845
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (127).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.042889,
+      "pred_sev": 0.034073
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (14).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.097748,
+      "pred_sev": 0.059166
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (23).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.28397,
+      "pred_sev": 0.245312
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (25).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.234978,
+      "pred_sev": 0.073421
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (30).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.174717,
+      "pred_sev": 0.086761
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (32).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.197132,
+      "pred_sev": 0.187424
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (33).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.032707,
+      "pred_sev": 0.034893
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (36).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.022076,
+      "pred_sev": 0.023018
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (38).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.061935,
+      "pred_sev": 0.061665
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (4).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.28051,
+      "pred_sev": 0.247391
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (40).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.247829,
+      "pred_sev": 0.239681
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (41).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.033047,
+      "pred_sev": 0.051792
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (42).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.136875,
+      "pred_sev": 0.217587
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (46).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.031673,
+      "pred_sev": 0.020466
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (47).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.032574,
+      "pred_sev": 0.041306
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (49).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.246803,
+      "pred_sev": 0.127998
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (5).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.33567,
+      "pred_sev": 0.29546
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (51).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.758686,
+      "pred_sev": 0.546947
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (52).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.372498,
+      "pred_sev": 0.246048
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (53).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.182438,
+      "pred_sev": 0.141109
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (54).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.11248,
+      "pred_sev": 0.026234
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (56).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.160091,
+      "pred_sev": 0.085129
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (6).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.013378,
+      "pred_sev": 0.019257
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (62).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.148457,
+      "pred_sev": 0.142498
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (65).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.259689,
+      "pred_sev": 0.170464
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (66).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.200603,
+      "pred_sev": 0.182781
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (7).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.059399,
+      "pred_sev": 0.101307
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (72).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.29921,
+      "pred_sev": 0.30648
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (73).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.094036,
+      "pred_sev": 0.058174
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (77).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.180561,
+      "pred_sev": 0.16243
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (78).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.094299,
+      "pred_sev": 0.071159
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (8).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.083706,
+      "pred_sev": 0.137379
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (82).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.305222,
+      "pred_sev": 0.305374
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (84).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.138794,
+      "pred_sev": 0.113194
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (88).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.155128,
+      "pred_sev": 0.159935
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (89).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.688725,
+      "pred_sev": 0.058907
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (9).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.220131,
+      "pred_sev": 0.133171
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (93).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.135666,
+      "pred_sev": 0.107822
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (95).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.177002,
+      "pred_sev": 0.12899
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (1).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.368229,
+      "pred_sev": 0.375137
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (10).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.254578,
+      "pred_sev": 0.22937
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (13).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.070896,
+      "pred_sev": 0.048744
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (17).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.223183,
+      "pred_sev": 0.110497
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (21).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.173729,
+      "pred_sev": 0.134136
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (26).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.34066,
+      "pred_sev": 0.230824
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (6).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.242523,
+      "pred_sev": 0.231647
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (7).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.198036,
+      "pred_sev": 0.168427
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0010.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.22224,
+      "pred_sev": 0.143421
+    },
+    {
+      "name": "wheat_septoria_blotch_Baidu_0124.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.22319,
+      "pred_sev": 0.063011
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0002.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.231438,
+      "pred_sev": 0.117058
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0165.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.15913,
+      "pred_sev": 0.115845
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0212.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.129253,
+      "pred_sev": 0.144829
+    },
+    {
+      "name": "wheat_septoria_blotch_Google_0287.jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.476002,
+      "pred_sev": 0.234104
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (104).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.083591,
+      "pred_sev": 0.079697
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (105).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.20966,
+      "pred_sev": 0.260788
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (123).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.11005,
+      "pred_sev": 0.167225
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (125).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.203758,
+      "pred_sev": 0.305622
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (132).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.241394,
+      "pred_sev": 0.196602
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (16).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.133995,
+      "pred_sev": 0.204769
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (20).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.361362,
+      "pred_sev": 0.401333
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (55).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.089039,
+      "pred_sev": 0.045757
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (59).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.108139,
+      "pred_sev": 0.04422
+    },
+    {
+      "name": "wheat_septoria_blotch_blotch (91).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.117519,
+      "pred_sev": 0.088959
+    },
+    {
+      "name": "wheat_septoria_blotch_google_septoria (5).jpg",
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "gt_sev": 0.209946,
+      "pred_sev": 0.21888
+    }
+  ]
+}

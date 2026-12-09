@@ -1,10 +1,19 @@
 {
   "run_id": "E8_dlv3r50_ldo-Grape_grape_leaf_spot_A2_T1_s0",
-  "state": "running",
-  "iteration": 0,
+  "state": "done",
+  "iteration": 20000,
   "max_iters": 20000,
-  "best_score": -Infinity,
-  "best_iteration": 0,
+  "best_score": 0.7687059542106546,
+  "best_iteration": 20000,
   "device": "cuda",
-  "seconds": 0.0
+  "seconds": 2781.4,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 626,
+    "foreground_dice": 0.7687059542106546,
+    "miou": 0.394719349939142,
+    "macc": 0.5787841631773432,
+    "mae": 0.0733627831212248,
+    "r2": 0.6529925522973001
+  }
 }

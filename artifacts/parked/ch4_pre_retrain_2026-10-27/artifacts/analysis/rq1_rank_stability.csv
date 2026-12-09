@@ -1,0 +1,7 @@
+model_a,model_b,n_classes,spearman,lo,hi
+E1 U-Net / R34,E2 DeepLabV3+ / R50,59,0.884,0.7886,0.9359
+E1 U-Net / R34,E3 SegFormer / MiT-B2,59,0.8231,0.7031,0.8952
+E1 U-Net / R34,E4 ConvNeXt-B,59,0.9054,0.816,0.9516
+E2 DeepLabV3+ / R50,E3 SegFormer / MiT-B2,59,0.8847,0.7848,0.9354
+E2 DeepLabV3+ / R50,E4 ConvNeXt-B,59,0.8947,0.8046,0.9447
+E3 SegFormer / MiT-B2,E4 ConvNeXt-B,59,0.8864,0.7918,0.9398

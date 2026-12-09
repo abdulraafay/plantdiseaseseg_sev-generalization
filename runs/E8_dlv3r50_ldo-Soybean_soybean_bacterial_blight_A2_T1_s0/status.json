@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Soybean_soybean_bacterial_blight_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7683364766528891,
+  "best_iteration": 16000,
+  "device": "cuda",
+  "seconds": 2804.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 627,
+    "foreground_dice": 0.76652356274508,
+    "miou": 0.4226871192476308,
+    "macc": 0.6081117851766767,
+    "mae": 0.07320253776781487,
+    "r2": 0.6279749964277045
+  }
+}

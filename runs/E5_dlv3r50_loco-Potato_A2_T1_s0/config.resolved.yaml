@@ -2,7 +2,7 @@ run:
   id: E5_dlv3r50_loco-Potato_A2_T1_s0
   seed: 0
   tags:
-  - E4
+  - E5
   - core
   - A2
   - T1
@@ -40,6 +40,7 @@ optim:
   batch_size: 8
   grad_clip: 1.0
   amp: true
+  adapter_lr_mult: 1.0
   eval_every: 1000
   log_every: 50
   checkpoint_every: 2000

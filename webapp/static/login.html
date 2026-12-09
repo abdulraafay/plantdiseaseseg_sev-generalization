@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — PlantSeg inspection</title>
+<style>
+  :root { --bg:#f6f8fa; --ink:#1f2733; --mut:#6b7684; --line:#d9dee5;
+          --card:#fff; --accent:#2f6fed; --err:#c62828; }
+  html[data-theme="dark"] { --bg:#14181f; --ink:#e6ebf2; --mut:#94a1b2; --line:#2a323d;
+          --card:#1b212a; --accent:#5b8cff; --err:#ff6b6b; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:grid; place-items:center;
+         font:14px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+         background:var(--bg); color:var(--ink); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px;
+          padding:26px 28px; width:min(360px,92vw); }
+  h1 { margin:0 0 4px; font-size:16px; }
+  p.sub { margin:0 0 18px; color:var(--mut); font-size:12px; }
+  label { display:block; font-size:11px; text-transform:uppercase; letter-spacing:.04em;
+          color:var(--mut); margin-bottom:4px; }
+  input { width:100%; font:inherit; padding:9px 11px; border:1px solid var(--line);
+          border-radius:8px; background:var(--bg); color:var(--ink); }
+  button { margin-top:14px; width:100%; font:inherit; padding:10px; border:0;
+           border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  .err { color:var(--err); font-size:12px; margin-top:10px; min-height:16px; }
+  .theme { position:fixed; top:14px; right:16px; }
+  .theme button { width:auto; margin:0; padding:6px 12px; background:var(--card);
+                  color:var(--ink); border:1px solid var(--line); font-size:12px; }
+</style>
+</head>
+<body>
+<div class="theme"><button id="themeBtn" type="button">☀ light</button></div>
+<form class="card" id="f">
+  <h1>PlantSeg inspection</h1>
+  <p class="sub">Enter the password to view the results.</p>
+  <label for="pw">Password</label>
+  <input id="pw" type="password" autocomplete="current-password" autofocus>
+  <button id="go" type="submit">Sign in</button>
+  <div class="err" id="err"></div>
+</form>
+<script>
+const root = document.documentElement;
+function apply(t) {
+  root.dataset.theme = t;
+  localStorage.setItem('theme', t);
+  document.getElementById('themeBtn').textContent = t === 'dark' ? '☀ light' : '☾ dark';
+}
+apply(localStorage.getItem('theme') || 'dark');
+document.getElementById('themeBtn').onclick = () =>
+  apply(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+document.getElementById('f').onsubmit = async (e) => {
+  e.preventDefault();
+  const go = document.getElementById('go'), err = document.getElementById('err');
+  go.disabled = true; err.textContent = '';
+  try {
+    const r = await fetch('/api/login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: document.getElementById('pw').value }),
+    });
+    const d = await r.json();
+    if (r.ok && d.ok) { location.href = '/'; return; }
+    err.textContent = d.error || 'sign in failed';
+  } catch (_) { err.textContent = 'sign in failed'; }
+  go.disabled = false;
+};
+</script>
+</body>
+</html>

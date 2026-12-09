@@ -1,0 +1,9 @@
+condition,model,n_folds,fg_dice,fg_dice_lo,fg_dice_hi,fg_iou,fg_prec,fg_rec,baseline_dice,beats_baseline
+crop shift,ConvNeXt-B,9,0.7145,0.6751,0.7583,0.5598,0.7628,0.6897,0.3425,True
+crop shift,DeepLabV3+ / R50,14,0.6563,0.6266,0.6857,0.4911,0.7165,0.6218,0.3398,True
+disease shift,DeepLabV3+ / R50,49,0.6357,0.5925,0.6742,0.4809,0.7124,0.6023,0.3512,True
+in-domain,ConvNeXt-B,1,0.8134,0.8134,0.8134,0.6855,0.8023,0.8249,0.3583,True
+in-domain,DeepLabV3+ / R50,1,0.7709,0.7709,0.7709,0.6272,0.7303,0.8163,0.3583,True
+in-domain,SegFormer / MiT-B2,1,0.8084,0.8084,0.8084,0.6784,0.774,0.8459,0.3583,True
+in-domain,U-Net / R34,1,0.7379,0.7379,0.7379,0.5847,0.7226,0.7539,0.3583,True
+in-domain,pooled (4 models),1,0.7827,0.7827,0.7827,0.644,0.7573,0.8102,0.3583,True

@@ -1,0 +1,16 @@
+device=cpu  folds=9  exp=E6
+  [1/9] E6_cnxtb_loco-Apple_A2_T1_s0  n=40
+  [2/9] E6_cnxtb_loco-Corn_A2_T1_s0  n=40
+  [3/9] E6_cnxtb_loco-Garlic_A2_T1_s0  n=40
+  [4/9] E6_cnxtb_loco-Grape_A2_T1_s0  n=40
+  [5/9] E6_cnxtb_loco-Potato_A2_T1_s0  n=40
+  [6/9] E6_cnxtb_loco-Soybean_A2_T1_s0  n=40
+  [7/9] E6_cnxtb_loco-Tomato_A2_T1_s0  n=40
+  [8/9] E6_cnxtb_loco-Wheat_A2_T1_s0  n=40
+  [9/9] E6_cnxtb_loco-Zucchini_A2_T1_s0  n=40
+
+per-image fg Dice: mean 0.633  median 0.684  frac<0.5 0.26  frac>0.8 0.31
+boundary vs bulk: mean Dice 0.633  boundary-F1 0.339  gap -0.293  -> boundary-dominated
+Spearman(Dice, gt_px)=+0.298  Spearman(Dice, severity)=+0.298  Spearman(Dice, precision-recall)=-0.161
+wrote /Users/abdulraafay/Documents/M. Sc. Project/Code/artifacts/analysis/region_overlap_per_image_E6.csv and /Users/abdulraafay/Documents/M. Sc. Project/Code/artifacts/analysis/region_overlap_summary.csv
+wrote figures to /Users/abdulraafay/Documents/M. Sc. Project/Code/docs/figures

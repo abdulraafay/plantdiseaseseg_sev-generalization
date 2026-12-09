@@ -1,0 +1,1582 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Cucumber_cucumber_bacterial_wilt_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Cucumber::cucumber bacterial wilt"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 80,
+    "num_classes": 59,
+    "miou": 0.3880259720848481,
+    "mdice": 0.4369534048355215,
+    "macc": 0.4591177050769577,
+    "aacc": 0.7164979934692383,
+    "n_classes_present": 2,
+    "foreground_iou": 0.27068466267079394,
+    "foreground_dice": 0.42604537635931516,
+    "foreground_precision": 0.5460324149141582,
+    "foreground_recall": 0.34929097717010726,
+    "mae": 0.145890474319458,
+    "r2": -0.014233070792757596,
+    "bias": -0.07916073799133301,
+    "per_class": {
+      "iou": [
+        0.7760519441696963,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.873906809671043,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9182354101539154,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        16364052,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4607468,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Cucumber",
+          "n": 80,
+          "mae": 0.14589,
+          "mae_norm": 0.66404,
+          "mean_gt": 0.219701,
+          "mean_pred": 0.14054,
+          "bias": -0.079161
+        }
+      ],
+      "disease": [
+        {
+          "name": "cucumber bacterial wilt",
+          "n": 80,
+          "mae": 0.14589,
+          "mae_norm": 0.66404,
+          "mean_gt": 0.219701,
+          "mean_pred": 0.14054,
+          "bias": -0.079161
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.4268756525583,
+      "lo": 0.3570932427028555,
+      "hi": 0.49488078129852564,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.38777339627633567,
+      "lo": 0.36707102364037264,
+      "hi": 0.40830940910846864,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.14569649052619935,
+      "lo": 0.10955591082572937,
+      "hi": 0.1843648445606232,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 0,
+      "n_eval": 80,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 4607468
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "cucumber_bacterial_wilt_109.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.34034,
+      "pred_sev": 0.496456
+    },
+    {
+      "name": "cucumber_bacterial_wilt_12.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.376976,
+      "pred_sev": 0.10083
+    },
+    {
+      "name": "cucumber_bacterial_wilt_139.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.271446,
+      "pred_sev": 0.163181
+    },
+    {
+      "name": "cucumber_bacterial_wilt_14.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.26194,
+      "pred_sev": 0.13126
+    },
+    {
+      "name": "cucumber_bacterial_wilt_184.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.597363,
+      "pred_sev": 0.544182
+    },
+    {
+      "name": "cucumber_bacterial_wilt_313.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.024132,
+      "pred_sev": 0.165569
+    },
+    {
+      "name": "cucumber_bacterial_wilt_38.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.019176,
+      "pred_sev": 0.090691
+    },
+    {
+      "name": "cucumber_bacterial_wilt_50.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.055603,
+      "pred_sev": 0.037575
+    },
+    {
+      "name": "cucumber_bacterial_wilt_58.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.301636,
+      "pred_sev": 0.120991
+    },
+    {
+      "name": "cucumber_bacterial_wilt_69.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.211758,
+      "pred_sev": 0.074055
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0020.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.782143,
+      "pred_sev": 0.492184
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0024.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.288818,
+      "pred_sev": 0.375069
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0027.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.058754,
+      "pred_sev": 0.041298
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0043.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.265724,
+      "pred_sev": 0.077908
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0066.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.083336,
+      "pred_sev": 0.027237
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0076.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.174393,
+      "pred_sev": 0.142845
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0099.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.061691,
+      "pred_sev": 0.012611
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0133.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.249401,
+      "pred_sev": 0.343914
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0143.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.058708,
+      "pred_sev": 0.018917
+    },
+    {
+      "name": "cucumber_bacterial_wilt_102.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.098671,
+      "pred_sev": 0.181114
+    },
+    {
+      "name": "cucumber_bacterial_wilt_11.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.190186,
+      "pred_sev": 0.238186
+    },
+    {
+      "name": "cucumber_bacterial_wilt_115.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.074074,
+      "pred_sev": 0.00819
+    },
+    {
+      "name": "cucumber_bacterial_wilt_121.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.310772,
+      "pred_sev": 0.069851
+    },
+    {
+      "name": "cucumber_bacterial_wilt_15.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.143139,
+      "pred_sev": 0.04076
+    },
+    {
+      "name": "cucumber_bacterial_wilt_179.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.676514,
+      "pred_sev": 0.01178
+    },
+    {
+      "name": "cucumber_bacterial_wilt_18.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.039646,
+      "pred_sev": 0.035526
+    },
+    {
+      "name": "cucumber_bacterial_wilt_180.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.043625,
+      "pred_sev": 0.135464
+    },
+    {
+      "name": "cucumber_bacterial_wilt_19.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.07148,
+      "pred_sev": 0.007751
+    },
+    {
+      "name": "cucumber_bacterial_wilt_2.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.181763,
+      "pred_sev": 0.01825
+    },
+    {
+      "name": "cucumber_bacterial_wilt_218.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.185196,
+      "pred_sev": 0.023468
+    },
+    {
+      "name": "cucumber_bacterial_wilt_237.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.681194,
+      "pred_sev": 0.136166
+    },
+    {
+      "name": "cucumber_bacterial_wilt_24.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.138763,
+      "pred_sev": 0.06683
+    },
+    {
+      "name": "cucumber_bacterial_wilt_25.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.135567,
+      "pred_sev": 0.277214
+    },
+    {
+      "name": "cucumber_bacterial_wilt_275.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.043079,
+      "pred_sev": 0.046066
+    },
+    {
+      "name": "cucumber_bacterial_wilt_278.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.272511,
+      "pred_sev": 0.028278
+    },
+    {
+      "name": "cucumber_bacterial_wilt_279.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.500908,
+      "pred_sev": 0.306145
+    },
+    {
+      "name": "cucumber_bacterial_wilt_280.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.088295,
+      "pred_sev": 0.042515
+    },
+    {
+      "name": "cucumber_bacterial_wilt_3.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.100346,
+      "pred_sev": 0.041744
+    },
+    {
+      "name": "cucumber_bacterial_wilt_30.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.117756,
+      "pred_sev": 0.013977
+    },
+    {
+      "name": "cucumber_bacterial_wilt_31.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.072014,
+      "pred_sev": 0.001717
+    },
+    {
+      "name": "cucumber_bacterial_wilt_37.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.123329,
+      "pred_sev": 0.026985
+    },
+    {
+      "name": "cucumber_bacterial_wilt_43.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.094368,
+      "pred_sev": 0.067375
+    },
+    {
+      "name": "cucumber_bacterial_wilt_46.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.076332,
+      "pred_sev": 0.041336
+    },
+    {
+      "name": "cucumber_bacterial_wilt_5.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.094971,
+      "pred_sev": 0.001163
+    },
+    {
+      "name": "cucumber_bacterial_wilt_66.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.078205,
+      "pred_sev": 0.108639
+    },
+    {
+      "name": "cucumber_bacterial_wilt_67.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.18819,
+      "pred_sev": 0.100185
+    },
+    {
+      "name": "cucumber_bacterial_wilt_8.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.421936,
+      "pred_sev": 0.151031
+    },
+    {
+      "name": "cucumber_bacterial_wilt_91.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.08461,
+      "pred_sev": 0.005924
+    },
+    {
+      "name": "cucumber_bacterial_wilt_93.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.02877,
+      "pred_sev": 0.010441
+    },
+    {
+      "name": "cucumber_bacterial_wilt_94.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.103085,
+      "pred_sev": 0.062729
+    },
+    {
+      "name": "cucumber_bacterial_wilt_95.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.205421,
+      "pred_sev": 0.031197
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0006.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.361107,
+      "pred_sev": 0.393524
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0014.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.20945,
+      "pred_sev": 0.315971
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0015.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.153908,
+      "pred_sev": 0.163528
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0037.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.234951,
+      "pred_sev": 0.236546
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0044.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.209915,
+      "pred_sev": 0.509495
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0064.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.050148,
+      "pred_sev": 0.039585
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0065.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.073486,
+      "pred_sev": 0.199135
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0067.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.029465,
+      "pred_sev": 0.160721
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0082.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.227196,
+      "pred_sev": 0.049725
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0126.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.077507,
+      "pred_sev": 0.108727
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0136.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.203583,
+      "pred_sev": 0.018536
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0156.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.110306,
+      "pred_sev": 0.070072
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0161.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.771145,
+      "pred_sev": 0.031872
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0176.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.049057,
+      "pred_sev": 0.106598
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0189.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.954079,
+      "pred_sev": 0.140339
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0190.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.690186,
+      "pred_sev": 0.087975
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0214.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.931854,
+      "pred_sev": 0.656189
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0221.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.363789,
+      "pred_sev": 0.614521
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0232.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.267288,
+      "pred_sev": 0.039593
+    },
+    {
+      "name": "cucumber_bacterial_wilt_128.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.047707,
+      "pred_sev": 0.033745
+    },
+    {
+      "name": "cucumber_bacterial_wilt_13.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.068409,
+      "pred_sev": 0.008057
+    },
+    {
+      "name": "cucumber_bacterial_wilt_169.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.054993,
+      "pred_sev": 0.036945
+    },
+    {
+      "name": "cucumber_bacterial_wilt_21.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.113094,
+      "pred_sev": 0.061134
+    },
+    {
+      "name": "cucumber_bacterial_wilt_26.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.77005,
+      "pred_sev": 0.360676
+    },
+    {
+      "name": "cucumber_bacterial_wilt_45.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.096836,
+      "pred_sev": 0.020847
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0000.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.095787,
+      "pred_sev": 0.644798
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0009.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.023548,
+      "pred_sev": 0.126408
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0013.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.04092,
+      "pred_sev": 0.053848
+    },
+    {
+      "name": "cucumber_bacterial_wilt_google_0039.jpg",
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "gt_sev": 0.148281,
+      "pred_sev": 0.159359
+    }
+  ]
+}

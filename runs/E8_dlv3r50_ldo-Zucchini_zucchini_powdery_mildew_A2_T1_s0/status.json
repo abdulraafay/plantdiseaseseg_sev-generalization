@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_powdery_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7648896140874235,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2803.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 617,
+    "foreground_dice": 0.7624503710277192,
+    "miou": 0.4165839109806436,
+    "macc": 0.5912754941179582,
+    "mae": 0.07026292130085406,
+    "r2": 0.6531820990026618
+  }
+}

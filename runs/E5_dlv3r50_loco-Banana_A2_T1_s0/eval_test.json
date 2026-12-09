@@ -10,26 +10,26 @@
     "encoder": "resnet50"
   },
   "checkpoint": "ckpt_best.pt",
-  "checkpoint_iteration": 20000,
+  "checkpoint_iteration": 17000,
   "device": "cuda",
   "metrics": {
     "n_images": 339,
     "num_classes": 59,
-    "miou": 0.014355952494583345,
-    "mdice": 0.015545146929518788,
-    "macc": 0.3233300364756048,
-    "aacc": 0.7791022084226098,
-    "n_classes_present": 59,
-    "foreground_iou": 0.4015181318688862,
-    "foreground_dice": 0.572976007571836,
-    "foreground_precision": 0.8445377409796563,
-    "foreground_recall": 0.4335633822745312,
-    "mae": 0.14763654860775027,
-    "r2": 0.16897062582296207,
-    "bias": -0.13297751097552543,
+    "miou": 0.28288044828923314,
+    "mdice": 0.30604146020490297,
+    "macc": 0.3186841695561398,
+    "aacc": 0.7679074390889361,
+    "n_classes_present": 3,
+    "foreground_iou": 0.4516217175233597,
+    "foreground_dice": 0.6222305881368052,
+    "foreground_precision": 0.8118782474762039,
+    "foreground_recall": 0.5044058031697108,
+    "mae": 0.13045869675357785,
+    "r2": 0.370128531901477,
+    "bias": -0.10348986735386131,
     "per_class": {
       "iou": [
-        0.8470011971804173,
+        0.8486413448676995,
         0.0,
         0.0,
         0.0,
@@ -90,7 +90,7 @@
         0.0
       ],
       "dice": [
-        0.9171636688416085,
+        0.9181243806147089,
         0.0,
         0.0,
         0.0,
@@ -151,7 +151,7 @@
         0.0
       ],
       "recall": [
-        0.9699901094268144,
+        0.9560525086684194,
         NaN,
         NaN,
         NaN,
@@ -278,88 +278,88 @@
         {
           "name": "Banana",
           "n": 339,
-          "mae": 0.147637,
-          "mae_norm": 0.540271,
+          "mae": 0.130459,
+          "mae_norm": 0.477409,
           "mean_gt": 0.273264,
-          "mean_pred": 0.140287,
-          "bias": -0.132978
+          "mean_pred": 0.169774,
+          "bias": -0.10349
         }
       ],
       "disease": [
         {
           "name": "banana anthracnose",
           "n": 48,
-          "mae": 0.070966,
-          "mae_norm": 0.313193,
+          "mae": 0.062024,
+          "mae_norm": 0.273728,
           "mean_gt": 0.22659,
-          "mean_pred": 0.203611,
-          "bias": -0.022979
+          "mean_pred": 0.236034,
+          "bias": 0.009444
         },
         {
           "name": "banana black leaf streak",
           "n": 110,
-          "mae": 0.247566,
-          "mae_norm": 0.521619,
+          "mae": 0.20576,
+          "mae_norm": 0.433535,
           "mean_gt": 0.47461,
-          "mean_pred": 0.239509,
-          "bias": -0.235101
+          "mean_pred": 0.283963,
+          "bias": -0.190647
         },
         {
           "name": "banana bunchy top",
           "n": 73,
-          "mae": 0.094307,
-          "mae_norm": 0.844254,
+          "mae": 0.085105,
+          "mae_norm": 0.761881,
           "mean_gt": 0.111704,
-          "mean_pred": 0.020788,
-          "bias": -0.090916
+          "mean_pred": 0.036291,
+          "bias": -0.075413
         },
         {
           "name": "banana cigar end rot",
           "n": 31,
-          "mae": 0.035885,
-          "mae_norm": 0.291319,
+          "mae": 0.055771,
+          "mae_norm": 0.452756,
           "mean_gt": 0.123182,
-          "mean_pred": 0.102893,
-          "bias": -0.020289
+          "mean_pred": 0.148827,
+          "bias": 0.025645
         },
         {
           "name": "banana cordana leaf spot",
           "n": 28,
-          "mae": 0.204996,
-          "mae_norm": 0.634428,
+          "mae": 0.190457,
+          "mae_norm": 0.589433,
           "mean_gt": 0.323119,
-          "mean_pred": 0.11819,
-          "bias": -0.204929
+          "mean_pred": 0.133757,
+          "bias": -0.189361
         },
         {
           "name": "banana panama disease",
           "n": 49,
-          "mae": 0.115786,
-          "mae_norm": 0.664912,
+          "mae": 0.108987,
+          "mae_norm": 0.62587,
           "mean_gt": 0.174137,
-          "mean_pred": 0.069823,
-          "bias": -0.104313
+          "mean_pred": 0.081219,
+          "bias": -0.092918
         }
       ]
     },
     "foreground_dice_ci": {
-      "mean": 0.573589224117166,
-      "lo": 0.5333765351731603,
-      "hi": 0.6130561572729979,
+      "mean": 0.622775705053572,
+      "lo": 0.5889832611043146,
+      "hi": 0.6535445421477631,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "miou_ci": {
-      "mean": 0.014611274744081873,
-      "lo": 0.014111458623976603,
-      "hi": 0.01526431901274584,
+      "mean": 0.28276578662095975,
+      "lo": 0.27646899388480517,
+      "hi": 0.2888740147134023,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "mae_ci": {
-      "mean": 0.14768145610167915,
-      "lo": 0.12970842625890863,
-      "hi": 0.16662404417639987,
+      "mean": 0.13053560854481383,
+      "lo": 0.11473160577734663,
+      "hi": 0.14719298736887346,
       "n_boot": 1000,
       "alpha": 0.05
     }
@@ -1068,2373 +1068,2373 @@
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.407986,
-      "pred_sev": 0.595829
+      "pred_sev": 0.582279
     },
     {
       "name": "banana_anthracnose_Baidu_0059.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.418453,
-      "pred_sev": 0.409882
+      "pred_sev": 0.456322
     },
     {
       "name": "banana_anthracnose_Bing_0005.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.235104,
-      "pred_sev": 0.10535
+      "pred_sev": 0.15168
     },
     {
       "name": "banana_anthracnose_Bing_0006.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.454586,
-      "pred_sev": 0.323051
+      "pred_sev": 0.348095
     },
     {
       "name": "banana_anthracnose_Bing_0007.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.045052,
-      "pred_sev": 0.038059
+      "pred_sev": 0.040688
     },
     {
       "name": "banana_anthracnose_Bing_0022.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.029064,
-      "pred_sev": 0.031387
+      "pred_sev": 0.031769
     },
     {
       "name": "banana_anthracnose_Bing_0025.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.116016,
-      "pred_sev": 0.067318
+      "pred_sev": 0.120384
     },
     {
       "name": "banana_anthracnose_Bing_0032.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.172218,
-      "pred_sev": 0.09478
+      "pred_sev": 0.112694
     },
     {
       "name": "banana_anthracnose_Google_0227.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.226589,
-      "pred_sev": 0.014755
+      "pred_sev": 0.283611
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0006.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.4231,
-      "pred_sev": 0.065239
+      "pred_sev": 0.208523
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0026.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.712475,
-      "pred_sev": 0.016525
+      "pred_sev": 0.017834
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0038.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.505428,
-      "pred_sev": 0.172859
+      "pred_sev": 0.22591
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0056.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.433628,
-      "pred_sev": 0.263634
+      "pred_sev": 0.369232
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0075.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.124264,
-      "pred_sev": 0.06089
+      "pred_sev": 0.068123
     },
     {
       "name": "banana_black_leaf_streak_Bing_0010.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.926208,
-      "pred_sev": 0.554691
+      "pred_sev": 0.73275
     },
     {
       "name": "banana_black_leaf_streak_Bing_0015.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.242424,
-      "pred_sev": 0.084824
+      "pred_sev": 0.093395
     },
     {
       "name": "banana_black_leaf_streak_Bing_0094.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.7052,
-      "pred_sev": 0.598701
+      "pred_sev": 0.642292
     },
     {
       "name": "banana_black_leaf_streak_Bing_0124.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.443066,
-      "pred_sev": 0.23576
+      "pred_sev": 0.21553
     },
     {
       "name": "banana_black_leaf_streak_Bing_0251.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.442986,
-      "pred_sev": 0.329021
+      "pred_sev": 0.329544
     },
     {
       "name": "banana_black_leaf_streak_Bing_0358.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.880531,
-      "pred_sev": 0.803402
+      "pred_sev": 0.753544
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (100).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.563358,
-      "pred_sev": 0.313858
+      "pred_sev": 0.298176
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (103).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.851887,
-      "pred_sev": 0.492378
+      "pred_sev": 0.558743
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (12).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.207951,
-      "pred_sev": 0.197483
+      "pred_sev": 0.23954
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (2).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.495476,
-      "pred_sev": 0.143929
+      "pred_sev": 0.165188
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (22).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.846992,
-      "pred_sev": 0.044022
+      "pred_sev": 0.200768
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (26).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.323013,
-      "pred_sev": 0.268856
+      "pred_sev": 0.197186
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (42).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.786366,
-      "pred_sev": 0.678219
+      "pred_sev": 0.654743
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (48).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.348343,
-      "pred_sev": 0.174435
+      "pred_sev": 0.296116
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (5).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.660831,
-      "pred_sev": 0.259361
+      "pred_sev": 0.543983
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (58).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.082928,
-      "pred_sev": 0.000149
+      "pred_sev": 0.002747
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (77).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.925594,
-      "pred_sev": 0.128017
+      "pred_sev": 0.461449
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (82).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.603512,
-      "pred_sev": 0.690258
+      "pred_sev": 0.58992
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (91).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.632526,
-      "pred_sev": 0.363392
+      "pred_sev": 0.356525
     },
     {
       "name": "banana_bunchy_top_Baidu_0000.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.043373,
-      "pred_sev": 0.055691
+      "pred_sev": 0.04422
     },
     {
       "name": "banana_bunchy_top_Baidu_0017.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.137611,
-      "pred_sev": 0.018986
+      "pred_sev": 0.009827
     },
     {
       "name": "banana_bunchy_top_Baidu_0019.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.04792,
-      "pred_sev": 0.024323
+      "pred_sev": 0.041119
     },
     {
       "name": "banana_bunchy_top_Baidu_0034.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.043648,
-      "pred_sev": 0.031322
+      "pred_sev": 0.04995
     },
     {
       "name": "banana_bunchy_top_Baidu_0047.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.0242,
-      "pred_sev": 0.020241
+      "pred_sev": 0.024242
     },
     {
       "name": "banana_bunchy_top_Baidu_0056.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.088985,
-      "pred_sev": 0.027122
+      "pred_sev": 0.043026
     },
     {
       "name": "banana_bunchy_top_Baidu_0084.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.033665,
-      "pred_sev": 0.002155
+      "pred_sev": 0.011982
     },
     {
       "name": "banana_bunchy_top_Baidu_0140.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.023224,
-      "pred_sev": 0.013042
+      "pred_sev": 0.049633
     },
     {
       "name": "banana_bunchy_top_Bing_0105.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.022877,
-      "pred_sev": 0.01247
+      "pred_sev": 0.013752
     },
     {
       "name": "banana_bunchy_top_Bing_0291.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.031284,
-      "pred_sev": 0.053898
+      "pred_sev": 0.146469
     },
     {
       "name": "banana_bunchy_top_Google_0037.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.070633,
-      "pred_sev": 0.015236
+      "pred_sev": 0.034962
     },
     {
       "name": "banana_bunchy_top_Google_0096.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.228733,
-      "pred_sev": 0.013603
+      "pred_sev": 0.013744
     },
     {
       "name": "banana_cigar_end_rot_Bing_0007.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.12804,
-      "pred_sev": 0.114311
+      "pred_sev": 0.121391
     },
     {
       "name": "banana_cigar_end_rot_Bing_0014.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.131721,
-      "pred_sev": 0.04509
+      "pred_sev": 0.051586
     },
     {
       "name": "banana_cigar_end_rot_Bing_0024.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.09626,
-      "pred_sev": 0.11388
+      "pred_sev": 0.113842
     },
     {
       "name": "banana_cigar_end_rot_Bing_0025.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.039368,
-      "pred_sev": 0.014622
+      "pred_sev": 0.025612
     },
     {
       "name": "banana_cigar_end_rot_Bing_0072.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.15807,
-      "pred_sev": 0.10487
+      "pred_sev": 0.183838
     },
     {
       "name": "banana_cigar_end_rot_Bing_0260.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.018108,
-      "pred_sev": 0.011433
+      "pred_sev": 0.005154
     },
     {
       "name": "banana_cigar_end_rot_Google_0101.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.079754,
-      "pred_sev": 0.038628
+      "pred_sev": 0.056572
     },
     {
       "name": "banana_cigar_end_rot_Google_0306.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.031269,
-      "pred_sev": 0.027287
+      "pred_sev": 0.04007
     },
     {
       "name": "banana_cordana_leaf_spot_Baidu_0114.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.254032,
-      "pred_sev": 0.142334
+      "pred_sev": 0.178226
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0007.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.169933,
-      "pred_sev": 0.13913
+      "pred_sev": 0.142475
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0021.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.123142,
-      "pred_sev": 0.117863
+      "pred_sev": 0.125294
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0024.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.132694,
-      "pred_sev": 0.125301
+      "pred_sev": 0.140923
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0026.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.182487,
-      "pred_sev": 0.11356
+      "pred_sev": 0.165455
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0037.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.381886,
-      "pred_sev": 0.137917
+      "pred_sev": 0.171921
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0093.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.533749,
-      "pred_sev": 0.058849
+      "pred_sev": 0.04369
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0147.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.034069,
-      "pred_sev": 0.035
+      "pred_sev": 0.039028
     },
     {
       "name": "banana_panama_disease_121.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.333115,
-      "pred_sev": 0.020081
+      "pred_sev": 0.029629
     },
     {
       "name": "banana_panama_disease_126.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.053322,
-      "pred_sev": 0.013523
+      "pred_sev": 0.013508
     },
     {
       "name": "banana_panama_disease_14.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.091454,
-      "pred_sev": 0.015491
+      "pred_sev": 0.028625
     },
     {
       "name": "banana_panama_disease_15.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.086678,
-      "pred_sev": 0.019955
+      "pred_sev": 0.017708
     },
     {
       "name": "banana_panama_disease_42.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.041691,
-      "pred_sev": 0.059715
+      "pred_sev": 0.020016
     },
     {
       "name": "banana_panama_disease_6.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.056538,
-      "pred_sev": 0.04493
+      "pred_sev": 0.066757
     },
     {
       "name": "banana_panama_disease_google_0003.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.104126,
-      "pred_sev": 0.116791
+      "pred_sev": 0.064804
     },
     {
       "name": "banana_panama_disease_google_0011.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.499641,
-      "pred_sev": 0.149822
+      "pred_sev": 0.223991
     },
     {
       "name": "banana_panama_disease_google_0064.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.38131,
-      "pred_sev": 0.093903
+      "pred_sev": 0.101994
     },
     {
       "name": "banana_panama_disease_google_0116.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.517006,
-      "pred_sev": 0.315113
+      "pred_sev": 0.274658
     },
     {
       "name": "banana_anthracnose_Baidu_0004.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.041199,
-      "pred_sev": 0.035019
+      "pred_sev": 0.042164
     },
     {
       "name": "banana_anthracnose_Baidu_0013.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.218426,
-      "pred_sev": 0.103405
+      "pred_sev": 0.157379
     },
     {
       "name": "banana_anthracnose_Baidu_0015.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.097248,
-      "pred_sev": 0.141178
+      "pred_sev": 0.218788
     },
     {
       "name": "banana_anthracnose_Baidu_0031.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.396465,
-      "pred_sev": 0.245907
+      "pred_sev": 0.355083
     },
     {
       "name": "banana_anthracnose_Baidu_0050.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.424362,
-      "pred_sev": 0.527866
+      "pred_sev": 0.498131
     },
     {
       "name": "banana_anthracnose_Baidu_0051.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.251842,
-      "pred_sev": 0.370613
+      "pred_sev": 0.318493
     },
     {
       "name": "banana_anthracnose_Baidu_0058.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.318451,
-      "pred_sev": 0.258476
+      "pred_sev": 0.277245
     },
     {
       "name": "banana_anthracnose_Baidu_0064.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.034317,
-      "pred_sev": 0.024227
+      "pred_sev": 0.03027
     },
     {
       "name": "banana_anthracnose_Baidu_0080.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.592129,
-      "pred_sev": 0.63905
+      "pred_sev": 0.615288
     },
     {
       "name": "banana_anthracnose_Baidu_0093.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.023003,
-      "pred_sev": 0.007587
+      "pred_sev": 0.050411
     },
     {
       "name": "banana_anthracnose_Baidu_0124.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.372025,
-      "pred_sev": 0.177402
+      "pred_sev": 0.224545
     },
     {
       "name": "banana_anthracnose_Baidu_0205.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.024525,
-      "pred_sev": 0.015118
+      "pred_sev": 0.132938
     },
     {
       "name": "banana_anthracnose_Bing_0001.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.217747,
-      "pred_sev": 0.180428
+      "pred_sev": 0.178082
     },
     {
       "name": "banana_anthracnose_Bing_0008.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.47813,
-      "pred_sev": 0.369423
+      "pred_sev": 0.421822
     },
     {
       "name": "banana_anthracnose_Bing_0009.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.231079,
-      "pred_sev": 0.135647
+      "pred_sev": 0.177353
     },
     {
       "name": "banana_anthracnose_Bing_0014.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.295059,
-      "pred_sev": 0.267651
+      "pred_sev": 0.239479
     },
     {
       "name": "banana_anthracnose_Bing_0015.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.08609,
-      "pred_sev": 0.076962
+      "pred_sev": 0.090233
     },
     {
       "name": "banana_anthracnose_Bing_0017.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.116726,
-      "pred_sev": 0.060108
+      "pred_sev": 0.062283
     },
     {
       "name": "banana_anthracnose_Bing_0020.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.286297,
-      "pred_sev": 0.162552
+      "pred_sev": 0.209518
     },
     {
       "name": "banana_anthracnose_Bing_0023.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.055714,
-      "pred_sev": 0.045429
+      "pred_sev": 0.065254
     },
     {
       "name": "banana_anthracnose_Bing_0027.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.075165,
-      "pred_sev": 0.062237
+      "pred_sev": 0.082577
     },
     {
       "name": "banana_anthracnose_Bing_0035.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.173058,
-      "pred_sev": 0.122452
+      "pred_sev": 0.17791
     },
     {
       "name": "banana_anthracnose_Bing_0065.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.332077,
-      "pred_sev": 0.270321
+      "pred_sev": 0.304569
     },
     {
       "name": "banana_anthracnose_Bing_0068.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.167957,
-      "pred_sev": 0.162735
+      "pred_sev": 0.206226
     },
     {
       "name": "banana_anthracnose_Bing_0072.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.075382,
-      "pred_sev": 0.062588
+      "pred_sev": 0.072903
     },
     {
       "name": "banana_anthracnose_Bing_0077.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.249203,
-      "pred_sev": 0.170551
+      "pred_sev": 0.110378
     },
     {
       "name": "banana_anthracnose_Bing_0119.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.252785,
-      "pred_sev": 0.262142
+      "pred_sev": 0.324753
     },
     {
       "name": "banana_anthracnose_Bing_0136.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.725159,
-      "pred_sev": 0.890354
+      "pred_sev": 0.893562
     },
     {
       "name": "banana_anthracnose_Bing_0153.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.114071,
-      "pred_sev": 0.053806
+      "pred_sev": 0.078281
     },
     {
       "name": "banana_anthracnose_Google_0041.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.075714,
-      "pred_sev": 0.112896
+      "pred_sev": 0.138039
     },
     {
       "name": "banana_anthracnose_Google_0166.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.227207,
-      "pred_sev": 0.122749
+      "pred_sev": 0.206566
     },
     {
       "name": "banana_anthracnose_Google_0198.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.3377,
-      "pred_sev": 0.148834
+      "pred_sev": 0.21661
     },
     {
       "name": "banana_anthracnose_Google_0312.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.24041,
-      "pred_sev": 0.248188
+      "pred_sev": 0.2103
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0000.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.09206,
-      "pred_sev": 0.050117
+      "pred_sev": 0.161121
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0001.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.184586,
-      "pred_sev": 0.168533
+      "pred_sev": 0.255177
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0007.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.519688,
-      "pred_sev": 0.129917
+      "pred_sev": 0.175758
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0008.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.076839,
-      "pred_sev": 0.033829
+      "pred_sev": 0.071869
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0010.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.12624,
-      "pred_sev": 0.354027
+      "pred_sev": 0.358025
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0013.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.780159,
-      "pred_sev": 0.800873
+      "pred_sev": 0.743629
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0015.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.301987,
-      "pred_sev": 0.054008
+      "pred_sev": 0.073658
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0021.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.181091,
-      "pred_sev": 0.049725
+      "pred_sev": 0.104645
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0023.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.173817,
-      "pred_sev": 0.108345
+      "pred_sev": 0.117073
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0030.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.421276,
-      "pred_sev": 0.566074
+      "pred_sev": 0.49564
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0034.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.445576,
-      "pred_sev": 0.19593
+      "pred_sev": 0.305473
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0035.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.234627,
-      "pred_sev": 0.047024
+      "pred_sev": 0.069679
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0039.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.230312,
-      "pred_sev": 0.202614
+      "pred_sev": 0.184338
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0040.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.124889,
-      "pred_sev": 0.260433
+      "pred_sev": 0.34861
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0059.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.646,
-      "pred_sev": 0.40361
+      "pred_sev": 0.505852
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0063.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.330372,
-      "pred_sev": 0.094772
+      "pred_sev": 0.125896
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0072.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.020584,
-      "pred_sev": 0.022644
+      "pred_sev": 0.048916
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0073.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.615395,
-      "pred_sev": 0.171566
+      "pred_sev": 0.398411
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0078.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.235302,
-      "pred_sev": 0.113907
+      "pred_sev": 0.107677
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0079.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.397526,
-      "pred_sev": 0.25264
+      "pred_sev": 0.212631
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0092.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.131142,
-      "pred_sev": 0.0238
+      "pred_sev": 0.054352
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0118.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.474659,
-      "pred_sev": 0.223476
+      "pred_sev": 0.221058
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0160.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.23481,
-      "pred_sev": 0.113632
+      "pred_sev": 0.141769
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0166.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.94088,
-      "pred_sev": 0.295849
+      "pred_sev": 0.304955
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0194.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.012436,
-      "pred_sev": 0.031387
+      "pred_sev": 0.040123
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0229.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.714806,
-      "pred_sev": 0.541538
+      "pred_sev": 0.492115
     },
     {
       "name": "banana_black_leaf_streak_Bing_0003.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.212673,
-      "pred_sev": 0.093494
+      "pred_sev": 0.155277
     },
     {
       "name": "banana_black_leaf_streak_Bing_0004.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.370964,
-      "pred_sev": 0.05426
+      "pred_sev": 0.123859
     },
     {
       "name": "banana_black_leaf_streak_Bing_0005.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.561005,
-      "pred_sev": 0.467094
+      "pred_sev": 0.463104
     },
     {
       "name": "banana_black_leaf_streak_Bing_0026.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.517933,
-      "pred_sev": 0.161327
+      "pred_sev": 0.216568
     },
     {
       "name": "banana_black_leaf_streak_Bing_0029.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.785606,
-      "pred_sev": 0.573704
+      "pred_sev": 0.514534
     },
     {
       "name": "banana_black_leaf_streak_Bing_0030.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.533089,
-      "pred_sev": 0.290817
+      "pred_sev": 0.333591
     },
     {
       "name": "banana_black_leaf_streak_Bing_0044.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.516758,
-      "pred_sev": 0.179592
+      "pred_sev": 0.087959
     },
     {
       "name": "banana_black_leaf_streak_Bing_0046.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.704609,
-      "pred_sev": 0.038883
+      "pred_sev": 0.162991
     },
     {
       "name": "banana_black_leaf_streak_Bing_0056.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.999165,
-      "pred_sev": 0.349125
+      "pred_sev": 0.426891
     },
     {
       "name": "banana_black_leaf_streak_Bing_0087.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.798817,
-      "pred_sev": 0.106415
+      "pred_sev": 0.53957
     },
     {
       "name": "banana_black_leaf_streak_Bing_0136.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.73851,
-      "pred_sev": 0.421799
+      "pred_sev": 0.221119
     },
     {
       "name": "banana_black_leaf_streak_Bing_0155.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.677097,
-      "pred_sev": 0.046093
+      "pred_sev": 0.082878
     },
     {
       "name": "banana_black_leaf_streak_Bing_0166.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.995964,
-      "pred_sev": 0.128815
+      "pred_sev": 0.989616
     },
     {
       "name": "banana_black_leaf_streak_Bing_0383.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.523586,
-      "pred_sev": 0.212017
+      "pred_sev": 0.22831
     },
     {
       "name": "banana_black_leaf_streak_Bing_0384.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.166012,
-      "pred_sev": 0.103729
+      "pred_sev": 0.11937
     },
     {
       "name": "banana_black_leaf_streak_Bing_0403.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.468994,
-      "pred_sev": 0.252605
+      "pred_sev": 0.331551
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (10).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.543777,
-      "pred_sev": 0.379078
+      "pred_sev": 0.273899
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (102).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.250759,
-      "pred_sev": 0.172859
+      "pred_sev": 0.137581
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (104).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.186836,
-      "pred_sev": 0.014
+      "pred_sev": 0.042271
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (105).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.414505,
-      "pred_sev": 0.078136
+      "pred_sev": 0.048347
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (106).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.513512,
-      "pred_sev": 0.424625
+      "pred_sev": 0.44392
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (108).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.906261,
-      "pred_sev": 0.205173
+      "pred_sev": 0.280945
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (11).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.178528,
-      "pred_sev": 0.149681
+      "pred_sev": 0.146801
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (13).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.250141,
-      "pred_sev": 0.100685
+      "pred_sev": 0.139828
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (14).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.764442,
-      "pred_sev": 0.433151
+      "pred_sev": 0.424427
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (18).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.212261,
-      "pred_sev": 0.124287
+      "pred_sev": 0.089245
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (23).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.14539,
-      "pred_sev": 0.072498
+      "pred_sev": 0.074699
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (27).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.244434,
-      "pred_sev": 0.112717
+      "pred_sev": 0.224506
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (29).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.230656,
-      "pred_sev": 0.136669
+      "pred_sev": 0.12376
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (30).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.557339,
-      "pred_sev": 0.467094
+      "pred_sev": 0.463104
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (32).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.673538,
-      "pred_sev": 0.154797
+      "pred_sev": 0.305408
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (34).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.554131,
-      "pred_sev": 0.435509
+      "pred_sev": 0.418278
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (4).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.499138,
-      "pred_sev": 0.065208
+      "pred_sev": 0.245651
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (46).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.984001,
-      "pred_sev": 0.144043
+      "pred_sev": 0.276638
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (59).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.216537,
-      "pred_sev": 0.106045
+      "pred_sev": 0.047813
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (62).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.274635,
-      "pred_sev": 0.264072
+      "pred_sev": 0.275227
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (63).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.503593,
-      "pred_sev": 0.086758
+      "pred_sev": 0.207767
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (71).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.319469,
-      "pred_sev": 0.249168
+      "pred_sev": 0.258396
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (74).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.713943,
-      "pred_sev": 0.026138
+      "pred_sev": 0.160156
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (75).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.50745,
-      "pred_sev": 0.148212
+      "pred_sev": 0.270756
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (76).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.924557,
-      "pred_sev": 0.784843
+      "pred_sev": 0.766579
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (8).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.426571,
-      "pred_sev": 0.149284
+      "pred_sev": 0.262501
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (80).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.502541,
-      "pred_sev": 0.551476
+      "pred_sev": 0.576023
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (83).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.061066,
-      "pred_sev": 0.027458
+      "pred_sev": 0.016811
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (87).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.254177,
-      "pred_sev": 0.154781
+      "pred_sev": 0.166962
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (88).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.620697,
-      "pred_sev": 0.408581
+      "pred_sev": 0.479523
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (9).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.992779,
-      "pred_sev": 0.349125
+      "pred_sev": 0.426891
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (90).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.501904,
-      "pred_sev": 0.369286
+      "pred_sev": 0.451832
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (93).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.870052,
-      "pred_sev": 0.782803
+      "pred_sev": 0.642078
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (94).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.286625,
-      "pred_sev": 0.057789
+      "pred_sev": 0.114292
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (98).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.207722,
-      "pred_sev": 0.058811
+      "pred_sev": 0.082611
     },
     {
       "name": "banana_bunchy_top_Baidu_0001.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.085037,
-      "pred_sev": 0.010361
+      "pred_sev": 0.019207
     },
     {
       "name": "banana_bunchy_top_Baidu_0002.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.16399,
-      "pred_sev": 0.022434
+      "pred_sev": 0.033527
     },
     {
       "name": "banana_bunchy_top_Baidu_0004.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.056107,
-      "pred_sev": 0.001431
+      "pred_sev": 0.019718
     },
     {
       "name": "banana_bunchy_top_Baidu_0011.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.141888,
-      "pred_sev": 0.007458
+      "pred_sev": 0.025425
     },
     {
       "name": "banana_bunchy_top_Baidu_0018.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.029305,
-      "pred_sev": 0.009506
+      "pred_sev": 0.022949
     },
     {
       "name": "banana_bunchy_top_Baidu_0023.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.089184,
-      "pred_sev": 0.011185
+      "pred_sev": 0.030506
     },
     {
       "name": "banana_bunchy_top_Baidu_0028.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.245869,
-      "pred_sev": 0.042801
+      "pred_sev": 0.104748
     },
     {
       "name": "banana_bunchy_top_Baidu_0035.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.076393,
-      "pred_sev": 0.005974
+      "pred_sev": 0.042763
     },
     {
       "name": "banana_bunchy_top_Baidu_0038.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.055164,
-      "pred_sev": 0.075256
+      "pred_sev": 0.077114
     },
     {
       "name": "banana_bunchy_top_Baidu_0040.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.0257,
-      "pred_sev": 0.069359
+      "pred_sev": 0.057217
     },
     {
       "name": "banana_bunchy_top_Baidu_0050.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.016914,
-      "pred_sev": 0.008823
+      "pred_sev": 0.015289
     },
     {
       "name": "banana_bunchy_top_Baidu_0053.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.222046,
-      "pred_sev": 0.0
+      "pred_sev": 0.021687
     },
     {
       "name": "banana_bunchy_top_Baidu_0057.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.088261,
-      "pred_sev": 0.0
+      "pred_sev": 0.01033
     },
     {
       "name": "banana_bunchy_top_Baidu_0058.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.021069,
-      "pred_sev": 0.008362
+      "pred_sev": 0.00127
     },
     {
       "name": "banana_bunchy_top_Baidu_0069.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.111328,
-      "pred_sev": 0.028793
+      "pred_sev": 0.005516
     },
     {
       "name": "banana_bunchy_top_Baidu_0071.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.00927,
-      "pred_sev": 0.007885
+      "pred_sev": 0.014942
     },
     {
       "name": "banana_bunchy_top_Baidu_0074.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.045986,
-      "pred_sev": 0.000843
+      "pred_sev": 0.021637
     },
     {
       "name": "banana_bunchy_top_Baidu_0075.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.086189,
-      "pred_sev": 0.004803
+      "pred_sev": 0.020298
     },
     {
       "name": "banana_bunchy_top_Baidu_0080.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.176044,
-      "pred_sev": 0.024921
+      "pred_sev": 0.032799
     },
     {
       "name": "banana_bunchy_top_Baidu_0147.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.05925,
-      "pred_sev": 0.047108
+      "pred_sev": 0.083324
     },
     {
       "name": "banana_bunchy_top_Baidu_0160.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.214485,
-      "pred_sev": 0.021564
+      "pred_sev": 0.060745
     },
     {
       "name": "banana_bunchy_top_Bing_0010.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.147705,
-      "pred_sev": 0.022381
+      "pred_sev": 0.025421
     },
     {
       "name": "banana_bunchy_top_Bing_0012.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.005348,
-      "pred_sev": 0.014561
+      "pred_sev": 0.080067
     },
     {
       "name": "banana_bunchy_top_Bing_0026.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.023136,
-      "pred_sev": 0.02161
+      "pred_sev": 0.028767
     },
     {
       "name": "banana_bunchy_top_Bing_0045.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.039101,
-      "pred_sev": 0.025837
+      "pred_sev": 0.074165
     },
     {
       "name": "banana_bunchy_top_Bing_0054.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.096035,
-      "pred_sev": 0.000359
+      "pred_sev": 0.037552
     },
     {
       "name": "banana_bunchy_top_Bing_0057.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.273678,
-      "pred_sev": 0.016243
+      "pred_sev": 0.017097
     },
     {
       "name": "banana_bunchy_top_Bing_0066.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.120064,
-      "pred_sev": 0.0
+      "pred_sev": 0.001263
     },
     {
       "name": "banana_bunchy_top_Bing_0081.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.046947,
-      "pred_sev": 0.004749
+      "pred_sev": 0.019394
     },
     {
       "name": "banana_bunchy_top_Bing_0095.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.137169,
-      "pred_sev": 0.008434
+      "pred_sev": 0.037846
     },
     {
       "name": "banana_bunchy_top_Bing_0112.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.134411,
-      "pred_sev": 0.003418
+      "pred_sev": 0.001118
     },
     {
       "name": "banana_bunchy_top_Bing_0119.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.157059,
-      "pred_sev": 0.033844
+      "pred_sev": 0.06345
     },
     {
       "name": "banana_bunchy_top_Bing_0141.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.185677,
-      "pred_sev": 0.06731
+      "pred_sev": 0.072937
     },
     {
       "name": "banana_bunchy_top_Bing_0172.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.237984,
-      "pred_sev": 0.034336
+      "pred_sev": 0.054443
     },
     {
       "name": "banana_bunchy_top_Bing_0187.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.10564,
-      "pred_sev": 0.0
+      "pred_sev": 0.002686
     },
     {
       "name": "banana_bunchy_top_Bing_0189.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.141102,
-      "pred_sev": 0.025925
+      "pred_sev": 0.033646
     },
     {
       "name": "banana_bunchy_top_Bing_0213.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.096558,
-      "pred_sev": 0.000275
+      "pred_sev": 0.018669
     },
     {
       "name": "banana_bunchy_top_Bing_0223.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.009842,
-      "pred_sev": 9.2e-05
+      "pred_sev": 0.000473
     },
     {
       "name": "banana_bunchy_top_Bing_0243.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.081673,
-      "pred_sev": 0.025597
+      "pred_sev": 0.058491
     },
     {
       "name": "banana_bunchy_top_Bing_0245.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.276043,
-      "pred_sev": 0.016537
+      "pred_sev": 0.046574
     },
     {
       "name": "banana_bunchy_top_Bing_0251.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.250099,
-      "pred_sev": 7.2e-05
+      "pred_sev": 0.022751
     },
     {
       "name": "banana_bunchy_top_Bing_0258.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.182137,
-      "pred_sev": 0.026737
+      "pred_sev": 0.047409
     },
     {
       "name": "banana_bunchy_top_Bing_0259.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.064415,
-      "pred_sev": 0.002403
+      "pred_sev": 0.04541
     },
     {
       "name": "banana_bunchy_top_Bing_0286.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.071037,
-      "pred_sev": 0.066238
+      "pred_sev": 0.071705
     },
     {
       "name": "banana_bunchy_top_Bing_0292.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.029873,
-      "pred_sev": 0.009418
+      "pred_sev": 0.035572
     },
     {
       "name": "banana_bunchy_top_Bing_0315.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.013218,
-      "pred_sev": 0.014923
+      "pred_sev": 0.006691
     },
     {
       "name": "banana_bunchy_top_Bing_0347.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.134819,
-      "pred_sev": 0.06731
+      "pred_sev": 0.072937
     },
     {
       "name": "banana_bunchy_top_Bing_0351.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.044876,
-      "pred_sev": 0.059017
+      "pred_sev": 0.028397
     },
     {
       "name": "banana_bunchy_top_Google_0026.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.186813,
-      "pred_sev": 0.013012
+      "pred_sev": 0.033497
     },
     {
       "name": "banana_bunchy_top_Google_0027.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.191299,
-      "pred_sev": 0.021854
+      "pred_sev": 0.014248
     },
     {
       "name": "banana_bunchy_top_Google_0069.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.176277,
-      "pred_sev": 0.004616
+      "pred_sev": 0.007843
     },
     {
       "name": "banana_bunchy_top_Google_0109.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.120193,
-      "pred_sev": 0.033096
+      "pred_sev": 0.09325
     },
     {
       "name": "banana_bunchy_top_Google_0224.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.255993,
-      "pred_sev": 0.027397
+      "pred_sev": 0.02142
     },
     {
       "name": "banana_bunchy_top_Google_0362.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.242252,
-      "pred_sev": 0.004322
+      "pred_sev": 0.002796
     },
     {
       "name": "banana_cigar_end_rot_Bing_0001.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.119263,
-      "pred_sev": 0.092598
+      "pred_sev": 0.113979
     },
     {
       "name": "banana_cigar_end_rot_Bing_0008.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.036613,
-      "pred_sev": 0.044697
+      "pred_sev": 0.07822
     },
     {
       "name": "banana_cigar_end_rot_Bing_0009.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.172562,
-      "pred_sev": 0.148045
+      "pred_sev": 0.166691
     },
     {
       "name": "banana_cigar_end_rot_Bing_0010.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.04681,
-      "pred_sev": 0.012833
+      "pred_sev": 0.034725
     },
     {
       "name": "banana_cigar_end_rot_Bing_0011.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.136864,
-      "pred_sev": 0.118942
+      "pred_sev": 0.132614
     },
     {
       "name": "banana_cigar_end_rot_Bing_0015.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.119232,
-      "pred_sev": 0.127502
+      "pred_sev": 0.131279
     },
     {
       "name": "banana_cigar_end_rot_Bing_0019.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.045597,
-      "pred_sev": 0.008873
+      "pred_sev": 0.021194
     },
     {
       "name": "banana_cigar_end_rot_Bing_0031.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.19405,
-      "pred_sev": 0.051258
+      "pred_sev": 0.080322
     },
     {
       "name": "banana_cigar_end_rot_Bing_0048.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.574684,
-      "pred_sev": 0.544621
+      "pred_sev": 0.571419
     },
     {
       "name": "banana_cigar_end_rot_Bing_0071.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.130646,
-      "pred_sev": 0.105057
+      "pred_sev": 0.086998
     },
     {
       "name": "banana_cigar_end_rot_Bing_0090.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.099499,
-      "pred_sev": 0.001488
+      "pred_sev": 0.046993
     },
     {
       "name": "banana_cigar_end_rot_Bing_0136.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.410492,
-      "pred_sev": 0.428238
+      "pred_sev": 0.451015
     },
     {
       "name": "banana_cigar_end_rot_Bing_0149.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.058922,
-      "pred_sev": 0.000492
+      "pred_sev": 0.013783
     },
     {
       "name": "banana_cigar_end_rot_Google_0006.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.139084,
-      "pred_sev": 0.15802
+      "pred_sev": 0.18269
     },
     {
       "name": "banana_cigar_end_rot_Google_0009.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.171654,
-      "pred_sev": 0.067741
+      "pred_sev": 0.151554
     },
     {
       "name": "banana_cigar_end_rot_Google_0010.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.187725,
-      "pred_sev": 0.174805
+      "pred_sev": 0.273521
     },
     {
       "name": "banana_cigar_end_rot_Google_0029.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.048977,
-      "pred_sev": 0.060005
+      "pred_sev": 0.128769
     },
     {
       "name": "banana_cigar_end_rot_Google_0036.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.143059,
-      "pred_sev": 0.149334
+      "pred_sev": 0.15435
     },
     {
       "name": "banana_cigar_end_rot_Google_0182.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.071438,
-      "pred_sev": 0.068993
+      "pred_sev": 0.080814
     },
     {
       "name": "banana_cigar_end_rot_Google_0263.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.012829,
-      "pred_sev": 0.056931
+      "pred_sev": 0.265167
     },
     {
       "name": "banana_cigar_end_rot_Google_0358.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.098778,
-      "pred_sev": 0.096867
+      "pred_sev": 0.101501
     },
     {
       "name": "banana_cordana_leaf_spot_Baidu_0011.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.373875,
-      "pred_sev": 0.170063
+      "pred_sev": 0.196655
     },
     {
       "name": "banana_cordana_leaf_spot_Baidu_0042.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.651894,
-      "pred_sev": 0.488705
+      "pred_sev": 0.428493
     },
     {
       "name": "banana_cordana_leaf_spot_Baidu_0047.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.05809,
-      "pred_sev": 0.029728
+      "pred_sev": 0.030499
     },
     {
       "name": "banana_cordana_leaf_spot_Baidu_0128.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.044544,
-      "pred_sev": 0.036301
+      "pred_sev": 0.019493
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0000.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.244686,
-      "pred_sev": 0.098057
+      "pred_sev": 0.11935
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0003.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.18557,
-      "pred_sev": 0.055218
+      "pred_sev": 0.084553
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0005.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.07703,
-      "pred_sev": 0.070107
+      "pred_sev": 0.071117
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0006.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.270153,
-      "pred_sev": 0.183044
+      "pred_sev": 0.211273
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0008.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.763592,
-      "pred_sev": 0.403042
+      "pred_sev": 0.232533
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0010.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.83448,
-      "pred_sev": 0.026291
+      "pred_sev": 0.035271
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0018.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.965183,
-      "pred_sev": 0.142513
+      "pred_sev": 0.241318
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0020.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.188683,
-      "pred_sev": 0.125053
+      "pred_sev": 0.100178
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0034.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.056572,
-      "pred_sev": 0.003471
+      "pred_sev": 0.052052
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0058.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.158756,
-      "pred_sev": 0.039928
+      "pred_sev": 0.050152
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0061.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.305973,
-      "pred_sev": 0.052071
+      "pred_sev": 0.028191
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0084.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.300793,
-      "pred_sev": 0.161209
+      "pred_sev": 0.232185
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0197.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.995728,
-      "pred_sev": 0.145844
+      "pred_sev": 0.384186
     },
     {
       "name": "banana_cordana_leaf_spot_Google_0117.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.206619,
-      "pred_sev": 0.06089
+      "pred_sev": 0.079979
     },
     {
       "name": "banana_panama_disease_105.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.198856,
-      "pred_sev": 0.195362
+      "pred_sev": 0.174519
     },
     {
       "name": "banana_panama_disease_106.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.085098,
-      "pred_sev": 0.017071
+      "pred_sev": 0.007748
     },
     {
       "name": "banana_panama_disease_11.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.038376,
-      "pred_sev": 0.014854
+      "pred_sev": 0.036983
     },
     {
       "name": "banana_panama_disease_111.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.129745,
-      "pred_sev": 0.069572
+      "pred_sev": 0.053612
     },
     {
       "name": "banana_panama_disease_117.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.084671,
-      "pred_sev": 0.066837
+      "pred_sev": 0.070816
     },
     {
       "name": "banana_panama_disease_13.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.041122,
-      "pred_sev": 0.083168
+      "pred_sev": 0.057812
     },
     {
       "name": "banana_panama_disease_16.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.403664,
-      "pred_sev": 0.008675
+      "pred_sev": 0.083241
     },
     {
       "name": "banana_panama_disease_19.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.092628,
-      "pred_sev": 0.023056
+      "pred_sev": 0.034935
     },
     {
       "name": "banana_panama_disease_2.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.028011,
-      "pred_sev": 0.086987
+      "pred_sev": 0.085636
     },
     {
       "name": "banana_panama_disease_22.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.091557,
-      "pred_sev": 0.062187
+      "pred_sev": 0.05003
     },
     {
       "name": "banana_panama_disease_25.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.030994,
-      "pred_sev": 0.099842
+      "pred_sev": 0.200684
     },
     {
       "name": "banana_panama_disease_3.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.05109,
-      "pred_sev": 0.023624
+      "pred_sev": 0.014496
     },
     {
       "name": "banana_panama_disease_31.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.67466,
-      "pred_sev": 0.188828
+      "pred_sev": 0.521416
     },
     {
       "name": "banana_panama_disease_33.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.091526,
-      "pred_sev": 0.052387
+      "pred_sev": 0.057495
     },
     {
       "name": "banana_panama_disease_34.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.118786,
-      "pred_sev": 0.011932
+      "pred_sev": 0.030212
     },
     {
       "name": "banana_panama_disease_4.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.066418,
-      "pred_sev": 0.018539
+      "pred_sev": 0.012295
     },
     {
       "name": "banana_panama_disease_49.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.025223,
-      "pred_sev": 0.029175
+      "pred_sev": 0.00906
     },
     {
       "name": "banana_panama_disease_5.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.224384,
-      "pred_sev": 0.234837
+      "pred_sev": 0.159744
     },
     {
       "name": "banana_panama_disease_51.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.110256,
-      "pred_sev": 0.022171
+      "pred_sev": 0.025623
     },
     {
       "name": "banana_panama_disease_55.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.199112,
-      "pred_sev": 0.016987
+      "pred_sev": 0.018036
     },
     {
       "name": "banana_panama_disease_7.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.353458,
-      "pred_sev": 0.031624
+      "pred_sev": 0.048374
     },
     {
       "name": "banana_panama_disease_80.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.105293,
-      "pred_sev": 0.00013
+      "pred_sev": 0.018379
     },
     {
       "name": "banana_panama_disease_google_0000.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.057213,
-      "pred_sev": 0.010147
+      "pred_sev": 0.017612
     },
     {
       "name": "banana_panama_disease_google_0001.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.442223,
-      "pred_sev": 0.228603
+      "pred_sev": 0.219006
     },
     {
       "name": "banana_panama_disease_google_0007.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.112278,
-      "pred_sev": 0.003918
+      "pred_sev": 0.0331
     },
     {
       "name": "banana_panama_disease_google_0015.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.278755,
-      "pred_sev": 0.012756
+      "pred_sev": 0.022068
     },
     {
       "name": "banana_panama_disease_google_0016.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.071728,
-      "pred_sev": 0.007622
+      "pred_sev": 0.010284
     },
     {
       "name": "banana_panama_disease_google_0031.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.436501,
-      "pred_sev": 0.231693
+      "pred_sev": 0.165054
     },
     {
       "name": "banana_panama_disease_google_0044.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.137379,
-      "pred_sev": 0.05265
+      "pred_sev": 0.051838
     },
     {
       "name": "banana_panama_disease_google_0062.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.319485,
-      "pred_sev": 0.341213
+      "pred_sev": 0.39341
     },
     {
       "name": "banana_panama_disease_google_0094.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.25539,
-      "pred_sev": 0.024887
+      "pred_sev": 0.050251
     },
     {
       "name": "banana_panama_disease_google_0105.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.050034,
-      "pred_sev": 0.006531
+      "pred_sev": 0.009583
     },
     {
       "name": "banana_panama_disease_google_0144.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.138561,
-      "pred_sev": 0.030067
+      "pred_sev": 0.051048
     },
     {
       "name": "banana_anthracnose_Baidu_0019.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.028194,
-      "pred_sev": 0.024719
+      "pred_sev": 0.045204
     },
     {
       "name": "banana_anthracnose_Baidu_0021.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.028351,
-      "pred_sev": 0.042824
+      "pred_sev": 0.071659
     },
     {
       "name": "banana_anthracnose_Baidu_0054.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.589561,
-      "pred_sev": 0.623665
+      "pred_sev": 0.628414
     },
     {
       "name": "banana_anthracnose_Baidu_0115.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.003723,
-      "pred_sev": 0.02372
+      "pred_sev": 0.104172
     },
     {
       "name": "banana_anthracnose_Bing_0000.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.303612,
-      "pred_sev": 0.272671
+      "pred_sev": 0.327938
     },
     {
       "name": "banana_anthracnose_Bing_0187.jpg",
       "plant": "Banana",
       "disease": "banana anthracnose",
       "gt_sev": 0.21109,
-      "pred_sev": 0.571404
+      "pred_sev": 0.63731
     },
     {
       "name": "banana_black_leaf_streak_Baidu_0002.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.102829,
-      "pred_sev": 0.077713
+      "pred_sev": 0.065483
     },
     {
       "name": "banana_black_leaf_streak_Bing_0009.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.93158,
-      "pred_sev": 0.36673
+      "pred_sev": 0.688423
     },
     {
       "name": "banana_black_leaf_streak_Bing_0073.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.212009,
-      "pred_sev": 0.12875
+      "pred_sev": 0.157829
     },
     {
       "name": "banana_black_leaf_streak_Bing_0165.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.449211,
-      "pred_sev": 0.187847
+      "pred_sev": 0.220718
     },
     {
       "name": "banana_black_leaf_streak_Bing_0230.jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.547215,
-      "pred_sev": 0.454018
+      "pred_sev": 0.385872
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (15).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.380566,
-      "pred_sev": 0.339714
+      "pred_sev": 0.339859
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (55).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.999233,
-      "pred_sev": 0.530537
+      "pred_sev": 0.517101
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (66).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.032352,
-      "pred_sev": 0.014137
+      "pred_sev": 0.010864
     },
     {
       "name": "banana_black_leaf_streak_banana black sigatoka (69).jpg",
       "plant": "Banana",
       "disease": "banana black leaf streak",
       "gt_sev": 0.872253,
-      "pred_sev": 0.271767
+      "pred_sev": 0.146866
     },
     {
       "name": "banana_bunchy_top_Baidu_0003.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.155544,
-      "pred_sev": 0.041164
+      "pred_sev": 0.055325
     },
     {
       "name": "banana_bunchy_top_Baidu_0022.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.09211,
-      "pred_sev": 0.011803
+      "pred_sev": 0.016006
     },
     {
       "name": "banana_bunchy_top_Baidu_0046.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.217068,
-      "pred_sev": 0.000763
+      "pred_sev": 0.003609
     },
     {
       "name": "banana_bunchy_top_Baidu_0152.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.123398,
-      "pred_sev": 0.019104
+      "pred_sev": 0.010891
     },
     {
       "name": "banana_bunchy_top_Bing_0226.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.0881,
-      "pred_sev": 0.030914
+      "pred_sev": 0.05798
     },
     {
       "name": "banana_bunchy_top_Bing_0242.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.242657,
-      "pred_sev": 0.009495
+      "pred_sev": 0.021732
     },
     {
       "name": "banana_bunchy_top_Google_0159.jpg",
       "plant": "Banana",
       "disease": "banana bunchy top",
       "gt_sev": 0.141415,
-      "pred_sev": 0.035374
+      "pred_sev": 0.101814
     },
     {
       "name": "banana_cigar_end_rot_Bing_0182.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.057808,
-      "pred_sev": 0.033073
+      "pred_sev": 0.095032
     },
     {
       "name": "banana_cigar_end_rot_Google_0040.jpg",
       "plant": "Banana",
       "disease": "banana cigar end rot",
       "gt_sev": 0.059467,
-      "pred_sev": 0.169144
+      "pred_sev": 0.65295
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0031.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.238853,
-      "pred_sev": 0.071655
+      "pred_sev": 0.071804
     },
     {
       "name": "banana_cordana_leaf_spot_Bing_0054.jpg",
       "plant": "Banana",
       "disease": "banana cordana leaf spot",
       "gt_sev": 0.314255,
-      "pred_sev": 0.076164
+      "pred_sev": 0.068916
     },
     {
       "name": "banana_panama_disease_10.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.110065,
-      "pred_sev": 0.146812
+      "pred_sev": 0.107037
     },
     {
       "name": "banana_panama_disease_109.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.0355,
-      "pred_sev": 0.043133
+      "pred_sev": 0.021725
     },
     {
       "name": "banana_panama_disease_131.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.112877,
-      "pred_sev": 0.031822
+      "pred_sev": 0.05225
     },
     {
       "name": "banana_panama_disease_google_0019.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.041325,
-      "pred_sev": 0.012604
+      "pred_sev": 0.106873
     },
     {
       "name": "banana_panama_disease_google_0049.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.134724,
-      "pred_sev": 0.010258
+      "pred_sev": 0.008904
     },
     {
       "name": "banana_panama_disease_google_0070.jpg",
       "plant": "Banana",
       "disease": "banana panama disease",
       "gt_sev": 0.388855,
-      "pred_sev": 0.019463
+      "pred_sev": 0.046852
     }
   ]
 }

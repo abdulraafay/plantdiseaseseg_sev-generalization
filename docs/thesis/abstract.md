@@ -1,30 +1,7 @@
-Plant diseases cause an estimated 20–40% of global crop yield losses each year,
-and quantifying how much of a plant is affected is needed for proportionate
-treatment. Most computer-vision systems detect or classify disease from
-controlled, single-leaf images and report only its presence. This thesis asks a
-different question: when a segmentation model is trained on some crops and then
-deployed on a crop it has never seen, does it still *localise* disease, and does
-the severity number it reports remain trustworthy?
+Plant diseases reduce harvests, with losses across major crops estimated at 8–41% of yield. Treatment has to match the problem, so a grower needs to know how much is affected, not only which disease is present.
 
-The work uses the PlantSeg dataset of in-the-wild images with expert-verified
-disease masks. Because web-scraped data reuses the same photograph under
-different labels, near-duplicates are removed by an image fingerprint (a 64-bit
-dHash) confirmed by a pixel-level difference test (MAD ≤ 1), and only crops with
-at least two diseases of at least 50 images are kept, giving 14 crops and 58
-disease classes. Severity is defined throughout as an *image-relative
-disease-pixel-proportion proxy* — the fraction of an image's pixels that are
-diseased — and not as a leaf-area severity measurement.
+Most computer-vision systems answer a narrower question: they detect or classify disease from a single leaf and return a label, which cannot say how much tissue is diseased. Segmentation comes closer, because it marks diseased pixels. Recent convolutional, transformer and modern-backbone models mark them accurately on the crops they were trained on, and PlantSeg allows comparison across crops. Whether the severity derived from those masks survives an unseen crop is rarely tested.
 
-Models are evaluated in-domain and under leave-one-crop-out (LOCO) cross-crop
-validation. In-domain, four architectures (U-Net, DeepLabV3+, SegFormer and
-ConvNeXt-B) localise disease well (foreground Dice 0.74–0.81) and estimate the
-severity proxy reliably (R² 0.65–0.78). Under LOCO, localisation degrades only
-modestly (foreground Dice 0.77 → 0.65) while the severity proxy degrades
-substantially (R² 0.65 → 0.13): on four of the fourteen crops the model is worse
-than simply predicting that crop's mean severity. The degradation is strongly
-associated with segmentation error rather than with a constant offset, and
-holding out a single disease while keeping its crop is far milder (R² ≈ 0.45),
-which indicates that the unseen crop's appearance is the main driver. A stronger
-backbone reduces but does not remove the effect. The thesis closes by testing
-whether the model can flag the predictions on which it is likely to be
-unreliable.
+This thesis tests that. It uses PlantSeg v7, field images with expert-verified masks. Near-duplicates are removed by a pixel-checked fingerprint, leaving 23 crops, 58 classes and 5,868 images, of which 14 support a whole-crop holdout. Severity is the diseased fraction of the image: a proxy for visible damage, not leaf area.
+
+Four architectures were compared in-domain and with one crop held out. On the 14 crops scored both ways, in-domain Dice was 0.75 and severity R² 0.48; with the crop held out they fell to 0.66 and 0.16, paired drops of 0.098 and 0.321. Four crops fell below the crop-average baseline. The loss tracks segmentation error: missed lesions under-report high severity, while false positives over-report low severity. A stronger model narrows the gap. Pretraining helps but augmentation does not. Holding out a disease is no easier. Uncertainty scores warn of unreliable predictions.

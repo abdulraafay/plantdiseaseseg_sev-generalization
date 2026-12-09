@@ -31,6 +31,13 @@ runs/**/.*
 # ---- cloud scratch (written by scripts/cloud/bootstrap.sh) ----
 .cloud_env
 
+# ---- secrets: never commit (app password + session signing key) ----
+.env
+webapp/.env
+
+# ---- webapp runtime cache (prediction overlays + confusion matrices) ----
+webapp/cache/
+
 # ---- python ----
 .venv/
 __pycache__/
@@ -47,7 +54,16 @@ __pycache__/
 ._*
 *.swp
 
+# ---- office lock/owner files (created while a .docx is open in Word) ----
+~$*
+
 # NOTE: artifacts/ IS committed on purpose -- it holds the frozen
 # class_map.json, manifest.csv, splits/ and preregistration.json, i.e. the
 # pre-registration of the study, plus experiments/plan.json (the generated run
 # matrix + compute budget). docs/PlantSeg_Reference.pdf is also committed.
+
+# ---- versioned thesis drafts and correspondence: not part of the code artefact ----
+docs/thesis/versions/
+Gmail*.pdf
+docs/thesis/*.pdf
+docs/thesis/*.docx

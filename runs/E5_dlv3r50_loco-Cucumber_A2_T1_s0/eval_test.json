@@ -10,39 +10,39 @@
     "encoder": "resnet50"
   },
   "checkpoint": "ckpt_best.pt",
-  "checkpoint_iteration": 19000,
+  "checkpoint_iteration": 16000,
   "device": "cuda",
   "metrics": {
     "n_images": 372,
     "num_classes": 59,
-    "miou": 0.012838312963977158,
-    "mdice": 0.01471758563872056,
-    "macc": 0.2072825174058856,
-    "aacc": 0.5463744030203871,
-    "n_classes_present": 58,
-    "foreground_iou": 0.5869143929109164,
-    "foreground_dice": 0.7396925701005519,
-    "foreground_precision": 0.7027788587115285,
-    "foreground_recall": 0.7806990684269645,
-    "mae": 0.13791292457170384,
-    "r2": 0.34687880767030743,
-    "bias": 0.03781116649668704,
+    "miou": 0.18485158552567835,
+    "mdice": 0.21254560369397885,
+    "macc": 0.20716791137604684,
+    "aacc": 0.5460723138624622,
+    "n_classes_present": 4,
+    "foreground_iou": 0.5760211850542192,
+    "foreground_dice": 0.7309815255235957,
+    "foreground_precision": 0.6984268262455606,
+    "foreground_recall": 0.766719443927831,
+    "mae": 0.1459826192548198,
+    "r2": 0.2963257499830705,
+    "bias": 0.03334582749233451,
     "per_class": {
       "iou": [
-        0.7446221519106752,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.7394063421027134,
         NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -90,20 +90,20 @@
         0.0
       ],
       "dice": [
-        0.8536199670457926,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
+        0.8501824147759154,
         NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         0.0,
         0.0,
@@ -151,7 +151,7 @@
         0.0
       ],
       "recall": [
-        0.8291300696235424,
+        0.8286716455041874,
         NaN,
         NaN,
         NaN,
@@ -278,61 +278,61 @@
         {
           "name": "Cucumber",
           "n": 372,
-          "mae": 0.137913,
-          "mae_norm": 0.404405,
+          "mae": 0.145983,
+          "mae_norm": 0.428068,
           "mean_gt": 0.341027,
-          "mean_pred": 0.378838,
-          "bias": 0.037811
+          "mean_pred": 0.374373,
+          "bias": 0.033346
         }
       ],
       "disease": [
         {
           "name": "cucumber angular leaf spot",
           "n": 148,
-          "mae": 0.135787,
-          "mae_norm": 0.344691,
+          "mae": 0.133975,
+          "mae_norm": 0.340093,
           "mean_gt": 0.393938,
-          "mean_pred": 0.439249,
-          "bias": 0.045311
+          "mean_pred": 0.397028,
+          "bias": 0.003091
         },
         {
           "name": "cucumber bacterial wilt",
           "n": 80,
-          "mae": 0.148376,
-          "mae_norm": 0.675355,
+          "mae": 0.149747,
+          "mae_norm": 0.681592,
           "mean_gt": 0.219701,
-          "mean_pred": 0.153273,
-          "bias": -0.066428
+          "mean_pred": 0.164707,
+          "bias": -0.054995
         },
         {
           "name": "cucumber powdery mildew",
           "n": 144,
-          "mae": 0.134285,
-          "mae_norm": 0.379284,
+          "mae": 0.156232,
+          "mae_norm": 0.441272,
           "mean_gt": 0.354049,
-          "mean_pred": 0.442063,
-          "bias": 0.088013
+          "mean_pred": 0.467569,
+          "bias": 0.113519
         }
       ]
     },
     "foreground_dice_ci": {
-      "mean": 0.7389950120686668,
-      "lo": 0.7165706510548983,
-      "hi": 0.7607694962091248,
+      "mean": 0.7301219774247695,
+      "lo": 0.7057864479788808,
+      "hi": 0.7522689031332112,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "miou_ci": {
-      "mean": 0.013153647018287,
-      "lo": 0.012651567816641538,
-      "hi": 0.013792119291530378,
+      "mean": 0.18480017971323728,
+      "lo": 0.17978902960596865,
+      "hi": 0.18942656675425978,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "mae_ci": {
-      "mean": 0.13801239804298648,
-      "lo": 0.12495511526702553,
-      "hi": 0.15272131094368555,
+      "mean": 0.146185026620024,
+      "lo": 0.13203548103250481,
+      "hi": 0.16095530756058232,
       "n_boot": 1000,
       "alpha": 0.05
     }
@@ -345,8 +345,8 @@
       "disease": "apple black rot",
       "n_train": 42,
       "n_eval": 0,
-      "iou": 0.0,
-      "dice": 0.0,
+      "iou": NaN,
+      "dice": NaN,
       "recall": NaN,
       "pixels": 0
     },
@@ -489,8 +489,8 @@
       "disease": "coffee berry blotch",
       "n_train": 45,
       "n_eval": 0,
-      "iou": NaN,
-      "dice": NaN,
+      "iou": 0.0,
+      "dice": 0.0,
       "recall": NaN,
       "pixels": 0
     },
@@ -1041,2604 +1041,2604 @@
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.477562,
-      "pred_sev": 0.82016
+      "pred_sev": 0.853348
     },
     {
       "name": "cucumber_angular_leaf_spot_130.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.478596,
-      "pred_sev": 0.370914
+      "pred_sev": 0.530163
     },
     {
       "name": "cucumber_angular_leaf_spot_141.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.431065,
-      "pred_sev": 0.482796
+      "pred_sev": 0.476147
     },
     {
       "name": "cucumber_angular_leaf_spot_154.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.837959,
-      "pred_sev": 0.888611
+      "pred_sev": 0.893253
     },
     {
       "name": "cucumber_angular_leaf_spot_156.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.321884,
-      "pred_sev": 0.615479
+      "pred_sev": 0.545055
     },
     {
       "name": "cucumber_angular_leaf_spot_172.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.219959,
-      "pred_sev": 0.252094
+      "pred_sev": 0.26609
     },
     {
       "name": "cucumber_angular_leaf_spot_175.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.156784,
-      "pred_sev": 0.425804
+      "pred_sev": 0.334167
     },
     {
       "name": "cucumber_angular_leaf_spot_20.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.097424,
-      "pred_sev": 0.030689
+      "pred_sev": 0.052959
     },
     {
       "name": "cucumber_angular_leaf_spot_214.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.295712,
-      "pred_sev": 0.50742
+      "pred_sev": 0.311787
     },
     {
       "name": "cucumber_angular_leaf_spot_217.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.532619,
-      "pred_sev": 0.461296
+      "pred_sev": 0.518986
     },
     {
       "name": "cucumber_angular_leaf_spot_243.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.590065,
-      "pred_sev": 0.688995
+      "pred_sev": 0.659126
     },
     {
       "name": "cucumber_angular_leaf_spot_261.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.383183,
-      "pred_sev": 0.307007
+      "pred_sev": 0.285679
     },
     {
       "name": "cucumber_angular_leaf_spot_286.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.282181,
-      "pred_sev": 0.217434
+      "pred_sev": 0.177231
     },
     {
       "name": "cucumber_angular_leaf_spot_292.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.109684,
-      "pred_sev": 0.287834
+      "pred_sev": 0.247437
     },
     {
       "name": "cucumber_angular_leaf_spot_311.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.36298,
-      "pred_sev": 0.349213
+      "pred_sev": 0.256649
     },
     {
       "name": "cucumber_angular_leaf_spot_328.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.496201,
-      "pred_sev": 0.192131
+      "pred_sev": 0.259232
     },
     {
       "name": "cucumber_angular_leaf_spot_33.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.156372,
-      "pred_sev": 0.213379
+      "pred_sev": 0.222866
     },
     {
       "name": "cucumber_angular_leaf_spot_41.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.716801,
-      "pred_sev": 0.749287
+      "pred_sev": 0.63023
     },
     {
       "name": "cucumber_angular_leaf_spot_42.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.419994,
-      "pred_sev": 0.421326
+      "pred_sev": 0.03727
     },
     {
       "name": "cucumber_angular_leaf_spot_48.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.049461,
-      "pred_sev": 0.132168
+      "pred_sev": 0.081493
     },
     {
       "name": "cucumber_angular_leaf_spot_6.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.909538,
-      "pred_sev": 0.886608
+      "pred_sev": 0.878315
     },
     {
       "name": "cucumber_angular_leaf_spot_7.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.137207,
-      "pred_sev": 0.021408
+      "pred_sev": 0.032368
     },
     {
       "name": "cucumber_angular_leaf_spot_75.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.160683,
-      "pred_sev": 0.503517
+      "pred_sev": 0.394413
     },
     {
       "name": "cucumber_angular_leaf_spot_79.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.53791,
-      "pred_sev": 0.407673
+      "pred_sev": 0.270908
     },
     {
       "name": "cucumber_angular_leaf_spot_9.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.690117,
-      "pred_sev": 0.79697
+      "pred_sev": 0.771084
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0018.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.381474,
-      "pred_sev": 0.107971
+      "pred_sev": 0.099098
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0028.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.769897,
-      "pred_sev": 0.358238
+      "pred_sev": 0.2771
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0043.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.385979,
-      "pred_sev": 0.485844
+      "pred_sev": 0.161385
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0083.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.177883,
-      "pred_sev": 0.056324
+      "pred_sev": 0.03236
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0116.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.154522,
-      "pred_sev": 0.03204
+      "pred_sev": 0.042019
     },
     {
       "name": "cucumber_bacterial_wilt_109.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.34034,
-      "pred_sev": 0.662273
+      "pred_sev": 0.602238
     },
     {
       "name": "cucumber_bacterial_wilt_12.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.376976,
-      "pred_sev": 0.114815
+      "pred_sev": 0.173103
     },
     {
       "name": "cucumber_bacterial_wilt_139.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.271446,
-      "pred_sev": 0.052929
+      "pred_sev": 0.118263
     },
     {
       "name": "cucumber_bacterial_wilt_14.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.26194,
-      "pred_sev": 0.046898
+      "pred_sev": 0.075291
     },
     {
       "name": "cucumber_bacterial_wilt_184.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.597363,
-      "pred_sev": 0.701843
+      "pred_sev": 0.729897
     },
     {
       "name": "cucumber_bacterial_wilt_313.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.024132,
-      "pred_sev": 0.116947
+      "pred_sev": 0.047779
     },
     {
       "name": "cucumber_bacterial_wilt_38.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.019176,
-      "pred_sev": 0.043121
+      "pred_sev": 0.052231
     },
     {
       "name": "cucumber_bacterial_wilt_50.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.055603,
-      "pred_sev": 0.025002
+      "pred_sev": 0.097641
     },
     {
       "name": "cucumber_bacterial_wilt_58.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.301636,
-      "pred_sev": 0.104485
+      "pred_sev": 0.060276
     },
     {
       "name": "cucumber_bacterial_wilt_69.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.211758,
-      "pred_sev": 0.012161
+      "pred_sev": 0.062019
     },
     {
       "name": "cucumber_bacterial_wilt_google_0020.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.782143,
-      "pred_sev": 0.598373
+      "pred_sev": 0.569344
     },
     {
       "name": "cucumber_bacterial_wilt_google_0024.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.288818,
-      "pred_sev": 0.414768
+      "pred_sev": 0.44875
     },
     {
       "name": "cucumber_bacterial_wilt_google_0027.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.058754,
-      "pred_sev": 0.009312
+      "pred_sev": 0.023533
     },
     {
       "name": "cucumber_bacterial_wilt_google_0043.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.265724,
-      "pred_sev": 0.250286
+      "pred_sev": 0.286835
     },
     {
       "name": "cucumber_bacterial_wilt_google_0066.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.083336,
-      "pred_sev": 0.027985
+      "pred_sev": 0.07201
     },
     {
       "name": "cucumber_bacterial_wilt_google_0076.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.174393,
-      "pred_sev": 0.050747
+      "pred_sev": 0.117653
     },
     {
       "name": "cucumber_bacterial_wilt_google_0099.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.061691,
-      "pred_sev": 0.056538
+      "pred_sev": 0.047131
     },
     {
       "name": "cucumber_bacterial_wilt_google_0133.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.249401,
-      "pred_sev": 0.273666
+      "pred_sev": 0.208698
     },
     {
       "name": "cucumber_bacterial_wilt_google_0143.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.058708,
-      "pred_sev": 0.098652
+      "pred_sev": 0.129997
     },
     {
       "name": "cucumber_powdery_mildew_10.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.649918,
-      "pred_sev": 0.505363
+      "pred_sev": 0.427086
     },
     {
       "name": "cucumber_powdery_mildew_125.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.50824,
-      "pred_sev": 0.45084
+      "pred_sev": 0.535461
     },
     {
       "name": "cucumber_powdery_mildew_178.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.484337,
-      "pred_sev": 0.532967
+      "pred_sev": 0.525257
     },
     {
       "name": "cucumber_powdery_mildew_183.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.006508,
-      "pred_sev": 0.007191
+      "pred_sev": 0.015079
     },
     {
       "name": "cucumber_powdery_mildew_197.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.011196,
-      "pred_sev": 0.03101
+      "pred_sev": 0.144943
     },
     {
       "name": "cucumber_powdery_mildew_198.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.205441,
-      "pred_sev": 0.076977
+      "pred_sev": 0.054096
     },
     {
       "name": "cucumber_powdery_mildew_227.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.151627,
-      "pred_sev": 0.390076
+      "pred_sev": 0.310486
     },
     {
       "name": "cucumber_powdery_mildew_26.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.265488,
-      "pred_sev": 0.273254
+      "pred_sev": 0.233803
     },
     {
       "name": "cucumber_powdery_mildew_28.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.004833,
-      "pred_sev": 0.354767
+      "pred_sev": 0.460094
     },
     {
       "name": "cucumber_powdery_mildew_32.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.390656,
-      "pred_sev": 0.681805
+      "pred_sev": 0.716797
     },
     {
       "name": "cucumber_powdery_mildew_35.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.302963,
-      "pred_sev": 0.516026
+      "pred_sev": 0.540779
     },
     {
       "name": "cucumber_powdery_mildew_38.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.046268,
-      "pred_sev": 0.115761
+      "pred_sev": 0.10601
     },
     {
       "name": "cucumber_powdery_mildew_58.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.350739,
-      "pred_sev": 0.555061
+      "pred_sev": 0.527908
     },
     {
       "name": "cucumber_powdery_mildew_59.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.312756,
-      "pred_sev": 0.408642
+      "pred_sev": 0.396206
     },
     {
       "name": "cucumber_powdery_mildew_64.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.371284,
-      "pred_sev": 0.458252
+      "pred_sev": 0.504372
     },
     {
       "name": "cucumber_powdery_mildew_69.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.150333,
-      "pred_sev": 0.566612
+      "pred_sev": 0.43861
     },
     {
       "name": "cucumber_powdery_mildew_70.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.052906,
-      "pred_sev": 0.70863
+      "pred_sev": 0.464458
     },
     {
       "name": "cucumber_powdery_mildew_73.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.00951,
-      "pred_sev": 0.018345
+      "pred_sev": 0.009361
     },
     {
       "name": "cucumber_powdery_mildew_77.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.244106,
-      "pred_sev": 0.301575
+      "pred_sev": 0.4809
     },
     {
       "name": "cucumber_powdery_mildew_google_0000.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.535797,
-      "pred_sev": 0.575909
+      "pred_sev": 0.582603
     },
     {
       "name": "cucumber_powdery_mildew_google_0042.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.346577,
-      "pred_sev": 0.419441
+      "pred_sev": 0.385658
     },
     {
       "name": "cucumber_powdery_mildew_google_0080.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.859501,
-      "pred_sev": 0.954506
+      "pred_sev": 0.947319
     },
     {
       "name": "cucumber_powdery_mildew_google_0090.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.532166,
-      "pred_sev": 0.649174
+      "pred_sev": 0.657162
     },
     {
       "name": "cucumber_powdery_mildew_google_0104.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.450233,
-      "pred_sev": 0.478046
+      "pred_sev": 0.481792
     },
     {
       "name": "cucumber_powdery_mildew_google_0119.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.32373,
-      "pred_sev": 0.601093
+      "pred_sev": 0.727261
     },
     {
       "name": "cucumber_powdery_mildew_google_0159.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.294609,
-      "pred_sev": 0.322357
+      "pred_sev": 0.308804
     },
     {
       "name": "cucumber_powdery_mildew_google_0188.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.475685,
-      "pred_sev": 0.567322
+      "pred_sev": 0.621994
     },
     {
       "name": "cucumber_angular_leaf_spot_10.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.195312,
-      "pred_sev": 0.639847
+      "pred_sev": 0.216873
     },
     {
       "name": "cucumber_angular_leaf_spot_104.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.429779,
-      "pred_sev": 0.611664
+      "pred_sev": 0.743855
     },
     {
       "name": "cucumber_angular_leaf_spot_107.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.67918,
-      "pred_sev": 0.838993
+      "pred_sev": 0.830254
     },
     {
       "name": "cucumber_angular_leaf_spot_11.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.238773,
-      "pred_sev": 0.457058
+      "pred_sev": 0.239155
     },
     {
       "name": "cucumber_angular_leaf_spot_112.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.683544,
-      "pred_sev": 0.777363
+      "pred_sev": 0.743435
     },
     {
       "name": "cucumber_angular_leaf_spot_12.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.616867,
-      "pred_sev": 0.472172
+      "pred_sev": 0.214485
     },
     {
       "name": "cucumber_angular_leaf_spot_13.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.188049,
-      "pred_sev": 0.141659
+      "pred_sev": 0.320694
     },
     {
       "name": "cucumber_angular_leaf_spot_132.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.618004,
-      "pred_sev": 0.538612
+      "pred_sev": 0.701839
     },
     {
       "name": "cucumber_angular_leaf_spot_136.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.892262,
-      "pred_sev": 0.898289
+      "pred_sev": 0.824924
     },
     {
       "name": "cucumber_angular_leaf_spot_138.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.865467,
-      "pred_sev": 0.892773
+      "pred_sev": 0.807045
     },
     {
       "name": "cucumber_angular_leaf_spot_139.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.092442,
-      "pred_sev": 0.167435
+      "pred_sev": 0.213261
     },
     {
       "name": "cucumber_angular_leaf_spot_142.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.675068,
-      "pred_sev": 0.710075
+      "pred_sev": 0.636482
     },
     {
       "name": "cucumber_angular_leaf_spot_143.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.513515,
-      "pred_sev": 0.558266
+      "pred_sev": 0.574135
     },
     {
       "name": "cucumber_angular_leaf_spot_145.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.649319,
-      "pred_sev": 0.392487
+      "pred_sev": 0.265926
     },
     {
       "name": "cucumber_angular_leaf_spot_15.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.749443,
-      "pred_sev": 0.79789
+      "pred_sev": 0.840923
     },
     {
       "name": "cucumber_angular_leaf_spot_150.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.159599,
-      "pred_sev": 0.340034
+      "pred_sev": 0.459724
     },
     {
       "name": "cucumber_angular_leaf_spot_151.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.161221,
-      "pred_sev": 0.087032
+      "pred_sev": 0.068119
     },
     {
       "name": "cucumber_angular_leaf_spot_153.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.028831,
-      "pred_sev": 0.242592
+      "pred_sev": 0.036572
     },
     {
       "name": "cucumber_angular_leaf_spot_16.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.208702,
-      "pred_sev": 0.291393
+      "pred_sev": 0.197189
     },
     {
       "name": "cucumber_angular_leaf_spot_160.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.494526,
-      "pred_sev": 0.611042
+      "pred_sev": 0.631897
     },
     {
       "name": "cucumber_angular_leaf_spot_167.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.316914,
-      "pred_sev": 0.33659
+      "pred_sev": 0.449299
     },
     {
       "name": "cucumber_angular_leaf_spot_17.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.239052,
-      "pred_sev": 0.584202
+      "pred_sev": 0.309277
     },
     {
       "name": "cucumber_angular_leaf_spot_170.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.639847,
-      "pred_sev": 0.694008
+      "pred_sev": 0.638435
     },
     {
       "name": "cucumber_angular_leaf_spot_174.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.410343,
-      "pred_sev": 0.495872
+      "pred_sev": 0.530823
     },
     {
       "name": "cucumber_angular_leaf_spot_177.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.354156,
-      "pred_sev": 0.538738
+      "pred_sev": 0.493172
     },
     {
       "name": "cucumber_angular_leaf_spot_18.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.088379,
-      "pred_sev": 0.063957
+      "pred_sev": 0.01479
     },
     {
       "name": "cucumber_angular_leaf_spot_182.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.304943,
-      "pred_sev": 0.266857
+      "pred_sev": 0.23526
     },
     {
       "name": "cucumber_angular_leaf_spot_188.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.382721,
-      "pred_sev": 0.248024
+      "pred_sev": 0.322502
     },
     {
       "name": "cucumber_angular_leaf_spot_19.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.534504,
-      "pred_sev": 0.37096
+      "pred_sev": 0.327114
     },
     {
       "name": "cucumber_angular_leaf_spot_191.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.842354,
-      "pred_sev": 0.811562
+      "pred_sev": 0.758915
     },
     {
       "name": "cucumber_angular_leaf_spot_193.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.05658,
-      "pred_sev": 0.394016
+      "pred_sev": 0.113548
     },
     {
       "name": "cucumber_angular_leaf_spot_197.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.051193,
-      "pred_sev": 0.500839
+      "pred_sev": 0.392799
     },
     {
       "name": "cucumber_angular_leaf_spot_201.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.386246,
-      "pred_sev": 0.090118
+      "pred_sev": 0.12167
     },
     {
       "name": "cucumber_angular_leaf_spot_202.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.064022,
-      "pred_sev": 0.071461
+      "pred_sev": 0.061092
     },
     {
       "name": "cucumber_angular_leaf_spot_204.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.567902,
-      "pred_sev": 0.628162
+      "pred_sev": 0.652126
     },
     {
       "name": "cucumber_angular_leaf_spot_205.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.54385,
-      "pred_sev": 0.509838
+      "pred_sev": 0.50927
     },
     {
       "name": "cucumber_angular_leaf_spot_207.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.143726,
-      "pred_sev": 0.167732
+      "pred_sev": 0.195568
     },
     {
       "name": "cucumber_angular_leaf_spot_219.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.222565,
-      "pred_sev": 0.301926
+      "pred_sev": 0.289337
     },
     {
       "name": "cucumber_angular_leaf_spot_226.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.620796,
-      "pred_sev": 0.726524
+      "pred_sev": 0.870335
     },
     {
       "name": "cucumber_angular_leaf_spot_229.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.833218,
-      "pred_sev": 0.839447
+      "pred_sev": 0.832901
     },
     {
       "name": "cucumber_angular_leaf_spot_231.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.943596,
-      "pred_sev": 0.683914
+      "pred_sev": 0.415699
     },
     {
       "name": "cucumber_angular_leaf_spot_232.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.044456,
-      "pred_sev": 0.380589
+      "pred_sev": 0.223217
     },
     {
       "name": "cucumber_angular_leaf_spot_234.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.055874,
-      "pred_sev": 0.081802
+      "pred_sev": 0.037205
     },
     {
       "name": "cucumber_angular_leaf_spot_242.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.318733,
-      "pred_sev": 0.570766
+      "pred_sev": 0.300739
     },
     {
       "name": "cucumber_angular_leaf_spot_246.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.528572,
-      "pred_sev": 0.568542
+      "pred_sev": 0.498306
     },
     {
       "name": "cucumber_angular_leaf_spot_25.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.035892,
-      "pred_sev": 0.160732
+      "pred_sev": 0.07299
     },
     {
       "name": "cucumber_angular_leaf_spot_253.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.361294,
-      "pred_sev": 0.575184
+      "pred_sev": 0.57589
     },
     {
       "name": "cucumber_angular_leaf_spot_255.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.677025,
-      "pred_sev": 0.744373
+      "pred_sev": 0.788265
     },
     {
       "name": "cucumber_angular_leaf_spot_259.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.445251,
-      "pred_sev": 0.4977
+      "pred_sev": 0.559834
     },
     {
       "name": "cucumber_angular_leaf_spot_26.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.465359,
-      "pred_sev": 0.793575
+      "pred_sev": 0.763676
     },
     {
       "name": "cucumber_angular_leaf_spot_269.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.029732,
-      "pred_sev": 0.017635
+      "pred_sev": 0.02301
     },
     {
       "name": "cucumber_angular_leaf_spot_28.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.25079,
-      "pred_sev": 0.497208
+      "pred_sev": 0.500534
     },
     {
       "name": "cucumber_angular_leaf_spot_280.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.316998,
-      "pred_sev": 0.506329
+      "pred_sev": 0.467075
     },
     {
       "name": "cucumber_angular_leaf_spot_290.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.548271,
-      "pred_sev": 0.696644
+      "pred_sev": 0.685764
     },
     {
       "name": "cucumber_angular_leaf_spot_291.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.454903,
-      "pred_sev": 0.674896
+      "pred_sev": 0.660534
     },
     {
       "name": "cucumber_angular_leaf_spot_295.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.111729,
-      "pred_sev": 0.036541
+      "pred_sev": 0.053558
     },
     {
       "name": "cucumber_angular_leaf_spot_30.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.050522,
-      "pred_sev": 0.066357
+      "pred_sev": 0.168533
     },
     {
       "name": "cucumber_angular_leaf_spot_303.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.13131,
-      "pred_sev": 0.196674
+      "pred_sev": 0.139957
     },
     {
       "name": "cucumber_angular_leaf_spot_322.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.603355,
-      "pred_sev": 0.612499
+      "pred_sev": 0.511833
     },
     {
       "name": "cucumber_angular_leaf_spot_35.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.549538,
-      "pred_sev": 0.758591
+      "pred_sev": 0.738117
     },
     {
       "name": "cucumber_angular_leaf_spot_38.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.171516,
-      "pred_sev": 0.089859
+      "pred_sev": 0.050274
     },
     {
       "name": "cucumber_angular_leaf_spot_39.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.390316,
-      "pred_sev": 0.245274
+      "pred_sev": 0.289043
     },
     {
       "name": "cucumber_angular_leaf_spot_43.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.848598,
-      "pred_sev": 0.897881
+      "pred_sev": 0.873886
     },
     {
       "name": "cucumber_angular_leaf_spot_47.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.483917,
-      "pred_sev": 0.70948
+      "pred_sev": 0.701515
     },
     {
       "name": "cucumber_angular_leaf_spot_54.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.763725,
-      "pred_sev": 0.791294
+      "pred_sev": 0.784504
     },
     {
       "name": "cucumber_angular_leaf_spot_55.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.512772,
-      "pred_sev": 0.606964
+      "pred_sev": 0.503544
     },
     {
       "name": "cucumber_angular_leaf_spot_56.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.110279,
-      "pred_sev": 0.255577
+      "pred_sev": 0.185448
     },
     {
       "name": "cucumber_angular_leaf_spot_57.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.070461,
-      "pred_sev": 0.520382
+      "pred_sev": 0.574924
     },
     {
       "name": "cucumber_angular_leaf_spot_58.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.434032,
-      "pred_sev": 0.698006
+      "pred_sev": 0.656063
     },
     {
       "name": "cucumber_angular_leaf_spot_60.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.422131,
-      "pred_sev": 0.216496
+      "pred_sev": 0.170555
     },
     {
       "name": "cucumber_angular_leaf_spot_61.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.101105,
-      "pred_sev": 0.173374
+      "pred_sev": 0.165974
     },
     {
       "name": "cucumber_angular_leaf_spot_64.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.480896,
-      "pred_sev": 0.3269
+      "pred_sev": 0.40382
     },
     {
       "name": "cucumber_angular_leaf_spot_65.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.244671,
-      "pred_sev": 0.106419
+      "pred_sev": 0.20042
     },
     {
       "name": "cucumber_angular_leaf_spot_67.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.130463,
-      "pred_sev": 0.116665
+      "pred_sev": 0.146393
     },
     {
       "name": "cucumber_angular_leaf_spot_71.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.270969,
-      "pred_sev": 0.230453
+      "pred_sev": 0.266987
     },
     {
       "name": "cucumber_angular_leaf_spot_73.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.264935,
-      "pred_sev": 0.085201
+      "pred_sev": 0.023991
     },
     {
       "name": "cucumber_angular_leaf_spot_74.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.384872,
-      "pred_sev": 0.582767
+      "pred_sev": 0.547112
     },
     {
       "name": "cucumber_angular_leaf_spot_76.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.355312,
-      "pred_sev": 0.663826
+      "pred_sev": 0.540195
     },
     {
       "name": "cucumber_angular_leaf_spot_77.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.519852,
-      "pred_sev": 0.374733
+      "pred_sev": 0.326042
     },
     {
       "name": "cucumber_angular_leaf_spot_78.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.44672,
-      "pred_sev": 0.270786
+      "pred_sev": 0.255405
     },
     {
       "name": "cucumber_angular_leaf_spot_8.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.279438,
-      "pred_sev": 0.235382
+      "pred_sev": 0.298985
     },
     {
       "name": "cucumber_angular_leaf_spot_80.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.584145,
-      "pred_sev": 0.578468
+      "pred_sev": 0.526779
     },
     {
       "name": "cucumber_angular_leaf_spot_85.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.749374,
-      "pred_sev": 0.790478
+      "pred_sev": 0.675331
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0000.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.026814,
-      "pred_sev": 0.199646
+      "pred_sev": 0.239704
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0002.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.416664,
-      "pred_sev": 0.493969
+      "pred_sev": 0.427341
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0010.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.064999,
-      "pred_sev": 0.164116
+      "pred_sev": 0.137947
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0011.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.691929,
-      "pred_sev": 0.887314
+      "pred_sev": 0.90097
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0014.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.263634,
-      "pred_sev": 0.40691
+      "pred_sev": 0.414135
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0016.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.723972,
-      "pred_sev": 0.504593
+      "pred_sev": 0.41494
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0023.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.025349,
-      "pred_sev": 0.037331
+      "pred_sev": 0.041458
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0029.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.576252,
-      "pred_sev": 0.605999
+      "pred_sev": 0.461681
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0035.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.207291,
-      "pred_sev": 0.123604
+      "pred_sev": 0.176998
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0049.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.038685,
-      "pred_sev": 0.047108
+      "pred_sev": 0.04388
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0050.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.520557,
-      "pred_sev": 0.590134
+      "pred_sev": 0.55727
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0055.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.533085,
-      "pred_sev": 0.695412
+      "pred_sev": 0.665386
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0069.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.661915,
-      "pred_sev": 0.603653
+      "pred_sev": 0.617599
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0072.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.484436,
-      "pred_sev": 0.487694
+      "pred_sev": 0.507095
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0073.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.728981,
-      "pred_sev": 0.758389
+      "pred_sev": 0.752464
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0087.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.657883,
-      "pred_sev": 0.684551
+      "pred_sev": 0.776035
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0092.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.623482,
-      "pred_sev": 0.6367
+      "pred_sev": 0.679504
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0108.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.143116,
-      "pred_sev": 0.211384
+      "pred_sev": 0.181545
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0117.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.127052,
-      "pred_sev": 0.012363
+      "pred_sev": 0.013878
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0124.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.628963,
-      "pred_sev": 0.606915
+      "pred_sev": 0.558659
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0129.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.429024,
-      "pred_sev": 0.138973
+      "pred_sev": 0.296421
     },
     {
       "name": "cucumber_bacterial_wilt_102.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.098671,
-      "pred_sev": 0.015137
+      "pred_sev": 0.001736
     },
     {
       "name": "cucumber_bacterial_wilt_11.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.190186,
-      "pred_sev": 0.075562
+      "pred_sev": 0.167282
     },
     {
       "name": "cucumber_bacterial_wilt_115.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.074074,
-      "pred_sev": 0.015148
+      "pred_sev": 0.045361
     },
     {
       "name": "cucumber_bacterial_wilt_121.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.310772,
-      "pred_sev": 0.130478
+      "pred_sev": 0.200775
     },
     {
       "name": "cucumber_bacterial_wilt_15.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.143139,
-      "pred_sev": 0.034836
+      "pred_sev": 0.043919
     },
     {
       "name": "cucumber_bacterial_wilt_179.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.676514,
-      "pred_sev": 0.089668
+      "pred_sev": 0.069359
     },
     {
       "name": "cucumber_bacterial_wilt_18.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.039646,
-      "pred_sev": 0.051762
+      "pred_sev": 0.102951
     },
     {
       "name": "cucumber_bacterial_wilt_180.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.043625,
-      "pred_sev": 0.124828
+      "pred_sev": 0.109272
     },
     {
       "name": "cucumber_bacterial_wilt_19.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.07148,
-      "pred_sev": 0.109287
+      "pred_sev": 0.150539
     },
     {
       "name": "cucumber_bacterial_wilt_2.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.181763,
-      "pred_sev": 0.008194
+      "pred_sev": 0.004139
     },
     {
       "name": "cucumber_bacterial_wilt_218.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.185196,
-      "pred_sev": 0.126709
+      "pred_sev": 0.108547
     },
     {
       "name": "cucumber_bacterial_wilt_237.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.681194,
-      "pred_sev": 0.049549
+      "pred_sev": 0.047485
     },
     {
       "name": "cucumber_bacterial_wilt_24.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.138763,
-      "pred_sev": 0.037537
+      "pred_sev": 0.021027
     },
     {
       "name": "cucumber_bacterial_wilt_25.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.135567,
-      "pred_sev": 0.42363
+      "pred_sev": 0.505215
     },
     {
       "name": "cucumber_bacterial_wilt_275.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.043079,
-      "pred_sev": 0.072292
+      "pred_sev": 0.037418
     },
     {
       "name": "cucumber_bacterial_wilt_278.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.272511,
-      "pred_sev": 0.040794
+      "pred_sev": 0.04155
     },
     {
       "name": "cucumber_bacterial_wilt_279.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.500908,
-      "pred_sev": 0.197849
+      "pred_sev": 0.094013
     },
     {
       "name": "cucumber_bacterial_wilt_280.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.088295,
-      "pred_sev": 0.02034
+      "pred_sev": 0.145954
     },
     {
       "name": "cucumber_bacterial_wilt_3.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.100346,
-      "pred_sev": 0.060627
+      "pred_sev": 0.042896
     },
     {
       "name": "cucumber_bacterial_wilt_30.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.117756,
-      "pred_sev": 0.00486
+      "pred_sev": 0.010559
     },
     {
       "name": "cucumber_bacterial_wilt_31.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.072014,
-      "pred_sev": 0.003689
+      "pred_sev": 0.002357
     },
     {
       "name": "cucumber_bacterial_wilt_37.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.123329,
-      "pred_sev": 0.027954
+      "pred_sev": 0.028694
     },
     {
       "name": "cucumber_bacterial_wilt_43.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.094368,
-      "pred_sev": 0.021084
+      "pred_sev": 0.030937
     },
     {
       "name": "cucumber_bacterial_wilt_46.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.076332,
-      "pred_sev": 0.083702
+      "pred_sev": 0.101448
     },
     {
       "name": "cucumber_bacterial_wilt_5.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.094971,
-      "pred_sev": 0.055592
+      "pred_sev": 0.051086
     },
     {
       "name": "cucumber_bacterial_wilt_66.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.078205,
-      "pred_sev": 0.04311
+      "pred_sev": 0.011238
     },
     {
       "name": "cucumber_bacterial_wilt_67.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.18819,
-      "pred_sev": 0.047848
+      "pred_sev": 0.044678
     },
     {
       "name": "cucumber_bacterial_wilt_8.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.421936,
-      "pred_sev": 0.138603
+      "pred_sev": 0.080212
     },
     {
       "name": "cucumber_bacterial_wilt_91.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.08461,
-      "pred_sev": 0.05201
+      "pred_sev": 0.070408
     },
     {
       "name": "cucumber_bacterial_wilt_93.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.02877,
-      "pred_sev": 0.008736
+      "pred_sev": 0.01125
     },
     {
       "name": "cucumber_bacterial_wilt_94.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.103085,
-      "pred_sev": 0.029411
+      "pred_sev": 0.045895
     },
     {
       "name": "cucumber_bacterial_wilt_95.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.205421,
-      "pred_sev": 0.165642
+      "pred_sev": 0.091019
     },
     {
       "name": "cucumber_bacterial_wilt_google_0006.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.361107,
-      "pred_sev": 0.366165
+      "pred_sev": 0.22625
     },
     {
       "name": "cucumber_bacterial_wilt_google_0014.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.20945,
-      "pred_sev": 0.288395
+      "pred_sev": 0.342518
     },
     {
       "name": "cucumber_bacterial_wilt_google_0015.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.153908,
-      "pred_sev": 0.11824
+      "pred_sev": 0.071095
     },
     {
       "name": "cucumber_bacterial_wilt_google_0037.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.234951,
-      "pred_sev": 0.144367
+      "pred_sev": 0.100433
     },
     {
       "name": "cucumber_bacterial_wilt_google_0044.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.209915,
-      "pred_sev": 0.488079
+      "pred_sev": 0.581482
     },
     {
       "name": "cucumber_bacterial_wilt_google_0064.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.050148,
-      "pred_sev": 0.015865
+      "pred_sev": 0.017403
     },
     {
       "name": "cucumber_bacterial_wilt_google_0065.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.073486,
-      "pred_sev": 0.148037
+      "pred_sev": 0.161823
     },
     {
       "name": "cucumber_bacterial_wilt_google_0067.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.029465,
-      "pred_sev": 0.296211
+      "pred_sev": 0.305504
     },
     {
       "name": "cucumber_bacterial_wilt_google_0082.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.227196,
-      "pred_sev": 0.271931
+      "pred_sev": 0.239182
     },
     {
       "name": "cucumber_bacterial_wilt_google_0126.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.077507,
-      "pred_sev": 0.221539
+      "pred_sev": 0.28899
     },
     {
       "name": "cucumber_bacterial_wilt_google_0136.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.203583,
-      "pred_sev": 0.072556
+      "pred_sev": 0.085068
     },
     {
       "name": "cucumber_bacterial_wilt_google_0156.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.110306,
-      "pred_sev": 0.063267
+      "pred_sev": 0.081814
     },
     {
       "name": "cucumber_bacterial_wilt_google_0161.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.771145,
-      "pred_sev": 0.094677
+      "pred_sev": 0.098873
     },
     {
       "name": "cucumber_bacterial_wilt_google_0176.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.049057,
-      "pred_sev": 0.090874
+      "pred_sev": 0.124329
     },
     {
       "name": "cucumber_bacterial_wilt_google_0189.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.954079,
-      "pred_sev": 0.146023
+      "pred_sev": 0.354347
     },
     {
       "name": "cucumber_bacterial_wilt_google_0190.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.690186,
-      "pred_sev": 0.241077
+      "pred_sev": 0.424507
     },
     {
       "name": "cucumber_bacterial_wilt_google_0214.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.931854,
-      "pred_sev": 0.636223
+      "pred_sev": 0.649319
     },
     {
       "name": "cucumber_bacterial_wilt_google_0221.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.363789,
-      "pred_sev": 0.573608
+      "pred_sev": 0.577427
     },
     {
       "name": "cucumber_bacterial_wilt_google_0232.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.267288,
-      "pred_sev": 0.022778
+      "pred_sev": 0.084587
     },
     {
       "name": "cucumber_powdery_mildew_11.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.328709,
-      "pred_sev": 0.329346
+      "pred_sev": 0.349678
     },
     {
       "name": "cucumber_powdery_mildew_12.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.292702,
-      "pred_sev": 0.603802
+      "pred_sev": 0.560265
     },
     {
       "name": "cucumber_powdery_mildew_121.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.314342,
-      "pred_sev": 0.260757
+      "pred_sev": 0.149906
     },
     {
       "name": "cucumber_powdery_mildew_122.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.51437,
-      "pred_sev": 0.682446
+      "pred_sev": 0.702572
     },
     {
       "name": "cucumber_powdery_mildew_123.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.529125,
-      "pred_sev": 0.676437
+      "pred_sev": 0.701809
     },
     {
       "name": "cucumber_powdery_mildew_124.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.362087,
-      "pred_sev": 0.410915
+      "pred_sev": 0.443684
     },
     {
       "name": "cucumber_powdery_mildew_126.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.677414,
-      "pred_sev": 0.738613
+      "pred_sev": 0.769058
     },
     {
       "name": "cucumber_powdery_mildew_127.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.437664,
-      "pred_sev": 0.469269
+      "pred_sev": 0.451637
     },
     {
       "name": "cucumber_powdery_mildew_130.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.086239,
-      "pred_sev": 0.216492
+      "pred_sev": 0.315392
     },
     {
       "name": "cucumber_powdery_mildew_132.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.518845,
-      "pred_sev": 0.337856
+      "pred_sev": 0.371246
     },
     {
       "name": "cucumber_powdery_mildew_134.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.0345,
-      "pred_sev": 0.308151
+      "pred_sev": 0.467804
     },
     {
       "name": "cucumber_powdery_mildew_135.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.588196,
-      "pred_sev": 0.362602
+      "pred_sev": 0.806179
     },
     {
       "name": "cucumber_powdery_mildew_138.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.059818,
-      "pred_sev": 0.112122
+      "pred_sev": 0.112103
     },
     {
       "name": "cucumber_powdery_mildew_140.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.497307,
-      "pred_sev": 0.659641
+      "pred_sev": 0.643654
     },
     {
       "name": "cucumber_powdery_mildew_141.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.562847,
-      "pred_sev": 0.450275
+      "pred_sev": 0.656353
     },
     {
       "name": "cucumber_powdery_mildew_143.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.224171,
-      "pred_sev": 0.34692
+      "pred_sev": 0.259636
     },
     {
       "name": "cucumber_powdery_mildew_144.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.656948,
-      "pred_sev": 0.660366
+      "pred_sev": 0.759274
     },
     {
       "name": "cucumber_powdery_mildew_145.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.275616,
-      "pred_sev": 0.287796
+      "pred_sev": 0.247635
     },
     {
       "name": "cucumber_powdery_mildew_146.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.307671,
-      "pred_sev": 0.711109
+      "pred_sev": 0.615387
     },
     {
       "name": "cucumber_powdery_mildew_150.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.577183,
-      "pred_sev": 0.684078
+      "pred_sev": 0.771347
     },
     {
       "name": "cucumber_powdery_mildew_151.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.508133,
-      "pred_sev": 0.501186
+      "pred_sev": 0.549629
     },
     {
       "name": "cucumber_powdery_mildew_152.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.111073,
-      "pred_sev": 0.370743
+      "pred_sev": 0.422005
     },
     {
       "name": "cucumber_powdery_mildew_153.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.450939,
-      "pred_sev": 0.533688
+      "pred_sev": 0.566853
     },
     {
       "name": "cucumber_powdery_mildew_154.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.124443,
-      "pred_sev": 0.118584
+      "pred_sev": 0.100372
     },
     {
       "name": "cucumber_powdery_mildew_159.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.643867,
-      "pred_sev": 0.683701
+      "pred_sev": 0.702038
     },
     {
       "name": "cucumber_powdery_mildew_16.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.14978,
-      "pred_sev": 0.233753
+      "pred_sev": 0.256783
     },
     {
       "name": "cucumber_powdery_mildew_160.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.426022,
-      "pred_sev": 0.600559
+      "pred_sev": 0.689007
     },
     {
       "name": "cucumber_powdery_mildew_161.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.304523,
-      "pred_sev": 0.306923
+      "pred_sev": 0.391171
     },
     {
       "name": "cucumber_powdery_mildew_162.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.246891,
-      "pred_sev": 0.254036
+      "pred_sev": 0.368683
     },
     {
       "name": "cucumber_powdery_mildew_167.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.539471,
-      "pred_sev": 0.673882
+      "pred_sev": 0.76268
     },
     {
       "name": "cucumber_powdery_mildew_169.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.328323,
-      "pred_sev": 0.303223
+      "pred_sev": 0.636871
     },
     {
       "name": "cucumber_powdery_mildew_17.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.539276,
-      "pred_sev": 0.636539
+      "pred_sev": 0.698086
     },
     {
       "name": "cucumber_powdery_mildew_170.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.06007,
-      "pred_sev": 0.24791
+      "pred_sev": 0.223763
     },
     {
       "name": "cucumber_powdery_mildew_180.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.683018,
-      "pred_sev": 0.480385
+      "pred_sev": 0.257042
     },
     {
       "name": "cucumber_powdery_mildew_19.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.449661,
-      "pred_sev": 0.505268
+      "pred_sev": 0.509838
     },
     {
       "name": "cucumber_powdery_mildew_191.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.07748,
-      "pred_sev": 0.023518
+      "pred_sev": 0.009617
     },
     {
       "name": "cucumber_powdery_mildew_193.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.175316,
-      "pred_sev": 0.777802
+      "pred_sev": 0.79068
     },
     {
       "name": "cucumber_powdery_mildew_194.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.437531,
-      "pred_sev": 0.004852
+      "pred_sev": 0.025852
     },
     {
       "name": "cucumber_powdery_mildew_2.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.710896,
-      "pred_sev": 0.735523
+      "pred_sev": 0.724945
     },
     {
       "name": "cucumber_powdery_mildew_20.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.330467,
-      "pred_sev": 0.475967
+      "pred_sev": 0.489128
     },
     {
       "name": "cucumber_powdery_mildew_203.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.360493,
-      "pred_sev": 0.130718
+      "pred_sev": 0.147194
     },
     {
       "name": "cucumber_powdery_mildew_21.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.800999,
-      "pred_sev": 0.879013
+      "pred_sev": 0.884033
     },
     {
       "name": "cucumber_powdery_mildew_213.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.01305,
-      "pred_sev": 0.043762
+      "pred_sev": 0.132481
     },
     {
       "name": "cucumber_powdery_mildew_218.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.70586,
-      "pred_sev": 0.306831
+      "pred_sev": 0.383354
     },
     {
       "name": "cucumber_powdery_mildew_223.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.324936,
-      "pred_sev": 0.556252
+      "pred_sev": 0.570366
     },
     {
       "name": "cucumber_powdery_mildew_229.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.135429,
-      "pred_sev": 0.227352
+      "pred_sev": 0.188992
     },
     {
       "name": "cucumber_powdery_mildew_23.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.038254,
-      "pred_sev": 0.107616
+      "pred_sev": 0.119789
     },
     {
       "name": "cucumber_powdery_mildew_230.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.312305,
-      "pred_sev": 0.736893
+      "pred_sev": 0.754799
     },
     {
       "name": "cucumber_powdery_mildew_233.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.19199,
-      "pred_sev": 0.158279
+      "pred_sev": 0.394421
     },
     {
       "name": "cucumber_powdery_mildew_3.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.804089,
-      "pred_sev": 0.679665
+      "pred_sev": 0.72337
     },
     {
       "name": "cucumber_powdery_mildew_33.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.011467,
-      "pred_sev": 0.015556
+      "pred_sev": 0.146297
     },
     {
       "name": "cucumber_powdery_mildew_36.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.659775,
-      "pred_sev": 0.766296
+      "pred_sev": 0.821255
     },
     {
       "name": "cucumber_powdery_mildew_37.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.104309,
-      "pred_sev": 0.108387
+      "pred_sev": 0.109852
     },
     {
       "name": "cucumber_powdery_mildew_39.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.518127,
-      "pred_sev": 0.68866
+      "pred_sev": 0.66264
     },
     {
       "name": "cucumber_powdery_mildew_4.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.37746,
-      "pred_sev": 0.258148
+      "pred_sev": 0.234516
     },
     {
       "name": "cucumber_powdery_mildew_42.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.067593,
-      "pred_sev": 0.46315
+      "pred_sev": 0.336384
     },
     {
       "name": "cucumber_powdery_mildew_45.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.713238,
-      "pred_sev": 0.861214
+      "pred_sev": 0.793377
     },
     {
       "name": "cucumber_powdery_mildew_46.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.09478,
-      "pred_sev": 0.018066
+      "pred_sev": 0.010426
     },
     {
       "name": "cucumber_powdery_mildew_47.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.30275,
-      "pred_sev": 0.55756
+      "pred_sev": 0.614208
     },
     {
       "name": "cucumber_powdery_mildew_48.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.11021,
-      "pred_sev": 0.117702
+      "pred_sev": 0.079643
     },
     {
       "name": "cucumber_powdery_mildew_5.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.070599,
-      "pred_sev": 0.127449
+      "pred_sev": 0.131489
     },
     {
       "name": "cucumber_powdery_mildew_50.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.519875,
-      "pred_sev": 0.539104
+      "pred_sev": 0.5061
     },
     {
       "name": "cucumber_powdery_mildew_51.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.18235,
-      "pred_sev": 0.339725
+      "pred_sev": 0.317314
     },
     {
       "name": "cucumber_powdery_mildew_52.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.505512,
-      "pred_sev": 0.64917
+      "pred_sev": 0.732155
     },
     {
       "name": "cucumber_powdery_mildew_54.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.380806,
-      "pred_sev": 0.538551
+      "pred_sev": 0.539734
     },
     {
       "name": "cucumber_powdery_mildew_56.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.013245,
-      "pred_sev": 0.174843
+      "pred_sev": 0.211449
     },
     {
       "name": "cucumber_powdery_mildew_6.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.43111,
-      "pred_sev": 0.497643
+      "pred_sev": 0.430809
     },
     {
       "name": "cucumber_powdery_mildew_62.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.378193,
-      "pred_sev": 0.450512
+      "pred_sev": 0.467281
     },
     {
       "name": "cucumber_powdery_mildew_65.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.338718,
-      "pred_sev": 0.651424
+      "pred_sev": 0.527901
     },
     {
       "name": "cucumber_powdery_mildew_67.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.548103,
-      "pred_sev": 0.643963
+      "pred_sev": 0.667889
     },
     {
       "name": "cucumber_powdery_mildew_7.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.027451,
-      "pred_sev": 0.096336
+      "pred_sev": 0.493649
     },
     {
       "name": "cucumber_powdery_mildew_71.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.397842,
-      "pred_sev": 0.479656
+      "pred_sev": 0.461712
     },
     {
       "name": "cucumber_powdery_mildew_72.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.146561,
-      "pred_sev": 0.573486
+      "pred_sev": 0.549335
     },
     {
       "name": "cucumber_powdery_mildew_8.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.533669,
-      "pred_sev": 0.499237
+      "pred_sev": 0.564392
     },
     {
       "name": "cucumber_powdery_mildew_86.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.378578,
-      "pred_sev": 0.555218
+      "pred_sev": 0.562511
     },
     {
       "name": "cucumber_powdery_mildew_9.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.379002,
-      "pred_sev": 0.178658
+      "pred_sev": 0.095184
     },
     {
       "name": "cucumber_powdery_mildew_92.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.535202,
-      "pred_sev": 0.75441
+      "pred_sev": 0.799324
     },
     {
       "name": "cucumber_powdery_mildew_google_0004.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.242325,
-      "pred_sev": 0.441399
+      "pred_sev": 0.259258
     },
     {
       "name": "cucumber_powdery_mildew_google_0010.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.328648,
-      "pred_sev": 0.37344
+      "pred_sev": 0.357922
     },
     {
       "name": "cucumber_powdery_mildew_google_0012.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.549179,
-      "pred_sev": 0.653034
+      "pred_sev": 0.753601
     },
     {
       "name": "cucumber_powdery_mildew_google_0014.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.11945,
-      "pred_sev": 0.301342
+      "pred_sev": 0.397804
     },
     {
       "name": "cucumber_powdery_mildew_google_0019.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.353851,
-      "pred_sev": 0.517792
+      "pred_sev": 0.527348
     },
     {
       "name": "cucumber_powdery_mildew_google_0021.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.462067,
-      "pred_sev": 0.597076
+      "pred_sev": 0.631134
     },
     {
       "name": "cucumber_powdery_mildew_google_0035.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.473774,
-      "pred_sev": 0.553043
+      "pred_sev": 0.55481
     },
     {
       "name": "cucumber_powdery_mildew_google_0036.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.183556,
-      "pred_sev": 0.198544
+      "pred_sev": 0.185448
     },
     {
       "name": "cucumber_powdery_mildew_google_0038.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.598042,
-      "pred_sev": 0.647743
+      "pred_sev": 0.646572
     },
     {
       "name": "cucumber_powdery_mildew_google_0047.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.276756,
-      "pred_sev": 0.155006
+      "pred_sev": 0.192131
     },
     {
       "name": "cucumber_powdery_mildew_google_0060.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.411385,
-      "pred_sev": 0.75853
+      "pred_sev": 0.771107
     },
     {
       "name": "cucumber_powdery_mildew_google_0061.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.285072,
-      "pred_sev": 0.454796
+      "pred_sev": 0.463398
     },
     {
       "name": "cucumber_powdery_mildew_google_0066.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.288574,
-      "pred_sev": 0.598164
+      "pred_sev": 0.630058
     },
     {
       "name": "cucumber_powdery_mildew_google_0067.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.110394,
-      "pred_sev": 0.182163
+      "pred_sev": 0.345882
     },
     {
       "name": "cucumber_powdery_mildew_google_0068.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.021469,
-      "pred_sev": 0.011051
+      "pred_sev": 0.00613
     },
     {
       "name": "cucumber_powdery_mildew_google_0074.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.375675,
-      "pred_sev": 0.624065
+      "pred_sev": 0.851116
     },
     {
       "name": "cucumber_powdery_mildew_google_0075.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.533916,
-      "pred_sev": 0.664463
+      "pred_sev": 0.705387
     },
     {
       "name": "cucumber_powdery_mildew_google_0076.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.254051,
-      "pred_sev": 0.443359
+      "pred_sev": 0.434471
     },
     {
       "name": "cucumber_powdery_mildew_google_0081.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.175877,
-      "pred_sev": 0.663074
+      "pred_sev": 0.715015
     },
     {
       "name": "cucumber_powdery_mildew_google_0103.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.495277,
-      "pred_sev": 0.662251
+      "pred_sev": 0.608204
     },
     {
       "name": "cucumber_powdery_mildew_google_0110.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.819248,
-      "pred_sev": 0.827358
+      "pred_sev": 0.829315
     },
     {
       "name": "cucumber_powdery_mildew_google_0113.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.895706,
-      "pred_sev": 0.912407
+      "pred_sev": 0.914665
     },
     {
       "name": "cucumber_powdery_mildew_google_0116.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.548492,
-      "pred_sev": 0.299347
+      "pred_sev": 0.658264
     },
     {
       "name": "cucumber_powdery_mildew_google_0124.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.520187,
-      "pred_sev": 0.741772
+      "pred_sev": 0.750023
     },
     {
       "name": "cucumber_powdery_mildew_google_0146.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.423882,
-      "pred_sev": 0.567142
+      "pred_sev": 0.584576
     },
     {
       "name": "cucumber_powdery_mildew_google_0175.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.565948,
-      "pred_sev": 0.644871
+      "pred_sev": 0.669857
     },
     {
       "name": "cucumber_powdery_mildew_google_0196.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.064613,
-      "pred_sev": 0.136585
+      "pred_sev": 0.142391
     },
     {
       "name": "cucumber_angular_leaf_spot_149.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.837841,
-      "pred_sev": 0.6619
+      "pred_sev": 0.49625
     },
     {
       "name": "cucumber_angular_leaf_spot_152.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.038029,
-      "pred_sev": 0.257248
+      "pred_sev": 0.315754
     },
     {
       "name": "cucumber_angular_leaf_spot_210.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.423996,
-      "pred_sev": 0.37561
+      "pred_sev": 0.362736
     },
     {
       "name": "cucumber_angular_leaf_spot_230.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.214405,
-      "pred_sev": 0.208031
+      "pred_sev": 0.145901
     },
     {
       "name": "cucumber_angular_leaf_spot_240.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.060642,
-      "pred_sev": 0.44994
+      "pred_sev": 0.097366
     },
     {
       "name": "cucumber_angular_leaf_spot_247.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.194771,
-      "pred_sev": 0.400047
+      "pred_sev": 0.30941
     },
     {
       "name": "cucumber_angular_leaf_spot_271.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.391235,
-      "pred_sev": 0.449886
+      "pred_sev": 0.126659
     },
     {
       "name": "cucumber_angular_leaf_spot_340.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.091858,
-      "pred_sev": 0.052719
+      "pred_sev": 0.048107
     },
     {
       "name": "cucumber_angular_leaf_spot_5.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.512783,
-      "pred_sev": 0.688343
+      "pred_sev": 0.515213
     },
     {
       "name": "cucumber_angular_leaf_spot_50.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.092861,
-      "pred_sev": 0.773891
+      "pred_sev": 0.585373
     },
     {
       "name": "cucumber_angular_leaf_spot_68.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.356495,
-      "pred_sev": 0.558956
+      "pred_sev": 0.539459
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0008.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.86211,
-      "pred_sev": 0.514977
+      "pred_sev": 0.271214
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0041.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.683075,
-      "pred_sev": 0.353027
+      "pred_sev": 0.040661
     },
     {
       "name": "cucumber_angular_leaf_spot_google_0084.jpg",
       "plant": "Cucumber",
       "disease": "cucumber angular leaf spot",
       "gt_sev": 0.559998,
-      "pred_sev": 0.502193
+      "pred_sev": 0.406025
     },
     {
       "name": "cucumber_bacterial_wilt_128.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.047707,
-      "pred_sev": 0.032925
+      "pred_sev": 0.039196
     },
     {
       "name": "cucumber_bacterial_wilt_13.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.068409,
-      "pred_sev": 0.057983
+      "pred_sev": 0.080654
     },
     {
       "name": "cucumber_bacterial_wilt_169.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.054993,
-      "pred_sev": 0.075886
+      "pred_sev": 0.05241
     },
     {
       "name": "cucumber_bacterial_wilt_21.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.113094,
-      "pred_sev": 0.028133
+      "pred_sev": 0.002659
     },
     {
       "name": "cucumber_bacterial_wilt_26.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.77005,
-      "pred_sev": 0.41032
+      "pred_sev": 0.348869
     },
     {
       "name": "cucumber_bacterial_wilt_45.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.096836,
-      "pred_sev": 0.114857
+      "pred_sev": 0.148277
     },
     {
       "name": "cucumber_bacterial_wilt_google_0000.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.095787,
-      "pred_sev": 0.798206
+      "pred_sev": 0.784943
     },
     {
       "name": "cucumber_bacterial_wilt_google_0009.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.023548,
-      "pred_sev": 0.134071
+      "pred_sev": 0.140358
     },
     {
       "name": "cucumber_bacterial_wilt_google_0013.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.04092,
-      "pred_sev": 0.109283
+      "pred_sev": 0.121037
     },
     {
       "name": "cucumber_bacterial_wilt_google_0039.jpg",
       "plant": "Cucumber",
       "disease": "cucumber bacterial wilt",
       "gt_sev": 0.148281,
-      "pred_sev": 0.173027
+      "pred_sev": 0.201267
     },
     {
       "name": "cucumber_powdery_mildew_129.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.310333,
-      "pred_sev": 0.504684
+      "pred_sev": 0.573196
     },
     {
       "name": "cucumber_powdery_mildew_133.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.527027,
-      "pred_sev": 0.497215
+      "pred_sev": 0.506104
     },
     {
       "name": "cucumber_powdery_mildew_137.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.797619,
-      "pred_sev": 0.814838
+      "pred_sev": 0.819504
     },
     {
       "name": "cucumber_powdery_mildew_14.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.394684,
-      "pred_sev": 0.429943
+      "pred_sev": 0.465382
     },
     {
       "name": "cucumber_powdery_mildew_188.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.301151,
-      "pred_sev": 0.346619
+      "pred_sev": 0.442451
     },
     {
       "name": "cucumber_powdery_mildew_25.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.005478,
-      "pred_sev": 0.011288
+      "pred_sev": 0.088882
     },
     {
       "name": "cucumber_powdery_mildew_40.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.15696,
-      "pred_sev": 0.084564
+      "pred_sev": 0.050426
     },
     {
       "name": "cucumber_powdery_mildew_75.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.303925,
-      "pred_sev": 0.315361
+      "pred_sev": 0.313328
     },
     {
       "name": "cucumber_powdery_mildew_google_0003.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.484402,
-      "pred_sev": 0.592228
+      "pred_sev": 0.578686
     },
     {
       "name": "cucumber_powdery_mildew_google_0048.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.336601,
-      "pred_sev": 0.430866
+      "pred_sev": 0.476971
     },
     {
       "name": "cucumber_powdery_mildew_google_0051.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.493362,
-      "pred_sev": 0.535217
+      "pred_sev": 0.530128
     },
     {
       "name": "cucumber_powdery_mildew_google_0083.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.272045,
-      "pred_sev": 0.297176
+      "pred_sev": 0.369034
     },
     {
       "name": "cucumber_powdery_mildew_google_0111.jpg",
       "plant": "Cucumber",
       "disease": "cucumber powdery mildew",
       "gt_sev": 0.327858,
-      "pred_sev": 0.438652
+      "pred_sev": 0.430363
     }
   ]
 }

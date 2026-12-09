@@ -1,0 +1,3929 @@
+{
+  "run_id": "E5_dlv3r50_loco-Citrus_A2_T1_s0",
+  "split": {
+    "name": "loco",
+    "fold": "Citrus"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 20000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 414,
+    "num_classes": 59,
+    "miou": 0.015971459890499456,
+    "mdice": 0.016582141409040366,
+    "macc": 0.32364714312616866,
+    "aacc": 0.878806690087065,
+    "n_classes_present": 58,
+    "foreground_iou": 0.4234376792628744,
+    "foreground_dice": 0.5949507806792794,
+    "foreground_precision": 0.661150549633182,
+    "foreground_recall": 0.5408013519742492,
+    "mae": 0.049720441661595144,
+    "r2": 0.20596760992593244,
+    "bias": -0.017273216431843486,
+    "per_class": {
+      "iou": [
+        0.9263446736489684,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9617642017243413,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.970941429378506,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        98229195,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7413573,
+        2884848,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Citrus",
+          "n": 414,
+          "mae": 0.04972,
+          "mae_norm": 0.523968,
+          "mean_gt": 0.094892,
+          "mean_pred": 0.077619,
+          "bias": -0.017273
+        }
+      ],
+      "disease": [
+        {
+          "name": "citrus canker",
+          "n": 321,
+          "mae": 0.037194,
+          "mae_norm": 0.422177,
+          "mean_gt": 0.088101,
+          "mean_pred": 0.081001,
+          "bias": -0.0071
+        },
+        {
+          "name": "citrus greening disease",
+          "n": 93,
+          "mae": 0.092956,
+          "mae_norm": 0.785553,
+          "mean_gt": 0.118331,
+          "mean_pred": 0.065944,
+          "bias": -0.052388
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.5950602561008885,
+      "lo": 0.5628534647718624,
+      "hi": 0.6257218764636654,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.016302396994647674,
+      "lo": 0.015885476562367194,
+      "hi": 0.0168972302288912,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.04969221578588808,
+      "lo": 0.0442583858102992,
+      "hi": 0.05567165112149888,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 0,
+      "n_eval": 321,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 7413573
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 0,
+      "n_eval": 93,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 2884848
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "citrus_canker_103.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.00605,
+      "pred_sev": 0.003696
+    },
+    {
+      "name": "citrus_canker_107.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.049759,
+      "pred_sev": 0.020252
+    },
+    {
+      "name": "citrus_canker_11.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.038906,
+      "pred_sev": 0.028194
+    },
+    {
+      "name": "citrus_canker_125.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.120193,
+      "pred_sev": 0.12019
+    },
+    {
+      "name": "citrus_canker_13.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.050331,
+      "pred_sev": 0.046574
+    },
+    {
+      "name": "citrus_canker_130.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.018959,
+      "pred_sev": 0.028496
+    },
+    {
+      "name": "citrus_canker_147.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.072208,
+      "pred_sev": 0.04034
+    },
+    {
+      "name": "citrus_canker_149.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.205509,
+      "pred_sev": 0.253666
+    },
+    {
+      "name": "citrus_canker_156.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.099369,
+      "pred_sev": 0.113152
+    },
+    {
+      "name": "citrus_canker_159.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.137558,
+      "pred_sev": 0.132267
+    },
+    {
+      "name": "citrus_canker_162.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.047688,
+      "pred_sev": 0.035797
+    },
+    {
+      "name": "citrus_canker_163.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.087788,
+      "pred_sev": 0.045483
+    },
+    {
+      "name": "citrus_canker_174.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.056774,
+      "pred_sev": 0.058266
+    },
+    {
+      "name": "citrus_canker_184.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.037563,
+      "pred_sev": 0.013706
+    },
+    {
+      "name": "citrus_canker_196.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007137,
+      "pred_sev": 0.007004
+    },
+    {
+      "name": "citrus_canker_197.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007088,
+      "pred_sev": 0.003918
+    },
+    {
+      "name": "citrus_canker_21.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.062374,
+      "pred_sev": 0.082405
+    },
+    {
+      "name": "citrus_canker_22.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.172012,
+      "pred_sev": 0.038952
+    },
+    {
+      "name": "citrus_canker_224.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.081795,
+      "pred_sev": 0.104591
+    },
+    {
+      "name": "citrus_canker_23.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.083237,
+      "pred_sev": 0.073425
+    },
+    {
+      "name": "citrus_canker_247.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.019512,
+      "pred_sev": 0.003925
+    },
+    {
+      "name": "citrus_canker_251.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.058796,
+      "pred_sev": 0.064041
+    },
+    {
+      "name": "citrus_canker_255.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.152088,
+      "pred_sev": 0.154465
+    },
+    {
+      "name": "citrus_canker_256.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.073105,
+      "pred_sev": 0.057667
+    },
+    {
+      "name": "citrus_canker_26.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.07019,
+      "pred_sev": 0.056976
+    },
+    {
+      "name": "citrus_canker_264.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.298813,
+      "pred_sev": 0.271618
+    },
+    {
+      "name": "citrus_canker_27.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.025696,
+      "pred_sev": 0.073349
+    },
+    {
+      "name": "citrus_canker_273.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.430931,
+      "pred_sev": 0.393417
+    },
+    {
+      "name": "citrus_canker_281.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.090343,
+      "pred_sev": 0.101933
+    },
+    {
+      "name": "citrus_canker_282.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.120956,
+      "pred_sev": 0.052876
+    },
+    {
+      "name": "citrus_canker_285.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.021004,
+      "pred_sev": 0.019142
+    },
+    {
+      "name": "citrus_canker_298.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.138512,
+      "pred_sev": 0.308449
+    },
+    {
+      "name": "citrus_canker_314.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.019699,
+      "pred_sev": 0.007629
+    },
+    {
+      "name": "citrus_canker_321.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.087173,
+      "pred_sev": 0.079594
+    },
+    {
+      "name": "citrus_canker_340.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.176304,
+      "pred_sev": 0.103012
+    },
+    {
+      "name": "citrus_canker_352.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.176647,
+      "pred_sev": 0.098389
+    },
+    {
+      "name": "citrus_canker_354.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.138298,
+      "pred_sev": 0.075497
+    },
+    {
+      "name": "citrus_canker_36.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.082832,
+      "pred_sev": 0.077072
+    },
+    {
+      "name": "citrus_canker_363.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.026051,
+      "pred_sev": 0.051514
+    },
+    {
+      "name": "citrus_canker_370.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.243774,
+      "pred_sev": 0.088383
+    },
+    {
+      "name": "citrus_canker_388.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.020153,
+      "pred_sev": 0.010597
+    },
+    {
+      "name": "citrus_canker_394.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.028423,
+      "pred_sev": 0.012634
+    },
+    {
+      "name": "citrus_canker_4.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.434521,
+      "pred_sev": 0.23185
+    },
+    {
+      "name": "citrus_canker_40.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.208618,
+      "pred_sev": 0.182682
+    },
+    {
+      "name": "citrus_canker_48.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.29237,
+      "pred_sev": 0.235916
+    },
+    {
+      "name": "citrus_canker_5.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.022732,
+      "pred_sev": 0.077221
+    },
+    {
+      "name": "citrus_canker_50.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.037582,
+      "pred_sev": 0.021156
+    },
+    {
+      "name": "citrus_canker_60.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.032265,
+      "pred_sev": 0.027214
+    },
+    {
+      "name": "citrus_canker_62.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.092327,
+      "pred_sev": 0.177631
+    },
+    {
+      "name": "citrus_canker_64.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034988,
+      "pred_sev": 0.037144
+    },
+    {
+      "name": "citrus_canker_66.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.075081,
+      "pred_sev": 0.034149
+    },
+    {
+      "name": "citrus_canker_76.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.285542,
+      "pred_sev": 0.283688
+    },
+    {
+      "name": "citrus_canker_89.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.029839,
+      "pred_sev": 0.03093
+    },
+    {
+      "name": "citrus_canker_90.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.013241,
+      "pred_sev": 0.010197
+    },
+    {
+      "name": "citrus_canker_google_0020.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.066364,
+      "pred_sev": 0.034084
+    },
+    {
+      "name": "citrus_canker_google_0027.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.066078,
+      "pred_sev": 0.030807
+    },
+    {
+      "name": "citrus_canker_google_0028.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.035954,
+      "pred_sev": 0.040527
+    },
+    {
+      "name": "citrus_canker_google_0029.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.0826,
+      "pred_sev": 0.036499
+    },
+    {
+      "name": "citrus_canker_google_0045.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.016434,
+      "pred_sev": 0.003078
+    },
+    {
+      "name": "citrus_canker_google_0071.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.061539,
+      "pred_sev": 0.083897
+    },
+    {
+      "name": "citrus_canker_google_0078.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.056519,
+      "pred_sev": 0.09724
+    },
+    {
+      "name": "citrus_canker_google_0085.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.032013,
+      "pred_sev": 0.032345
+    },
+    {
+      "name": "citrus_canker_google_0093.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.08744,
+      "pred_sev": 0.136723
+    },
+    {
+      "name": "citrus_canker_google_0277.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.055878,
+      "pred_sev": 0.071499
+    },
+    {
+      "name": "citrus_greening_disease_29.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.173752,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "citrus_greening_disease_48.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.090778,
+      "pred_sev": 0.03754
+    },
+    {
+      "name": "citrus_greening_disease_85.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.008896,
+      "pred_sev": 0.088959
+    },
+    {
+      "name": "citrus_greening_disease_93.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.049171,
+      "pred_sev": 0.000751
+    },
+    {
+      "name": "citrus_greening_disease_google_0002.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.080063,
+      "pred_sev": 0.020271
+    },
+    {
+      "name": "citrus_greening_disease_google_0009.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.175278,
+      "pred_sev": 0.029526
+    },
+    {
+      "name": "citrus_greening_disease_google_0022.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.130089,
+      "pred_sev": 0.041405
+    },
+    {
+      "name": "citrus_greening_disease_google_0064.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.19521,
+      "pred_sev": 0.007885
+    },
+    {
+      "name": "citrus_greening_disease_google_0066.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.025482,
+      "pred_sev": 0.007656
+    },
+    {
+      "name": "citrus_greening_disease_google_0081.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.163288,
+      "pred_sev": 0.000641
+    },
+    {
+      "name": "citrus_greening_disease_google_0086.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.012157,
+      "pred_sev": 0.00016
+    },
+    {
+      "name": "citrus_greening_disease_google_0110.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.042061,
+      "pred_sev": 0.013065
+    },
+    {
+      "name": "citrus_greening_disease_google_0120.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.019482,
+      "pred_sev": 0.003632
+    },
+    {
+      "name": "citrus_greening_disease_google_0172.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.11776,
+      "pred_sev": 0.010052
+    },
+    {
+      "name": "citrus_greening_disease_google_0182.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.093689,
+      "pred_sev": 0.285545
+    },
+    {
+      "name": "citrus_greening_disease_google_0183.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.094063,
+      "pred_sev": 0.024857
+    },
+    {
+      "name": "citrus_greening_disease_google_0221.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.060226,
+      "pred_sev": 0.001595
+    },
+    {
+      "name": "citrus_greening_disease_google_0251.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.16338,
+      "pred_sev": 0.222309
+    },
+    {
+      "name": "citrus_canker_1.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.06443,
+      "pred_sev": 0.079651
+    },
+    {
+      "name": "citrus_canker_10.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.127396,
+      "pred_sev": 0.078606
+    },
+    {
+      "name": "citrus_canker_102.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.027267,
+      "pred_sev": 0.011917
+    },
+    {
+      "name": "citrus_canker_106.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.027939,
+      "pred_sev": 0.02092
+    },
+    {
+      "name": "citrus_canker_110.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041592,
+      "pred_sev": 0.008087
+    },
+    {
+      "name": "citrus_canker_115.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.087357,
+      "pred_sev": 0.149956
+    },
+    {
+      "name": "citrus_canker_118.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.003098,
+      "pred_sev": 8e-06
+    },
+    {
+      "name": "citrus_canker_119.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.265121,
+      "pred_sev": 0.294262
+    },
+    {
+      "name": "citrus_canker_124.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.111462,
+      "pred_sev": 0.125023
+    },
+    {
+      "name": "citrus_canker_126.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.119205,
+      "pred_sev": 0.050369
+    },
+    {
+      "name": "citrus_canker_127.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.006634,
+      "pred_sev": 0.000763
+    },
+    {
+      "name": "citrus_canker_128.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.032486,
+      "pred_sev": 0.008259
+    },
+    {
+      "name": "citrus_canker_132.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.059513,
+      "pred_sev": 0.028984
+    },
+    {
+      "name": "citrus_canker_139.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.175182,
+      "pred_sev": 0.141624
+    },
+    {
+      "name": "citrus_canker_14.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.00243,
+      "pred_sev": 0.103241
+    },
+    {
+      "name": "citrus_canker_140.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.035233,
+      "pred_sev": 0.01841
+    },
+    {
+      "name": "citrus_canker_141.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.134892,
+      "pred_sev": 0.131992
+    },
+    {
+      "name": "citrus_canker_142.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.082634,
+      "pred_sev": 0.108585
+    },
+    {
+      "name": "citrus_canker_144.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.086655,
+      "pred_sev": 0.146458
+    },
+    {
+      "name": "citrus_canker_15.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.098652,
+      "pred_sev": 0.057396
+    },
+    {
+      "name": "citrus_canker_150.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.044567,
+      "pred_sev": 0.031231
+    },
+    {
+      "name": "citrus_canker_155.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.004036,
+      "pred_sev": 0.159374
+    },
+    {
+      "name": "citrus_canker_157.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.033878,
+      "pred_sev": 0.01107
+    },
+    {
+      "name": "citrus_canker_158.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.064938,
+      "pred_sev": 0.031929
+    },
+    {
+      "name": "citrus_canker_167.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.072536,
+      "pred_sev": 0.039948
+    },
+    {
+      "name": "citrus_canker_168.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.255043,
+      "pred_sev": 0.244244
+    },
+    {
+      "name": "citrus_canker_169.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.133682,
+      "pred_sev": 0.059448
+    },
+    {
+      "name": "citrus_canker_170.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.161636,
+      "pred_sev": 0.136391
+    },
+    {
+      "name": "citrus_canker_171.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.227959,
+      "pred_sev": 0.195477
+    },
+    {
+      "name": "citrus_canker_172.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.052536,
+      "pred_sev": 0.08691
+    },
+    {
+      "name": "citrus_canker_176.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.070507,
+      "pred_sev": 0.021725
+    },
+    {
+      "name": "citrus_canker_177.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.180618,
+      "pred_sev": 0.342171
+    },
+    {
+      "name": "citrus_canker_178.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.109406,
+      "pred_sev": 0.108257
+    },
+    {
+      "name": "citrus_canker_18.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.084427,
+      "pred_sev": 0.023056
+    },
+    {
+      "name": "citrus_canker_180.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.234497,
+      "pred_sev": 0.423328
+    },
+    {
+      "name": "citrus_canker_181.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.353485,
+      "pred_sev": 0.262028
+    },
+    {
+      "name": "citrus_canker_183.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.06292,
+      "pred_sev": 0.025967
+    },
+    {
+      "name": "citrus_canker_187.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041462,
+      "pred_sev": 0.00808
+    },
+    {
+      "name": "citrus_canker_188.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.038502,
+      "pred_sev": 0.030537
+    },
+    {
+      "name": "citrus_canker_189.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.062508,
+      "pred_sev": 0.046024
+    },
+    {
+      "name": "citrus_canker_19.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.055927,
+      "pred_sev": 0.072887
+    },
+    {
+      "name": "citrus_canker_190.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.135033,
+      "pred_sev": 0.365582
+    },
+    {
+      "name": "citrus_canker_192.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.069752,
+      "pred_sev": 0.101734
+    },
+    {
+      "name": "citrus_canker_195.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.017864,
+      "pred_sev": 0.000656
+    },
+    {
+      "name": "citrus_canker_2.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.023018,
+      "pred_sev": 0.045467
+    },
+    {
+      "name": "citrus_canker_20.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.076904,
+      "pred_sev": 0.093655
+    },
+    {
+      "name": "citrus_canker_200.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.08329,
+      "pred_sev": 0.072479
+    },
+    {
+      "name": "citrus_canker_201.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.026535,
+      "pred_sev": 0.048679
+    },
+    {
+      "name": "citrus_canker_208.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.04512,
+      "pred_sev": 0.015793
+    },
+    {
+      "name": "citrus_canker_210.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.015324,
+      "pred_sev": 0.039902
+    },
+    {
+      "name": "citrus_canker_220.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.009777,
+      "pred_sev": 0.058693
+    },
+    {
+      "name": "citrus_canker_225.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.120522,
+      "pred_sev": 0.066429
+    },
+    {
+      "name": "citrus_canker_226.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041714,
+      "pred_sev": 0.04195
+    },
+    {
+      "name": "citrus_canker_228.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.045952,
+      "pred_sev": 0.025719
+    },
+    {
+      "name": "citrus_canker_231.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.029392,
+      "pred_sev": 0.037083
+    },
+    {
+      "name": "citrus_canker_232.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.044846,
+      "pred_sev": 0.041302
+    },
+    {
+      "name": "citrus_canker_233.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.088417,
+      "pred_sev": 0.058186
+    },
+    {
+      "name": "citrus_canker_236.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.008682,
+      "pred_sev": 0.023327
+    },
+    {
+      "name": "citrus_canker_237.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.048298,
+      "pred_sev": 0.03648
+    },
+    {
+      "name": "citrus_canker_238.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.165668,
+      "pred_sev": 0.062767
+    },
+    {
+      "name": "citrus_canker_24.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.14143,
+      "pred_sev": 0.113789
+    },
+    {
+      "name": "citrus_canker_241.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041763,
+      "pred_sev": 0.065731
+    },
+    {
+      "name": "citrus_canker_246.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.266277,
+      "pred_sev": 0.203373
+    },
+    {
+      "name": "citrus_canker_250.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.014877,
+      "pred_sev": 0.014381
+    },
+    {
+      "name": "citrus_canker_252.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.145321,
+      "pred_sev": 0.190823
+    },
+    {
+      "name": "citrus_canker_253.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.045238,
+      "pred_sev": 0.131081
+    },
+    {
+      "name": "citrus_canker_254.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041355,
+      "pred_sev": 0.071854
+    },
+    {
+      "name": "citrus_canker_257.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.036457,
+      "pred_sev": 0.06271
+    },
+    {
+      "name": "citrus_canker_258.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.004612,
+      "pred_sev": 0.006191
+    },
+    {
+      "name": "citrus_canker_259.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.13184,
+      "pred_sev": 0.285809
+    },
+    {
+      "name": "citrus_canker_260.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.216736,
+      "pred_sev": 0.145481
+    },
+    {
+      "name": "citrus_canker_262.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.245419,
+      "pred_sev": 0.257656
+    },
+    {
+      "name": "citrus_canker_266.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.062607,
+      "pred_sev": 0.038166
+    },
+    {
+      "name": "citrus_canker_268.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.017998,
+      "pred_sev": 0.048195
+    },
+    {
+      "name": "citrus_canker_269.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.382744,
+      "pred_sev": 0.448463
+    },
+    {
+      "name": "citrus_canker_271.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.021698,
+      "pred_sev": 0.029469
+    },
+    {
+      "name": "citrus_canker_274.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.032959,
+      "pred_sev": 0.04583
+    },
+    {
+      "name": "citrus_canker_277.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.101528,
+      "pred_sev": 0.127476
+    },
+    {
+      "name": "citrus_canker_279.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.210102,
+      "pred_sev": 0.248886
+    },
+    {
+      "name": "citrus_canker_283.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.078648,
+      "pred_sev": 0.111401
+    },
+    {
+      "name": "citrus_canker_284.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.028057,
+      "pred_sev": 0.011547
+    },
+    {
+      "name": "citrus_canker_287.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.029655,
+      "pred_sev": 0.014698
+    },
+    {
+      "name": "citrus_canker_288.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.071651,
+      "pred_sev": 0.048813
+    },
+    {
+      "name": "citrus_canker_289.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.035442,
+      "pred_sev": 0.03223
+    },
+    {
+      "name": "citrus_canker_29.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.058315,
+      "pred_sev": 0.055607
+    },
+    {
+      "name": "citrus_canker_290.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.028099,
+      "pred_sev": 0.022797
+    },
+    {
+      "name": "citrus_canker_295.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.324188,
+      "pred_sev": 0.317719
+    },
+    {
+      "name": "citrus_canker_296.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.244884,
+      "pred_sev": 0.076153
+    },
+    {
+      "name": "citrus_canker_299.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.008636,
+      "pred_sev": 0.007107
+    },
+    {
+      "name": "citrus_canker_3.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.024605,
+      "pred_sev": 0.007465
+    },
+    {
+      "name": "citrus_canker_30.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.280865,
+      "pred_sev": 0.268524
+    },
+    {
+      "name": "citrus_canker_303.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.119377,
+      "pred_sev": 0.062508
+    },
+    {
+      "name": "citrus_canker_304.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.060482,
+      "pred_sev": 0.031845
+    },
+    {
+      "name": "citrus_canker_305.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.063389,
+      "pred_sev": 0.028824
+    },
+    {
+      "name": "citrus_canker_306.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.048775,
+      "pred_sev": 0.15382
+    },
+    {
+      "name": "citrus_canker_309.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.103798,
+      "pred_sev": 0.306969
+    },
+    {
+      "name": "citrus_canker_31.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.125782,
+      "pred_sev": 0.267368
+    },
+    {
+      "name": "citrus_canker_311.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.131409,
+      "pred_sev": 0.063118
+    },
+    {
+      "name": "citrus_canker_312.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.014435,
+      "pred_sev": 0.024609
+    },
+    {
+      "name": "citrus_canker_313.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.039398,
+      "pred_sev": 0.079365
+    },
+    {
+      "name": "citrus_canker_315.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007595,
+      "pred_sev": 0.006054
+    },
+    {
+      "name": "citrus_canker_316.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.00671,
+      "pred_sev": 0.000687
+    },
+    {
+      "name": "citrus_canker_318.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.102062,
+      "pred_sev": 0.118183
+    },
+    {
+      "name": "citrus_canker_320.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.080616,
+      "pred_sev": 0.065525
+    },
+    {
+      "name": "citrus_canker_323.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.121677,
+      "pred_sev": 0.155769
+    },
+    {
+      "name": "citrus_canker_327.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.010399,
+      "pred_sev": 0.00428
+    },
+    {
+      "name": "citrus_canker_329.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.090462,
+      "pred_sev": 0.142181
+    },
+    {
+      "name": "citrus_canker_33.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.151417,
+      "pred_sev": 0.281116
+    },
+    {
+      "name": "citrus_canker_331.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.022861,
+      "pred_sev": 0.010777
+    },
+    {
+      "name": "citrus_canker_335.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.083729,
+      "pred_sev": 0.149143
+    },
+    {
+      "name": "citrus_canker_336.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.013363,
+      "pred_sev": 0.00946
+    },
+    {
+      "name": "citrus_canker_34.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.057476,
+      "pred_sev": 0.01791
+    },
+    {
+      "name": "citrus_canker_341.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.100704,
+      "pred_sev": 0.066666
+    },
+    {
+      "name": "citrus_canker_343.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.012501,
+      "pred_sev": 0.040237
+    },
+    {
+      "name": "citrus_canker_344.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.146648,
+      "pred_sev": 0.057892
+    },
+    {
+      "name": "citrus_canker_345.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.339149,
+      "pred_sev": 0.310856
+    },
+    {
+      "name": "citrus_canker_348.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.028648,
+      "pred_sev": 0.030151
+    },
+    {
+      "name": "citrus_canker_350.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.172447,
+      "pred_sev": 0.167221
+    },
+    {
+      "name": "citrus_canker_353.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034008,
+      "pred_sev": 0.029972
+    },
+    {
+      "name": "citrus_canker_360.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.045712,
+      "pred_sev": 0.039352
+    },
+    {
+      "name": "citrus_canker_364.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.003357,
+      "pred_sev": 0.034447
+    },
+    {
+      "name": "citrus_canker_367.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041451,
+      "pred_sev": 0.026569
+    },
+    {
+      "name": "citrus_canker_368.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.05859,
+      "pred_sev": 0.117416
+    },
+    {
+      "name": "citrus_canker_369.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.051838,
+      "pred_sev": 0.015648
+    },
+    {
+      "name": "citrus_canker_372.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.049763,
+      "pred_sev": 0.04047
+    },
+    {
+      "name": "citrus_canker_373.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.015202,
+      "pred_sev": 0.004253
+    },
+    {
+      "name": "citrus_canker_379.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.127556,
+      "pred_sev": 0.118664
+    },
+    {
+      "name": "citrus_canker_38.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.0728,
+      "pred_sev": 0.046917
+    },
+    {
+      "name": "citrus_canker_382.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.097046,
+      "pred_sev": 0.059715
+    },
+    {
+      "name": "citrus_canker_386.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.080719,
+      "pred_sev": 0.068298
+    },
+    {
+      "name": "citrus_canker_389.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.04475,
+      "pred_sev": 0.011818
+    },
+    {
+      "name": "citrus_canker_39.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.051105,
+      "pred_sev": 0.175392
+    },
+    {
+      "name": "citrus_canker_391.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034588,
+      "pred_sev": 0.04108
+    },
+    {
+      "name": "citrus_canker_392.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.068607,
+      "pred_sev": 0.049408
+    },
+    {
+      "name": "citrus_canker_397.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.055107,
+      "pred_sev": 0.038033
+    },
+    {
+      "name": "citrus_canker_399.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.035824,
+      "pred_sev": 0.020977
+    },
+    {
+      "name": "citrus_canker_402.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.024284,
+      "pred_sev": 0.002388
+    },
+    {
+      "name": "citrus_canker_403.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.15226,
+      "pred_sev": 0.080128
+    },
+    {
+      "name": "citrus_canker_404.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.053501,
+      "pred_sev": 0.086102
+    },
+    {
+      "name": "citrus_canker_405.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.042561,
+      "pred_sev": 0.018997
+    },
+    {
+      "name": "citrus_canker_407.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.02034,
+      "pred_sev": 0.035042
+    },
+    {
+      "name": "citrus_canker_409.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.204094,
+      "pred_sev": 0.220501
+    },
+    {
+      "name": "citrus_canker_41.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.104374,
+      "pred_sev": 0.018494
+    },
+    {
+      "name": "citrus_canker_410.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.056789,
+      "pred_sev": 0.056606
+    },
+    {
+      "name": "citrus_canker_412.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.068947,
+      "pred_sev": 0.076035
+    },
+    {
+      "name": "citrus_canker_413.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.127552,
+      "pred_sev": 0.088921
+    },
+    {
+      "name": "citrus_canker_42.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.055187,
+      "pred_sev": 0.037109
+    },
+    {
+      "name": "citrus_canker_423.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.229946,
+      "pred_sev": 0.275627
+    },
+    {
+      "name": "citrus_canker_43.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.039967,
+      "pred_sev": 0.01601
+    },
+    {
+      "name": "citrus_canker_436.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034531,
+      "pred_sev": 0.029999
+    },
+    {
+      "name": "citrus_canker_44.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.203716,
+      "pred_sev": 0.136547
+    },
+    {
+      "name": "citrus_canker_442.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.021271,
+      "pred_sev": 0.013748
+    },
+    {
+      "name": "citrus_canker_443.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.077583,
+      "pred_sev": 0.031776
+    },
+    {
+      "name": "citrus_canker_444.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007362,
+      "pred_sev": 0.009357
+    },
+    {
+      "name": "citrus_canker_46.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.122013,
+      "pred_sev": 0.108768
+    },
+    {
+      "name": "citrus_canker_47.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007961,
+      "pred_sev": 0.001469
+    },
+    {
+      "name": "citrus_canker_49.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.009384,
+      "pred_sev": 0.005249
+    },
+    {
+      "name": "citrus_canker_51.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.185757,
+      "pred_sev": 0.253769
+    },
+    {
+      "name": "citrus_canker_54.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.068024,
+      "pred_sev": 0.034611
+    },
+    {
+      "name": "citrus_canker_55.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.037621,
+      "pred_sev": 0.039192
+    },
+    {
+      "name": "citrus_canker_57.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034565,
+      "pred_sev": 0.034267
+    },
+    {
+      "name": "citrus_canker_6.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.038303,
+      "pred_sev": 0.031693
+    },
+    {
+      "name": "citrus_canker_61.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.048023,
+      "pred_sev": 0.035004
+    },
+    {
+      "name": "citrus_canker_63.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.164921,
+      "pred_sev": 0.086929
+    },
+    {
+      "name": "citrus_canker_68.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.030659,
+      "pred_sev": 0.005905
+    },
+    {
+      "name": "citrus_canker_7.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.051552,
+      "pred_sev": 0.049553
+    },
+    {
+      "name": "citrus_canker_70.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007408,
+      "pred_sev": 0.01812
+    },
+    {
+      "name": "citrus_canker_72.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.092018,
+      "pred_sev": 0.049477
+    },
+    {
+      "name": "citrus_canker_75.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.030491,
+      "pred_sev": 0.028606
+    },
+    {
+      "name": "citrus_canker_81.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.016857,
+      "pred_sev": 0.00806
+    },
+    {
+      "name": "citrus_canker_83.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.056828,
+      "pred_sev": 0.018024
+    },
+    {
+      "name": "citrus_canker_87.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.008572,
+      "pred_sev": 0.019062
+    },
+    {
+      "name": "citrus_canker_9.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.062958,
+      "pred_sev": 0.137917
+    },
+    {
+      "name": "citrus_canker_91.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.060272,
+      "pred_sev": 0.014996
+    },
+    {
+      "name": "citrus_canker_92.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.060192,
+      "pred_sev": 0.030045
+    },
+    {
+      "name": "citrus_canker_93.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.006222,
+      "pred_sev": 0.007736
+    },
+    {
+      "name": "citrus_canker_94.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.07613,
+      "pred_sev": 0.076134
+    },
+    {
+      "name": "citrus_canker_98.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.353268,
+      "pred_sev": 0.193512
+    },
+    {
+      "name": "citrus_canker_google_0002.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.142746,
+      "pred_sev": 0.202644
+    },
+    {
+      "name": "citrus_canker_google_0003.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.129856,
+      "pred_sev": 0.255932
+    },
+    {
+      "name": "citrus_canker_google_0004.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.072483,
+      "pred_sev": 0.02087
+    },
+    {
+      "name": "citrus_canker_google_0005.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.094952,
+      "pred_sev": 0.042072
+    },
+    {
+      "name": "citrus_canker_google_0006.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.064045,
+      "pred_sev": 0.130184
+    },
+    {
+      "name": "citrus_canker_google_0007.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.070644,
+      "pred_sev": 0.040726
+    },
+    {
+      "name": "citrus_canker_google_0008.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.123268,
+      "pred_sev": 0.049034
+    },
+    {
+      "name": "citrus_canker_google_0011.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.171692,
+      "pred_sev": 0.114899
+    },
+    {
+      "name": "citrus_canker_google_0013.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.058414,
+      "pred_sev": 0.012501
+    },
+    {
+      "name": "citrus_canker_google_0026.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.067223,
+      "pred_sev": 0.011818
+    },
+    {
+      "name": "citrus_canker_google_0032.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.070381,
+      "pred_sev": 0.020412
+    },
+    {
+      "name": "citrus_canker_google_0035.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.155586,
+      "pred_sev": 0.109707
+    },
+    {
+      "name": "citrus_canker_google_0037.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.119801,
+      "pred_sev": 0.068119
+    },
+    {
+      "name": "citrus_canker_google_0042.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.034801,
+      "pred_sev": 0.010551
+    },
+    {
+      "name": "citrus_canker_google_0047.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.009529,
+      "pred_sev": 0.003609
+    },
+    {
+      "name": "citrus_canker_google_0049.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.096989,
+      "pred_sev": 0.078365
+    },
+    {
+      "name": "citrus_canker_google_0052.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.010811,
+      "pred_sev": 0.006733
+    },
+    {
+      "name": "citrus_canker_google_0057.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.068184,
+      "pred_sev": 0.045799
+    },
+    {
+      "name": "citrus_canker_google_0061.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.007191,
+      "pred_sev": 0.031292
+    },
+    {
+      "name": "citrus_canker_google_0064.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.075386,
+      "pred_sev": 0.048481
+    },
+    {
+      "name": "citrus_canker_google_0068.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.039543,
+      "pred_sev": 0.009712
+    },
+    {
+      "name": "citrus_canker_google_0072.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.336655,
+      "pred_sev": 0.291901
+    },
+    {
+      "name": "citrus_canker_google_0073.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.016941,
+      "pred_sev": 0.007072
+    },
+    {
+      "name": "citrus_canker_google_0086.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.056717,
+      "pred_sev": 0.053043
+    },
+    {
+      "name": "citrus_canker_google_0101.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.035717,
+      "pred_sev": 0.013493
+    },
+    {
+      "name": "citrus_canker_google_0110.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.059258,
+      "pred_sev": 0.040321
+    },
+    {
+      "name": "citrus_canker_google_0121.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.021286,
+      "pred_sev": 0.031109
+    },
+    {
+      "name": "citrus_canker_google_0131.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.057087,
+      "pred_sev": 0.032143
+    },
+    {
+      "name": "citrus_canker_google_0135.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.250595,
+      "pred_sev": 0.062027
+    },
+    {
+      "name": "citrus_canker_google_0141.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.199615,
+      "pred_sev": 0.175789
+    },
+    {
+      "name": "citrus_canker_google_0150.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.160892,
+      "pred_sev": 0.182899
+    },
+    {
+      "name": "citrus_canker_google_0159.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.022682,
+      "pred_sev": 0.005878
+    },
+    {
+      "name": "citrus_canker_google_0169.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.283276,
+      "pred_sev": 0.508408
+    },
+    {
+      "name": "citrus_canker_google_0173.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.061909,
+      "pred_sev": 0.023067
+    },
+    {
+      "name": "citrus_canker_google_0174.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.065773,
+      "pred_sev": 0.039196
+    },
+    {
+      "name": "citrus_canker_google_0188.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.095875,
+      "pred_sev": 0.050003
+    },
+    {
+      "name": "citrus_canker_google_0190.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.020447,
+      "pred_sev": 0.00634
+    },
+    {
+      "name": "citrus_canker_google_0192.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.041424,
+      "pred_sev": 0.006104
+    },
+    {
+      "name": "citrus_canker_google_0197.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.093906,
+      "pred_sev": 0.108761
+    },
+    {
+      "name": "citrus_canker_google_0207.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.324017,
+      "pred_sev": 0.280983
+    },
+    {
+      "name": "citrus_canker_google_0216.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.109253,
+      "pred_sev": 0.08112
+    },
+    {
+      "name": "citrus_canker_google_0221.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.046295,
+      "pred_sev": 0.074947
+    },
+    {
+      "name": "citrus_canker_google_0229.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.030518,
+      "pred_sev": 0.026878
+    },
+    {
+      "name": "citrus_canker_google_0246.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.236137,
+      "pred_sev": 0.302948
+    },
+    {
+      "name": "citrus_canker_google_0294.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.0224,
+      "pred_sev": 0.008942
+    },
+    {
+      "name": "citrus_canker_google_0304.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.067425,
+      "pred_sev": 0.032204
+    },
+    {
+      "name": "citrus_greening_disease_103.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.084934,
+      "pred_sev": 0.013889
+    },
+    {
+      "name": "citrus_greening_disease_108.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.42086,
+      "pred_sev": 0.012169
+    },
+    {
+      "name": "citrus_greening_disease_109.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.220291,
+      "pred_sev": 0.000973
+    },
+    {
+      "name": "citrus_greening_disease_113.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.040794,
+      "pred_sev": 0.131336
+    },
+    {
+      "name": "citrus_greening_disease_15.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.059116,
+      "pred_sev": 0.084621
+    },
+    {
+      "name": "citrus_greening_disease_18.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.160954,
+      "pred_sev": 0.022881
+    },
+    {
+      "name": "citrus_greening_disease_19.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.048313,
+      "pred_sev": 0.011959
+    },
+    {
+      "name": "citrus_greening_disease_22.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.180565,
+      "pred_sev": 0.187843
+    },
+    {
+      "name": "citrus_greening_disease_26.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.019844,
+      "pred_sev": 0.00032
+    },
+    {
+      "name": "citrus_greening_disease_27.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.172989,
+      "pred_sev": 0.043392
+    },
+    {
+      "name": "citrus_greening_disease_3.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.068542,
+      "pred_sev": 0.017078
+    },
+    {
+      "name": "citrus_greening_disease_34.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.140709,
+      "pred_sev": 0.172619
+    },
+    {
+      "name": "citrus_greening_disease_45.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.11512,
+      "pred_sev": 0.055431
+    },
+    {
+      "name": "citrus_greening_disease_46.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.116653,
+      "pred_sev": 0.003986
+    },
+    {
+      "name": "citrus_greening_disease_47.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.048363,
+      "pred_sev": 0.002686
+    },
+    {
+      "name": "citrus_greening_disease_5.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.102512,
+      "pred_sev": 0.195675
+    },
+    {
+      "name": "citrus_greening_disease_51.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.053135,
+      "pred_sev": 0.10355
+    },
+    {
+      "name": "citrus_greening_disease_55.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.116409,
+      "pred_sev": 0.101582
+    },
+    {
+      "name": "citrus_greening_disease_58.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.104973,
+      "pred_sev": 0.004745
+    },
+    {
+      "name": "citrus_greening_disease_6.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.021114,
+      "pred_sev": 0.032249
+    },
+    {
+      "name": "citrus_greening_disease_61.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.028603,
+      "pred_sev": 0.210548
+    },
+    {
+      "name": "citrus_greening_disease_67.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.369278,
+      "pred_sev": 0.111835
+    },
+    {
+      "name": "citrus_greening_disease_68.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.00946,
+      "pred_sev": 0.019806
+    },
+    {
+      "name": "citrus_greening_disease_69.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.01022,
+      "pred_sev": 0.084026
+    },
+    {
+      "name": "citrus_greening_disease_71.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.021667,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "citrus_greening_disease_75.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.072235,
+      "pred_sev": 0.014717
+    },
+    {
+      "name": "citrus_greening_disease_76.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.140587,
+      "pred_sev": 0.020638
+    },
+    {
+      "name": "citrus_greening_disease_8.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.10371,
+      "pred_sev": 0.014248
+    },
+    {
+      "name": "citrus_greening_disease_88.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.056522,
+      "pred_sev": 0.010471
+    },
+    {
+      "name": "citrus_greening_disease_95.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.117397,
+      "pred_sev": 0.118576
+    },
+    {
+      "name": "citrus_greening_disease_google_0000.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.105721,
+      "pred_sev": 0.009258
+    },
+    {
+      "name": "citrus_greening_disease_google_0003.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.075787,
+      "pred_sev": 0.006393
+    },
+    {
+      "name": "citrus_greening_disease_google_0008.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.040314,
+      "pred_sev": 0.030704
+    },
+    {
+      "name": "citrus_greening_disease_google_0012.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.058281,
+      "pred_sev": 0.012367
+    },
+    {
+      "name": "citrus_greening_disease_google_0019.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.492466,
+      "pred_sev": 0.41227
+    },
+    {
+      "name": "citrus_greening_disease_google_0023.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.085072,
+      "pred_sev": 0.004711
+    },
+    {
+      "name": "citrus_greening_disease_google_0026.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.022709,
+      "pred_sev": 0.028305
+    },
+    {
+      "name": "citrus_greening_disease_google_0027.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.028152,
+      "pred_sev": 0.019756
+    },
+    {
+      "name": "citrus_greening_disease_google_0029.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.054348,
+      "pred_sev": 0.019142
+    },
+    {
+      "name": "citrus_greening_disease_google_0037.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.190876,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "citrus_greening_disease_google_0040.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.16309,
+      "pred_sev": 0.017536
+    },
+    {
+      "name": "citrus_greening_disease_google_0046.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.07119,
+      "pred_sev": 0.000282
+    },
+    {
+      "name": "citrus_greening_disease_google_0053.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.060555,
+      "pred_sev": 0.00042
+    },
+    {
+      "name": "citrus_greening_disease_google_0055.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.113274,
+      "pred_sev": 0.003906
+    },
+    {
+      "name": "citrus_greening_disease_google_0061.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.103764,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "citrus_greening_disease_google_0073.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.0961,
+      "pred_sev": 0.001011
+    },
+    {
+      "name": "citrus_greening_disease_google_0085.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.05653,
+      "pred_sev": 0.019436
+    },
+    {
+      "name": "citrus_greening_disease_google_0100.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.220272,
+      "pred_sev": 0.033081
+    },
+    {
+      "name": "citrus_greening_disease_google_0121.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.090813,
+      "pred_sev": 0.034035
+    },
+    {
+      "name": "citrus_greening_disease_google_0129.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.041836,
+      "pred_sev": 0.090088
+    },
+    {
+      "name": "citrus_greening_disease_google_0137.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.31876,
+      "pred_sev": 0.374554
+    },
+    {
+      "name": "citrus_greening_disease_google_0140.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.289055,
+      "pred_sev": 0.033806
+    },
+    {
+      "name": "citrus_greening_disease_google_0147.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.092285,
+      "pred_sev": 0.054665
+    },
+    {
+      "name": "citrus_greening_disease_google_0187.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.03426,
+      "pred_sev": 0.0
+    },
+    {
+      "name": "citrus_greening_disease_google_0207.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.279858,
+      "pred_sev": 0.158955
+    },
+    {
+      "name": "citrus_greening_disease_google_0209.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.259361,
+      "pred_sev": 0.121021
+    },
+    {
+      "name": "citrus_greening_disease_google_0231.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.166706,
+      "pred_sev": 0.22485
+    },
+    {
+      "name": "citrus_greening_disease_google_0236.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.174839,
+      "pred_sev": 0.021046
+    },
+    {
+      "name": "citrus_greening_disease_google_0297.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.009838,
+      "pred_sev": 0.000648
+    },
+    {
+      "name": "citrus_greening_disease_google_0298.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.080143,
+      "pred_sev": 0.00024
+    },
+    {
+      "name": "citrus_greening_disease_google_0305.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.025642,
+      "pred_sev": 0.035419
+    },
+    {
+      "name": "citrus_greening_disease_google_0309.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.431652,
+      "pred_sev": 0.000294
+    },
+    {
+      "name": "citrus_greening_disease_google_0312.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.104477,
+      "pred_sev": 0.332066
+    },
+    {
+      "name": "citrus_greening_disease_google_0316.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.016773,
+      "pred_sev": 0.005791
+    },
+    {
+      "name": "citrus_greening_disease_google_0356.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.25515,
+      "pred_sev": 0.330177
+    },
+    {
+      "name": "citrus_greening_disease_google_0361.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.213726,
+      "pred_sev": 0.040123
+    },
+    {
+      "name": "citrus_canker_112.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.19001,
+      "pred_sev": 0.087341
+    },
+    {
+      "name": "citrus_canker_117.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.067234,
+      "pred_sev": 0.116035
+    },
+    {
+      "name": "citrus_canker_143.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.154221,
+      "pred_sev": 0.300423
+    },
+    {
+      "name": "citrus_canker_151.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.136868,
+      "pred_sev": 0.090889
+    },
+    {
+      "name": "citrus_canker_17.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.067127,
+      "pred_sev": 0.032871
+    },
+    {
+      "name": "citrus_canker_179.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.211731,
+      "pred_sev": 0.069199
+    },
+    {
+      "name": "citrus_canker_186.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.116596,
+      "pred_sev": 0.166492
+    },
+    {
+      "name": "citrus_canker_202.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.054256,
+      "pred_sev": 0.032936
+    },
+    {
+      "name": "citrus_canker_216.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.0322,
+      "pred_sev": 0.013611
+    },
+    {
+      "name": "citrus_canker_239.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.064922,
+      "pred_sev": 0.064522
+    },
+    {
+      "name": "citrus_canker_275.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.033279,
+      "pred_sev": 0.015514
+    },
+    {
+      "name": "citrus_canker_301.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.012177,
+      "pred_sev": 0.010502
+    },
+    {
+      "name": "citrus_canker_322.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.033253,
+      "pred_sev": 0.012165
+    },
+    {
+      "name": "citrus_canker_349.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.0187,
+      "pred_sev": 0.010345
+    },
+    {
+      "name": "citrus_canker_37.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.115875,
+      "pred_sev": 0.063328
+    },
+    {
+      "name": "citrus_canker_371.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.058025,
+      "pred_sev": 0.08028
+    },
+    {
+      "name": "citrus_canker_377.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.071293,
+      "pred_sev": 0.051949
+    },
+    {
+      "name": "citrus_canker_396.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.012718,
+      "pred_sev": 0.003616
+    },
+    {
+      "name": "citrus_canker_408.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.080116,
+      "pred_sev": 0.043781
+    },
+    {
+      "name": "citrus_canker_434.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.066879,
+      "pred_sev": 0.040783
+    },
+    {
+      "name": "citrus_canker_441.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.026997,
+      "pred_sev": 0.049515
+    },
+    {
+      "name": "citrus_canker_45.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.160526,
+      "pred_sev": 0.045227
+    },
+    {
+      "name": "citrus_canker_56.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.008789,
+      "pred_sev": 0.003101
+    },
+    {
+      "name": "citrus_canker_59.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.151119,
+      "pred_sev": 0.183495
+    },
+    {
+      "name": "citrus_canker_78.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.130867,
+      "pred_sev": 0.071884
+    },
+    {
+      "name": "citrus_canker_85.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.102715,
+      "pred_sev": 0.00948
+    },
+    {
+      "name": "citrus_canker_google_0000.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.232143,
+      "pred_sev": 0.17984
+    },
+    {
+      "name": "citrus_canker_google_0010.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.210121,
+      "pred_sev": 0.116585
+    },
+    {
+      "name": "citrus_canker_google_0024.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.093613,
+      "pred_sev": 0.03508
+    },
+    {
+      "name": "citrus_canker_google_0074.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.119862,
+      "pred_sev": 0.019512
+    },
+    {
+      "name": "citrus_canker_google_0219.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.099876,
+      "pred_sev": 0.073166
+    },
+    {
+      "name": "citrus_canker_google_0222.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.017555,
+      "pred_sev": 0.004642
+    },
+    {
+      "name": "citrus_canker_google_0259.jpg",
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "gt_sev": 0.08577,
+      "pred_sev": 0.032951
+    },
+    {
+      "name": "citrus_greening_disease_11.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.145626,
+      "pred_sev": 0.055435
+    },
+    {
+      "name": "citrus_greening_disease_28.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.046707,
+      "pred_sev": 0.015003
+    },
+    {
+      "name": "citrus_greening_disease_35.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.067112,
+      "pred_sev": 0.0009
+    },
+    {
+      "name": "citrus_greening_disease_4.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.087009,
+      "pred_sev": 0.386246
+    },
+    {
+      "name": "citrus_greening_disease_65.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.19421,
+      "pred_sev": 0.000835
+    },
+    {
+      "name": "citrus_greening_disease_google_0036.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.1535,
+      "pred_sev": 0.030865
+    },
+    {
+      "name": "citrus_greening_disease_google_0091.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.346607,
+      "pred_sev": 0.545528
+    },
+    {
+      "name": "citrus_greening_disease_google_0097.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.093891,
+      "pred_sev": 0.021042
+    },
+    {
+      "name": "citrus_greening_disease_google_0226.jpg",
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "gt_sev": 0.025791,
+      "pred_sev": 0.000862
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7727958822489438,
+  "best_iteration": 18000,
+  "device": "cuda",
+  "seconds": 2810.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 620,
+    "foreground_dice": 0.7685440033059312,
+    "miou": 0.41358117426191526,
+    "macc": 0.6022623256252109,
+    "mae": 0.07148909414968183,
+    "r2": 0.6468541816156741
+  }
+}

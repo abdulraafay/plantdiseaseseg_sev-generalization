@@ -10,50 +10,26 @@
     "encoder": "resnet50"
   },
   "checkpoint": "ckpt_best.pt",
-  "checkpoint_iteration": 18000,
+  "checkpoint_iteration": 20000,
   "device": "cuda",
   "metrics": {
     "n_images": 136,
     "num_classes": 59,
-    "miou": 0.018409099540710874,
-    "mdice": 0.019171602313872063,
-    "macc": 0.31578937317682765,
-    "aacc": 0.8395483073066262,
-    "n_classes_present": 50,
-    "foreground_iou": 0.5478194804974583,
-    "foreground_dice": 0.7078596534027249,
-    "foreground_precision": 0.6533245882117232,
-    "foreground_recall": 0.7723283370724984,
-    "mae": 0.052704081815831805,
-    "r2": 0.11480874086431936,
-    "bias": 0.02073057960061466,
+    "miou": 0.30613761877821394,
+    "mdice": 0.3191571801318373,
+    "macc": 0.31553396670298467,
+    "aacc": 0.838869291193345,
+    "n_classes_present": 3,
+    "foreground_iou": 0.5375127620629238,
+    "foreground_dice": 0.6991977892160425,
+    "foreground_precision": 0.6466764024184259,
+    "foreground_recall": 0.7610046183599214,
+    "mae": 0.052698191474465764,
+    "r2": 0.0457233569959522,
+    "bias": 0.020120845121495864,
     "per_class": {
       "iou": [
-        0.9204549770355437,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
+        0.9184128563346418,
         0.0,
         0.0,
         0.0,
@@ -76,6 +52,30 @@
         0.0,
         0.0,
         0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         NaN,
         0.0,
@@ -84,37 +84,13 @@
         NaN,
         0.0,
         NaN,
+        NaN,
         0.0,
         0.0,
-        0.0,
-        NaN
+        0.0
       ],
       "dice": [
-        0.9585801156936031,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
+        0.957471540395512,
         0.0,
         0.0,
         0.0,
@@ -137,6 +113,30 @@
         0.0,
         0.0,
         0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
         0.0,
         NaN,
         0.0,
@@ -145,13 +145,13 @@
         NaN,
         0.0,
         NaN,
+        NaN,
         0.0,
         0.0,
-        0.0,
-        NaN
+        0.0
       ],
       "recall": [
-        0.9473681195304829,
+        0.946601900108954,
         NaN,
         NaN,
         NaN,
@@ -278,52 +278,52 @@
         {
           "name": "Potato",
           "n": 136,
-          "mae": 0.052704,
-          "mae_norm": 0.463089,
+          "mae": 0.052698,
+          "mae_norm": 0.463037,
           "mean_gt": 0.11381,
-          "mean_pred": 0.13454,
-          "bias": 0.020731
+          "mean_pred": 0.133931,
+          "bias": 0.020121
         }
       ],
       "disease": [
         {
           "name": "potato early blight",
           "n": 60,
-          "mae": 0.088528,
-          "mae_norm": 0.677289,
+          "mae": 0.082256,
+          "mae_norm": 0.629302,
           "mean_gt": 0.13071,
-          "mean_pred": 0.169801,
-          "bias": 0.039091
+          "mean_pred": 0.164162,
+          "bias": 0.033452
         },
         {
           "name": "potato late blight",
           "n": 76,
-          "mae": 0.024422,
-          "mae_norm": 0.243081,
+          "mae": 0.029363,
+          "mae_norm": 0.292265,
           "mean_gt": 0.100468,
-          "mean_pred": 0.106703,
-          "bias": 0.006235
+          "mean_pred": 0.110064,
+          "bias": 0.009596
         }
       ]
     },
     "foreground_dice_ci": {
-      "mean": 0.7069960015851391,
-      "lo": 0.6430764044931598,
-      "hi": 0.7600267637796942,
+      "mean": 0.6985495487561898,
+      "lo": 0.636316519782486,
+      "hi": 0.7506409132227848,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "miou_ci": {
-      "mean": 0.019283137253751,
-      "lo": 0.018267953141071012,
-      "hi": 0.0206327133217597,
+      "mean": 0.3060794999059983,
+      "lo": 0.29921323291145974,
+      "hi": 0.31237300470956897,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "mae_ci": {
-      "mean": 0.05289161398831536,
-      "lo": 0.03760005446041331,
-      "hi": 0.07196857718860401,
+      "mean": 0.0528604860866771,
+      "lo": 0.03685840298147763,
+      "hi": 0.07136860314537496,
       "n_boot": 1000,
       "alpha": 0.05
     }
@@ -480,8 +480,8 @@
       "disease": "coffee berry blotch",
       "n_train": 45,
       "n_eval": 0,
-      "iou": NaN,
-      "dice": NaN,
+      "iou": 0.0,
+      "dice": 0.0,
       "recall": NaN,
       "pixels": 0
     },
@@ -756,8 +756,8 @@
       "disease": "soybean bacterial blight",
       "n_train": 41,
       "n_eval": 0,
-      "iou": 0.0,
-      "dice": 0.0,
+      "iou": NaN,
+      "dice": NaN,
       "recall": NaN,
       "pixels": 0
     },
@@ -984,8 +984,8 @@
       "disease": "wheat stripe rust",
       "n_train": 153,
       "n_eval": 0,
-      "iou": 0.0,
-      "dice": 0.0,
+      "iou": NaN,
+      "dice": NaN,
       "recall": NaN,
       "pixels": 0
     },
@@ -1020,8 +1020,8 @@
       "disease": "zucchini yellow mosaic virus",
       "n_train": 39,
       "n_eval": 0,
-      "iou": NaN,
-      "dice": NaN,
+      "iou": 0.0,
+      "dice": 0.0,
       "recall": NaN,
       "pixels": 0
     }
@@ -1032,952 +1032,952 @@
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.060741,
-      "pred_sev": 0.057697
+      "pred_sev": 0.062382
     },
     {
       "name": "potato_early_blight_6.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.264038,
-      "pred_sev": 0.428112
+      "pred_sev": 0.289188
     },
     {
       "name": "potato_early_blight_google_0004.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.038139,
-      "pred_sev": 0.055729
+      "pred_sev": 0.056591
     },
     {
       "name": "potato_early_blight_google_0018.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.329926,
-      "pred_sev": 0.44828
+      "pred_sev": 0.413086
     },
     {
       "name": "potato_early_blight_google_0021.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.034138,
-      "pred_sev": 0.028736
+      "pred_sev": 0.040253
     },
     {
       "name": "potato_early_blight_google_0063.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.132084,
-      "pred_sev": 0.142029
+      "pred_sev": 0.155197
     },
     {
       "name": "potato_early_blight_google_0077.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.028042,
-      "pred_sev": 0.112755
+      "pred_sev": 0.026981
     },
     {
       "name": "potato_early_blight_google_0095.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.096363,
-      "pred_sev": 0.21315
+      "pred_sev": 0.08654
     },
     {
       "name": "potato_early_blight_google_0147.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.039032,
-      "pred_sev": 0.057907
+      "pred_sev": 0.053783
     },
     {
       "name": "potato_late_blight_11.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.066406,
-      "pred_sev": 0.066223
+      "pred_sev": 0.066517
     },
     {
       "name": "potato_late_blight_36.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.519951,
-      "pred_sev": 0.50246
+      "pred_sev": 0.451206
     },
     {
       "name": "potato_late_blight_43.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.091682,
-      "pred_sev": 0.118931
+      "pred_sev": 0.120667
     },
     {
       "name": "potato_late_blight_6.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.036377,
-      "pred_sev": 0.067833
+      "pred_sev": 0.063557
     },
     {
       "name": "potato_late_blight_86.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.136662,
-      "pred_sev": 0.191433
+      "pred_sev": 0.167767
     },
     {
       "name": "potato_late_blight_95.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.058292,
-      "pred_sev": 0.076172
+      "pred_sev": 0.08477
     },
     {
       "name": "potato_late_blight_96.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.026073,
-      "pred_sev": 0.01849
+      "pred_sev": 0.023869
     },
     {
       "name": "potato_late_blight_google_0032.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.012897,
-      "pred_sev": 0.02277
+      "pred_sev": 0.014732
     },
     {
       "name": "potato_late_blight_google_0048.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.163868,
-      "pred_sev": 0.047939
+      "pred_sev": 0.065098
     },
     {
       "name": "potato_late_blight_google_0053.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.067677,
-      "pred_sev": 0.043331
+      "pred_sev": 0.037041
     },
     {
       "name": "potato_late_blight_google_0082.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.022133,
-      "pred_sev": 0.015339
+      "pred_sev": 0.045219
     },
     {
       "name": "potato_late_blight_google_0084.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.089138,
-      "pred_sev": 0.133598
+      "pred_sev": 0.131588
     },
     {
       "name": "potato_late_blight_google_0100.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.044739,
-      "pred_sev": 0.068237
+      "pred_sev": 0.090607
     },
     {
       "name": "potato_late_blight_google_0102.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.031872,
-      "pred_sev": 0.028149
+      "pred_sev": 0.03931
     },
     {
       "name": "potato_late_blight_google_0107.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.075169,
-      "pred_sev": 0.091209
+      "pred_sev": 0.106339
     },
     {
       "name": "potato_late_blight_google_0205.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.056469,
-      "pred_sev": 0.054111
+      "pred_sev": 0.052223
     },
     {
       "name": "potato_late_blight_google_0225.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.028313,
-      "pred_sev": 0.078373
+      "pred_sev": 0.101868
     },
     {
       "name": "potato_late_blight_google_0234.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.037251,
-      "pred_sev": 0.041306
+      "pred_sev": 0.039875
     },
     {
       "name": "potato_early_blight_1.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.113777,
-      "pred_sev": 0.34927
+      "pred_sev": 0.170532
     },
     {
       "name": "potato_early_blight_100.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.091801,
-      "pred_sev": 0.108528
+      "pred_sev": 0.109798
     },
     {
       "name": "potato_early_blight_11.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.174011,
-      "pred_sev": 0.193394
+      "pred_sev": 0.211498
     },
     {
       "name": "potato_early_blight_13.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.059669,
-      "pred_sev": 0.172485
+      "pred_sev": 0.210117
     },
     {
       "name": "potato_early_blight_14.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.091469,
-      "pred_sev": 0.028194
+      "pred_sev": 0.047333
     },
     {
       "name": "potato_early_blight_16.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.254707,
-      "pred_sev": 0.064243
+      "pred_sev": 0.119602
     },
     {
       "name": "potato_early_blight_21.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.083252,
-      "pred_sev": 0.815956
+      "pred_sev": 0.861843
     },
     {
       "name": "potato_early_blight_23.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.067039,
-      "pred_sev": 0.052166
+      "pred_sev": 0.039356
     },
     {
       "name": "potato_early_blight_30.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.2327,
-      "pred_sev": 0.15659
+      "pred_sev": 0.127438
     },
     {
       "name": "potato_early_blight_37.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.045475,
-      "pred_sev": 0.050274
+      "pred_sev": 0.049206
     },
     {
       "name": "potato_early_blight_38.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.087921,
-      "pred_sev": 0.292679
+      "pred_sev": 0.324116
     },
     {
       "name": "potato_early_blight_44.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.01701,
-      "pred_sev": 0.017963
+      "pred_sev": 0.017689
     },
     {
       "name": "potato_early_blight_45.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.07814,
-      "pred_sev": 0.110203
+      "pred_sev": 0.130722
     },
     {
       "name": "potato_early_blight_5.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.03793,
-      "pred_sev": 0.041473
+      "pred_sev": 0.034084
     },
     {
       "name": "potato_early_blight_51.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.016323,
-      "pred_sev": 0.01656
+      "pred_sev": 0.016232
     },
     {
       "name": "potato_early_blight_55.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.042095,
-      "pred_sev": 0.073086
+      "pred_sev": 0.070183
     },
     {
       "name": "potato_early_blight_56.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.042866,
-      "pred_sev": 0.08683
+      "pred_sev": 0.076603
     },
     {
       "name": "potato_early_blight_60.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.052082,
-      "pred_sev": 0.044315
+      "pred_sev": 0.049168
     },
     {
       "name": "potato_early_blight_64.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.047295,
-      "pred_sev": 0.012291
+      "pred_sev": 0.010326
     },
     {
       "name": "potato_early_blight_68.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.189953,
-      "pred_sev": 0.332779
+      "pred_sev": 0.278973
     },
     {
       "name": "potato_early_blight_69.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.027542,
-      "pred_sev": 0.033054
+      "pred_sev": 0.034538
     },
     {
       "name": "potato_early_blight_75.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.370117,
-      "pred_sev": 0.342335
+      "pred_sev": 0.354919
     },
     {
       "name": "potato_early_blight_78.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.138615,
-      "pred_sev": 0.159313
+      "pred_sev": 0.157978
     },
     {
       "name": "potato_early_blight_google_0001.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.012783,
-      "pred_sev": 0.016277
+      "pred_sev": 0.016258
     },
     {
       "name": "potato_early_blight_google_0002.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.043045,
-      "pred_sev": 0.370998
+      "pred_sev": 0.425751
     },
     {
       "name": "potato_early_blight_google_0007.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.033199,
-      "pred_sev": 0.026791
+      "pred_sev": 0.029594
     },
     {
       "name": "potato_early_blight_google_0008.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.07505,
-      "pred_sev": 0.097103
+      "pred_sev": 0.094978
     },
     {
       "name": "potato_early_blight_google_0012.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.014381,
-      "pred_sev": 0.007576
+      "pred_sev": 0.013214
     },
     {
       "name": "potato_early_blight_google_0013.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.158051,
-      "pred_sev": 0.20446
+      "pred_sev": 0.1898
     },
     {
       "name": "potato_early_blight_google_0015.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.22081,
-      "pred_sev": 0.100151
+      "pred_sev": 0.233944
     },
     {
       "name": "potato_early_blight_google_0054.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.127609,
-      "pred_sev": 0.162045
+      "pred_sev": 0.181328
     },
     {
       "name": "potato_early_blight_google_0079.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.105545,
-      "pred_sev": 0.159519
+      "pred_sev": 0.137943
     },
     {
       "name": "potato_early_blight_google_0081.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.344143,
-      "pred_sev": 0.426262
+      "pred_sev": 0.369648
     },
     {
       "name": "potato_early_blight_google_0089.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.148808,
-      "pred_sev": 0.438084
+      "pred_sev": 0.419037
     },
     {
       "name": "potato_early_blight_google_0119.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.557022,
-      "pred_sev": 0.714451
+      "pred_sev": 0.870689
     },
     {
       "name": "potato_early_blight_google_0126.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.034119,
-      "pred_sev": 0.042618
+      "pred_sev": 0.04422
     },
     {
       "name": "potato_early_blight_google_0145.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.110321,
-      "pred_sev": 0.127773
+      "pred_sev": 0.121708
     },
     {
       "name": "potato_early_blight_google_0156.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.619183,
-      "pred_sev": 0.449863
+      "pred_sev": 0.294125
     },
     {
       "name": "potato_early_blight_google_0168.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.27396,
-      "pred_sev": 0.497631
+      "pred_sev": 0.488644
     },
     {
       "name": "potato_early_blight_google_0183.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.02626,
-      "pred_sev": 0.044415
+      "pred_sev": 0.069
     },
     {
       "name": "potato_early_blight_google_0185.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.053013,
-      "pred_sev": 0.057079
+      "pred_sev": 0.058502
     },
     {
       "name": "potato_early_blight_google_0215.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.129406,
-      "pred_sev": 0.029621
+      "pred_sev": 0.067986
     },
     {
       "name": "potato_early_blight_google_0284.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.078453,
-      "pred_sev": 0.099083
+      "pred_sev": 0.097534
     },
     {
       "name": "potato_early_blight_google_0366.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.182793,
-      "pred_sev": 0.29612
+      "pred_sev": 0.278934
     },
     {
       "name": "potato_late_blight_1.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.118904,
-      "pred_sev": 0.114342
+      "pred_sev": 0.090218
     },
     {
       "name": "potato_late_blight_105.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.023041,
-      "pred_sev": 0.01226
+      "pred_sev": 0.018723
     },
     {
       "name": "potato_late_blight_12.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.060963,
-      "pred_sev": 0.038792
+      "pred_sev": 0.038277
     },
     {
       "name": "potato_late_blight_13.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.209667,
-      "pred_sev": 0.342358
+      "pred_sev": 0.375771
     },
     {
       "name": "potato_late_blight_18.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.009892,
-      "pred_sev": 0.030479
+      "pred_sev": 0.034576
     },
     {
       "name": "potato_late_blight_2.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.09803,
-      "pred_sev": 0.067226
+      "pred_sev": 0.07085
     },
     {
       "name": "potato_late_blight_23.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.010971,
-      "pred_sev": 0.01569
+      "pred_sev": 0.021999
     },
     {
       "name": "potato_late_blight_3.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.173859,
-      "pred_sev": 0.042618
+      "pred_sev": 0.066242
     },
     {
       "name": "potato_late_blight_35.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.079044,
-      "pred_sev": 0.095051
+      "pred_sev": 0.119625
     },
     {
       "name": "potato_late_blight_37.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.119038,
-      "pred_sev": 0.109032
+      "pred_sev": 0.10067
     },
     {
       "name": "potato_late_blight_38.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.039108,
-      "pred_sev": 0.061279
+      "pred_sev": 0.11245
     },
     {
       "name": "potato_late_blight_4.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.111973,
-      "pred_sev": 0.084377
+      "pred_sev": 0.098076
     },
     {
       "name": "potato_late_blight_41.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.096836,
-      "pred_sev": 0.047371
+      "pred_sev": 0.071529
     },
     {
       "name": "potato_late_blight_44.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.123528,
-      "pred_sev": 0.135555
+      "pred_sev": 0.127911
     },
     {
       "name": "potato_late_blight_5.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.048073,
-      "pred_sev": 0.045235
+      "pred_sev": 0.113926
     },
     {
       "name": "potato_late_blight_58.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.134384,
-      "pred_sev": 0.193745
+      "pred_sev": 0.128536
     },
     {
       "name": "potato_late_blight_67.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.00634,
-      "pred_sev": 0.009491
+      "pred_sev": 0.003948
     },
     {
       "name": "potato_late_blight_7.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.124203,
-      "pred_sev": 0.075916
+      "pred_sev": 0.066551
     },
     {
       "name": "potato_late_blight_78.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.079216,
-      "pred_sev": 0.093433
+      "pred_sev": 0.099003
     },
     {
       "name": "potato_late_blight_79.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.056599,
-      "pred_sev": 0.078388
+      "pred_sev": 0.077034
     },
     {
       "name": "potato_late_blight_87.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.005302,
-      "pred_sev": 0.018303
+      "pred_sev": 0.009064
     },
     {
       "name": "potato_late_blight_93.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.09613,
-      "pred_sev": 0.108898
+      "pred_sev": 0.12664
     },
     {
       "name": "potato_late_blight_google_0000.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.043343,
-      "pred_sev": 0.071201
+      "pred_sev": 0.081287
     },
     {
       "name": "potato_late_blight_google_0006.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.078232,
-      "pred_sev": 0.091564
+      "pred_sev": 0.091602
     },
     {
       "name": "potato_late_blight_google_0011.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.384781,
-      "pred_sev": 0.425858
+      "pred_sev": 0.423126
     },
     {
       "name": "potato_late_blight_google_0013.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.017117,
-      "pred_sev": 0.118584
+      "pred_sev": 0.153122
     },
     {
       "name": "potato_late_blight_google_0021.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.18494,
-      "pred_sev": 0.190163
+      "pred_sev": 0.15844
     },
     {
       "name": "potato_late_blight_google_0022.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.352425,
-      "pred_sev": 0.346149
+      "pred_sev": 0.320995
     },
     {
       "name": "potato_late_blight_google_0030.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.116024,
-      "pred_sev": 0.143719
+      "pred_sev": 0.146072
     },
     {
       "name": "potato_late_blight_google_0033.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.264561,
-      "pred_sev": 0.344471
+      "pred_sev": 0.355587
     },
     {
       "name": "potato_late_blight_google_0036.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.062466,
-      "pred_sev": 0.06665
+      "pred_sev": 0.065029
     },
     {
       "name": "potato_late_blight_google_0038.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.046459,
-      "pred_sev": 0.049694
+      "pred_sev": 0.037136
     },
     {
       "name": "potato_late_blight_google_0039.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.041851,
-      "pred_sev": 0.041637
+      "pred_sev": 0.038757
     },
     {
       "name": "potato_late_blight_google_0042.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.069977,
-      "pred_sev": 0.02029
+      "pred_sev": 0.014259
     },
     {
       "name": "potato_late_blight_google_0043.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.055634,
-      "pred_sev": 0.04488
+      "pred_sev": 0.050423
     },
     {
       "name": "potato_late_blight_google_0049.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.298641,
-      "pred_sev": 0.281715
+      "pred_sev": 0.288475
     },
     {
       "name": "potato_late_blight_google_0050.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.105232,
-      "pred_sev": 0.091755
+      "pred_sev": 0.089989
     },
     {
       "name": "potato_late_blight_google_0063.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.216526,
-      "pred_sev": 0.21381
+      "pred_sev": 0.206741
     },
     {
       "name": "potato_late_blight_google_0086.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.109833,
-      "pred_sev": 0.120564
+      "pred_sev": 0.119186
     },
     {
       "name": "potato_late_blight_google_0105.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.059273,
-      "pred_sev": 0.106197
+      "pred_sev": 0.108723
     },
     {
       "name": "potato_late_blight_google_0114.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.03231,
-      "pred_sev": 0.033913
+      "pred_sev": 0.033649
     },
     {
       "name": "potato_late_blight_google_0118.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.050659,
-      "pred_sev": 0.045341
+      "pred_sev": 0.050358
     },
     {
       "name": "potato_late_blight_google_0121.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.013153,
-      "pred_sev": 0.049782
+      "pred_sev": 0.033913
     },
     {
       "name": "potato_late_blight_google_0130.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.193687,
-      "pred_sev": 0.218468
+      "pred_sev": 0.2174
     },
     {
       "name": "potato_late_blight_google_0136.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.099075,
-      "pred_sev": 0.097961
+      "pred_sev": 0.107487
     },
     {
       "name": "potato_late_blight_google_0137.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.049679,
-      "pred_sev": 0.102352
+      "pred_sev": 0.105171
     },
     {
       "name": "potato_late_blight_google_0154.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.200195,
-      "pred_sev": 0.191849
+      "pred_sev": 0.227459
     },
     {
       "name": "potato_late_blight_google_0155.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.061695,
-      "pred_sev": 0.046051
+      "pred_sev": 0.034676
     },
     {
       "name": "potato_late_blight_google_0160.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.228619,
-      "pred_sev": 0.20591
+      "pred_sev": 0.213387
     },
     {
       "name": "potato_late_blight_google_0175.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.223907,
-      "pred_sev": 0.243828
+      "pred_sev": 0.225246
     },
     {
       "name": "potato_late_blight_google_0178.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.02116,
-      "pred_sev": 0.023746
+      "pred_sev": 0.029869
     },
     {
       "name": "potato_early_blight_3.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.043232,
-      "pred_sev": 0.053936
+      "pred_sev": 0.043785
     },
     {
       "name": "potato_early_blight_9.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.001534,
-      "pred_sev": 0.186661
+      "pred_sev": 0.203918
     },
     {
       "name": "potato_early_blight_google_0006.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.683544,
-      "pred_sev": 0.02713
+      "pred_sev": 0.042316
     },
     {
       "name": "potato_early_blight_google_0011.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.260761,
-      "pred_sev": 0.279694
+      "pred_sev": 0.226608
     },
     {
       "name": "potato_early_blight_google_0048.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.011711,
-      "pred_sev": 0.018311
+      "pred_sev": 0.023109
     },
     {
       "name": "potato_early_blight_google_0197.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.047451,
-      "pred_sev": 0.081062
+      "pred_sev": 0.074173
     },
     {
       "name": "potato_early_blight_google_0345.jpg",
       "plant": "Potato",
       "disease": "potato early blight",
       "gt_sev": 0.062099,
-      "pred_sev": 0.074959
+      "pred_sev": 0.046715
     },
     {
       "name": "potato_late_blight_20.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.03825,
-      "pred_sev": 0.055954
+      "pred_sev": 0.140919
     },
     {
       "name": "potato_late_blight_25.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.115345,
-      "pred_sev": 0.120773
+      "pred_sev": 0.107559
     },
     {
       "name": "potato_late_blight_39.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.038166,
-      "pred_sev": 0.047588
+      "pred_sev": 0.046436
     },
     {
       "name": "potato_late_blight_google_0029.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.063381,
-      "pred_sev": 0.059258
+      "pred_sev": 0.061264
     },
     {
       "name": "potato_late_blight_google_0068.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.065334,
-      "pred_sev": 0.084469
+      "pred_sev": 0.074055
     },
     {
       "name": "potato_late_blight_google_0079.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.041031,
-      "pred_sev": 0.042656
+      "pred_sev": 0.044334
     },
     {
       "name": "potato_late_blight_google_0085.jpg",
       "plant": "Potato",
       "disease": "potato late blight",
       "gt_sev": 0.20253,
-      "pred_sev": 0.184902
+      "pred_sev": 0.18885
     }
   ]
 }

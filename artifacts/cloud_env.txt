@@ -1,0 +1,5 @@
+# written by scripts/cloud/bootstrap.sh -- sourced by the cloud scripts
+export PLANTSEG_ROOT="/workspace/plantseg"
+export HF_HOME="/root/.cache/huggingface"
+export TORCH_HOME="/root/.cache/torch"
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True

@@ -15,21 +15,21 @@
   "metrics": {
     "n_images": 188,
     "num_classes": 59,
-    "miou": 0.01715251796326452,
-    "mdice": 0.017809363162416197,
-    "macc": 0.32516882618637105,
-    "aacc": 0.8487519108067214,
-    "n_classes_present": 54,
-    "foreground_iou": 0.5515612488959661,
-    "foreground_dice": 0.7109757984590511,
-    "foreground_precision": 0.8040202931805228,
-    "foreground_recall": 0.6372326476644126,
-    "mae": 0.048043149582883145,
-    "r2": 0.7573664077486968,
-    "bias": -0.028256152538543054,
+    "miou": 0.30882222466014625,
+    "mdice": 0.32060998389560724,
+    "macc": 0.32566964702044254,
+    "aacc": 0.8500591475577819,
+    "n_classes_present": 3,
+    "foreground_iou": 0.5491062432313314,
+    "foreground_dice": 0.7089329678072083,
+    "foreground_precision": 0.811865050890118,
+    "foreground_recall": 0.6291645203202522,
+    "mae": 0.04903982040729928,
+    "r2": 0.7436256752594697,
+    "bias": -0.03065293900510098,
     "per_class": {
       "iou": [
-        0.9262359700162841,
+        0.9264666739804388,
         0.0,
         0.0,
         0.0,
@@ -43,6 +43,25 @@
         0.0,
         0.0,
         0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
         0.0,
         0.0,
         0.0,
@@ -57,26 +76,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -90,7 +90,7 @@
         NaN
       ],
       "dice": [
-        0.9617056107704747,
+        0.9618299516868217,
         0.0,
         0.0,
         0.0,
@@ -104,6 +104,25 @@
         0.0,
         0.0,
         0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
         0.0,
         0.0,
         0.0,
@@ -118,26 +137,7 @@
         0.0,
         0.0,
         0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        NaN,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -151,7 +151,7 @@
         NaN
       ],
       "recall": [
-        0.9755064785591131,
+        0.9770089410613276,
         NaN,
         NaN,
         NaN,
@@ -278,70 +278,70 @@
         {
           "name": "Coffee",
           "n": 188,
-          "mae": 0.048043,
-          "mae_norm": 0.352708,
+          "mae": 0.04904,
+          "mae_norm": 0.360025,
           "mean_gt": 0.136212,
-          "mean_pred": 0.107956,
-          "bias": -0.028256
+          "mean_pred": 0.105559,
+          "bias": -0.030653
         }
       ],
       "disease": [
         {
           "name": "coffee berry blotch",
           "n": 64,
-          "mae": 0.019355,
-          "mae_norm": 0.381286,
+          "mae": 0.020766,
+          "mae_norm": 0.40908,
           "mean_gt": 0.050762,
-          "mean_pred": 0.058299,
-          "bias": 0.007537
+          "mean_pred": 0.056261,
+          "bias": 0.005499
         },
         {
           "name": "coffee black rot",
           "n": 3,
-          "mae": 0.10501,
-          "mae_norm": 0.47697,
+          "mae": 0.097897,
+          "mae_norm": 0.444661,
           "mean_gt": 0.22016,
-          "mean_pred": 0.11515,
-          "bias": -0.10501
+          "mean_pred": 0.122264,
+          "bias": -0.097897
         },
         {
           "name": "coffee brown eye spot",
           "n": 14,
-          "mae": 0.017733,
-          "mae_norm": 0.357003,
+          "mae": 0.016836,
+          "mae_norm": 0.33894,
           "mean_gt": 0.049672,
-          "mean_pred": 0.056691,
-          "bias": 0.007019
+          "mean_pred": 0.055656,
+          "bias": 0.005984
         },
         {
           "name": "coffee leaf rust",
           "n": 107,
-          "mae": 0.067571,
-          "mae_norm": 0.344238,
+          "mae": 0.068795,
+          "mae_norm": 0.350474,
           "mean_gt": 0.196292,
-          "mean_pred": 0.144163,
-          "bias": -0.052129
+          "mean_pred": 0.141107,
+          "bias": -0.055185
         }
       ]
     },
     "foreground_dice_ci": {
-      "mean": 0.7093755173148004,
-      "lo": 0.6647939418546357,
-      "hi": 0.7520925057053298,
+      "mean": 0.7074376548635436,
+      "lo": 0.6618612980649434,
+      "hi": 0.7500197662062685,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "miou_ci": {
-      "mean": 0.017820062674122162,
-      "lo": 0.017086534966302084,
-      "hi": 0.01869924622478821,
+      "mean": 0.308812585073239,
+      "lo": 0.3052585716356735,
+      "hi": 0.3120564160708734,
       "n_boot": 1000,
       "alpha": 0.05
     },
     "mae_ci": {
-      "mean": 0.048151063066847785,
-      "lo": 0.039881743268763765,
-      "hi": 0.05702665765234764,
+      "mean": 0.049070252114153924,
+      "lo": 0.04059789231482973,
+      "hi": 0.058331871539988416,
       "n_boot": 1000,
       "alpha": 0.05
     }
@@ -606,8 +606,8 @@
       "disease": "garlic leaf blight",
       "n_train": 57,
       "n_eval": 0,
-      "iou": NaN,
-      "dice": NaN,
+      "iou": 0.0,
+      "dice": 0.0,
       "recall": NaN,
       "pixels": 0
     },
@@ -666,8 +666,8 @@
       "disease": "grape leaf spot",
       "n_train": 47,
       "n_eval": 0,
-      "iou": 0.0,
-      "dice": 0.0,
+      "iou": NaN,
+      "dice": NaN,
       "recall": NaN,
       "pixels": 0
     },
@@ -906,8 +906,8 @@
       "disease": "tomato yellow leaf curl virus",
       "n_train": 42,
       "n_eval": 0,
-      "iou": 0.0,
-      "dice": 0.0,
+      "iou": NaN,
+      "dice": NaN,
       "recall": NaN,
       "pixels": 0
     },
@@ -1050,1316 +1050,1316 @@
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.22913,
-      "pred_sev": 0.054752
+      "pred_sev": 0.049255
     },
     {
       "name": "coffee_berry_blotch_Bing_0010.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.045856,
-      "pred_sev": 0.093376
+      "pred_sev": 0.09774
     },
     {
       "name": "coffee_berry_blotch_Bing_0027.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.122826,
-      "pred_sev": 0.131779
+      "pred_sev": 0.129086
     },
     {
       "name": "coffee_berry_blotch_Bing_0037.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.040524,
-      "pred_sev": 0.056225
+      "pred_sev": 0.043781
     },
     {
       "name": "coffee_berry_blotch_Bing_0058.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.057045,
-      "pred_sev": 0.065006
+      "pred_sev": 0.063923
     },
     {
       "name": "coffee_berry_blotch_Bing_0073.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.017403,
-      "pred_sev": 0.030582
+      "pred_sev": 0.032703
     },
     {
       "name": "coffee_berry_blotch_Bing_0114.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.025604,
-      "pred_sev": 0.038509
+      "pred_sev": 0.041119
     },
     {
       "name": "coffee_berry_blotch_Bing_0117.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.014954,
-      "pred_sev": 0.017429
+      "pred_sev": 0.017834
     },
     {
       "name": "coffee_berry_blotch_Bing_0120.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.0555,
-      "pred_sev": 0.032169
+      "pred_sev": 0.013351
     },
     {
       "name": "coffee_berry_blotch_Bing_0122.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.081699,
-      "pred_sev": 0.087429
+      "pred_sev": 0.071678
     },
     {
       "name": "coffee_berry_blotch_Bing_0140.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.041328,
-      "pred_sev": 0.056755
+      "pred_sev": 0.044445
     },
     {
       "name": "coffee_berry_blotch_Bing_0170.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.010391,
-      "pred_sev": 0.013252
+      "pred_sev": 0.013668
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0061.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.025101,
-      "pred_sev": 0.06435
+      "pred_sev": 0.060486
     },
     {
       "name": "coffee_brown_eye_spot_Google_0003.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.016174,
-      "pred_sev": 0.016327
+      "pred_sev": 0.01202
     },
     {
       "name": "coffee_leaf_rust_15.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.246426,
-      "pred_sev": 0.168888
+      "pred_sev": 0.105556
     },
     {
       "name": "coffee_leaf_rust_171.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.094402,
-      "pred_sev": 0.05957
+      "pred_sev": 0.059521
     },
     {
       "name": "coffee_leaf_rust_33.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.045284,
-      "pred_sev": 0.009228
+      "pred_sev": 0.01627
     },
     {
       "name": "coffee_leaf_rust_4.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.079781,
-      "pred_sev": 0.185257
+      "pred_sev": 0.1894
     },
     {
       "name": "coffee_leaf_rust_46.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.167683,
-      "pred_sev": 0.092972
+      "pred_sev": 0.155079
     },
     {
       "name": "coffee_leaf_rust_google_0016.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.045483,
-      "pred_sev": 0.044838
+      "pred_sev": 0.041111
     },
     {
       "name": "coffee_leaf_rust_google_0018.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.075985,
-      "pred_sev": 0.050694
+      "pred_sev": 0.064568
     },
     {
       "name": "coffee_leaf_rust_google_0019.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.300415,
-      "pred_sev": 0.14748
+      "pred_sev": 0.109509
     },
     {
       "name": "coffee_leaf_rust_google_0045.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.140648,
-      "pred_sev": 0.072239
+      "pred_sev": 0.057667
     },
     {
       "name": "coffee_leaf_rust_google_0048.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.550156,
-      "pred_sev": 0.422821
+      "pred_sev": 0.412025
     },
     {
       "name": "coffee_leaf_rust_google_0077.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.319221,
-      "pred_sev": 0.171402
+      "pred_sev": 0.190617
     },
     {
       "name": "coffee_leaf_rust_google_0090.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.460278,
-      "pred_sev": 0.285324
+      "pred_sev": 0.258877
     },
     {
       "name": "coffee_leaf_rust_google_0096.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.145592,
-      "pred_sev": 0.073395
+      "pred_sev": 0.061356
     },
     {
       "name": "coffee_leaf_rust_google_0107.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.023998,
-      "pred_sev": 0.018871
+      "pred_sev": 0.03117
     },
     {
       "name": "coffee_leaf_rust_google_0109.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.016357,
-      "pred_sev": 0.011322
+      "pred_sev": 0.015327
     },
     {
       "name": "coffee_leaf_rust_google_0125.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.955406,
-      "pred_sev": 0.926407
+      "pred_sev": 0.943447
     },
     {
       "name": "coffee_leaf_rust_google_0130.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.113869,
-      "pred_sev": 0.067326
+      "pred_sev": 0.037346
     },
     {
       "name": "coffee_leaf_rust_google_0135.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.041351,
-      "pred_sev": 0.055958
+      "pred_sev": 0.030586
     },
     {
       "name": "coffee_leaf_rust_google_0156.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.194195,
-      "pred_sev": 0.08466
+      "pred_sev": 0.061337
     },
     {
       "name": "coffee_leaf_rust_google_0237.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.002842,
-      "pred_sev": 0.005993
+      "pred_sev": 0.01511
     },
     {
       "name": "coffee_leaf_rust_google_0246.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.065655,
-      "pred_sev": 0.037212
+      "pred_sev": 0.046295
     },
     {
       "name": "coffee_berry_blotch_Bing_0000.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.064091,
-      "pred_sev": 0.087448
+      "pred_sev": 0.08136
     },
     {
       "name": "coffee_berry_blotch_Bing_0004.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.09573,
-      "pred_sev": 0.094788
+      "pred_sev": 0.103031
     },
     {
       "name": "coffee_berry_blotch_Bing_0005.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.002735,
-      "pred_sev": 0.006634
+      "pred_sev": 0.008961
     },
     {
       "name": "coffee_berry_blotch_Bing_0008.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.015972,
-      "pred_sev": 0.017296
+      "pred_sev": 0.011005
     },
     {
       "name": "coffee_berry_blotch_Bing_0009.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.088184,
-      "pred_sev": 0.076557
+      "pred_sev": 0.069286
     },
     {
       "name": "coffee_berry_blotch_Bing_0015.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.033714,
-      "pred_sev": 0.031181
+      "pred_sev": 0.034348
     },
     {
       "name": "coffee_berry_blotch_Bing_0016.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.011337,
-      "pred_sev": 0.01123
+      "pred_sev": 0.007099
     },
     {
       "name": "coffee_berry_blotch_Bing_0020.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.014797,
-      "pred_sev": 0.016621
+      "pred_sev": 0.01775
     },
     {
       "name": "coffee_berry_blotch_Bing_0025.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.008633,
-      "pred_sev": 0.030655
+      "pred_sev": 0.030544
     },
     {
       "name": "coffee_berry_blotch_Bing_0028.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.055374,
-      "pred_sev": 0.061474
+      "pred_sev": 0.061596
     },
     {
       "name": "coffee_berry_blotch_Bing_0036.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.08852,
-      "pred_sev": 0.063713
+      "pred_sev": 0.055237
     },
     {
       "name": "coffee_berry_blotch_Bing_0038.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.048626,
-      "pred_sev": 0.112259
+      "pred_sev": 0.128395
     },
     {
       "name": "coffee_berry_blotch_Bing_0043.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.056339,
-      "pred_sev": 0.027847
+      "pred_sev": 0.032799
     },
     {
       "name": "coffee_berry_blotch_Bing_0045.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.002426,
-      "pred_sev": 0.00663
+      "pred_sev": 0.009827
     },
     {
       "name": "coffee_berry_blotch_Bing_0046.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.01218,
-      "pred_sev": 0.009773
+      "pred_sev": 0.00449
     },
     {
       "name": "coffee_berry_blotch_Bing_0047.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.018375,
-      "pred_sev": 0.010563
+      "pred_sev": 0.010277
     },
     {
       "name": "coffee_berry_blotch_Bing_0048.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.1749,
-      "pred_sev": 0.210384
+      "pred_sev": 0.211594
     },
     {
       "name": "coffee_berry_blotch_Bing_0052.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.059074,
-      "pred_sev": 0.07172
+      "pred_sev": 0.05368
     },
     {
       "name": "coffee_berry_blotch_Bing_0054.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.071621,
-      "pred_sev": 0.085476
+      "pred_sev": 0.093578
     },
     {
       "name": "coffee_berry_blotch_Bing_0056.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.088852,
-      "pred_sev": 0.077297
+      "pred_sev": 0.061798
     },
     {
       "name": "coffee_berry_blotch_Bing_0057.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.067841,
-      "pred_sev": 0.102787
+      "pred_sev": 0.089539
     },
     {
       "name": "coffee_berry_blotch_Bing_0064.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.088177,
-      "pred_sev": 0.109001
+      "pred_sev": 0.124031
     },
     {
       "name": "coffee_berry_blotch_Bing_0072.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.024948,
-      "pred_sev": 0.022671
+      "pred_sev": 0.017677
     },
     {
       "name": "coffee_berry_blotch_Bing_0074.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.040466,
-      "pred_sev": 0.048111
+      "pred_sev": 0.043743
     },
     {
       "name": "coffee_berry_blotch_Bing_0077.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.067249,
-      "pred_sev": 0.086636
+      "pred_sev": 0.092834
     },
     {
       "name": "coffee_berry_blotch_Bing_0087.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.072559,
-      "pred_sev": 0.081116
+      "pred_sev": 0.073288
     },
     {
       "name": "coffee_berry_blotch_Bing_0089.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.054577,
-      "pred_sev": 0.066055
+      "pred_sev": 0.063496
     },
     {
       "name": "coffee_berry_blotch_Bing_0090.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.089653,
-      "pred_sev": 0.079678
+      "pred_sev": 0.068207
     },
     {
       "name": "coffee_berry_blotch_Bing_0111.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.067894,
-      "pred_sev": 0.085831
+      "pred_sev": 0.093254
     },
     {
       "name": "coffee_berry_blotch_Bing_0112.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.106892,
-      "pred_sev": 0.135876
+      "pred_sev": 0.132324
     },
     {
       "name": "coffee_berry_blotch_Bing_0123.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.025452,
-      "pred_sev": 0.025719
+      "pred_sev": 0.028774
     },
     {
       "name": "coffee_berry_blotch_Bing_0125.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.014351,
-      "pred_sev": 0.008858
+      "pred_sev": 0.009533
     },
     {
       "name": "coffee_berry_blotch_Bing_0126.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.007267,
-      "pred_sev": 0.032799
+      "pred_sev": 0.062504
     },
     {
       "name": "coffee_berry_blotch_Bing_0129.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.017071,
-      "pred_sev": 0.025269
+      "pred_sev": 0.024361
     },
     {
       "name": "coffee_berry_blotch_Bing_0130.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.01228,
-      "pred_sev": 0.036911
+      "pred_sev": 0.040752
     },
     {
       "name": "coffee_berry_blotch_Bing_0148.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.093853,
-      "pred_sev": 0.115948
+      "pred_sev": 0.138271
     },
     {
       "name": "coffee_berry_blotch_Bing_0154.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.005398,
-      "pred_sev": 0.014984
+      "pred_sev": 0.00526
     },
     {
       "name": "coffee_berry_blotch_Bing_0190.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.07275,
-      "pred_sev": 0.091366
+      "pred_sev": 0.075821
     },
     {
       "name": "coffee_berry_blotch_Google_0010.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.077156,
-      "pred_sev": 0.063713
+      "pred_sev": 0.055237
     },
     {
       "name": "coffee_berry_blotch_Google_0021.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.07597,
-      "pred_sev": 0.040352
+      "pred_sev": 0.041874
     },
     {
       "name": "coffee_berry_blotch_Google_0026.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.014713,
-      "pred_sev": 0.016327
+      "pred_sev": 0.01202
     },
     {
       "name": "coffee_berry_blotch_Google_0030.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.056389,
-      "pred_sev": 0.033627
+      "pred_sev": 0.036469
     },
     {
       "name": "coffee_berry_blotch_Google_0054.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.006081,
-      "pred_sev": 0.015053
+      "pred_sev": 0.024582
     },
     {
       "name": "coffee_berry_blotch_Google_0074.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.018547,
-      "pred_sev": 0.057964
+      "pred_sev": 0.04385
     },
     {
       "name": "coffee_berry_blotch_Google_0134.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.011074,
-      "pred_sev": 0.151218
+      "pred_sev": 0.143475
     },
     {
       "name": "coffee_black_rot_Bing_0000.jpg",
       "plant": "Coffee",
       "disease": "coffee black rot",
       "gt_sev": 0.44997,
-      "pred_sev": 0.252495
+      "pred_sev": 0.23373
     },
     {
       "name": "coffee_black_rot_Bing_0002.jpg",
       "plant": "Coffee",
       "disease": "coffee black rot",
       "gt_sev": 0.047489,
-      "pred_sev": 0.008121
+      "pred_sev": 0.008423
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0000.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.064491,
-      "pred_sev": 0.07172
+      "pred_sev": 0.05368
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0002.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.018272,
-      "pred_sev": 0.010563
+      "pred_sev": 0.010277
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0004.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.022625,
-      "pred_sev": 0.047813
+      "pred_sev": 0.042751
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0007.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.032005,
-      "pred_sev": 0.038471
+      "pred_sev": 0.036388
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0009.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.017021,
-      "pred_sev": 0.017429
+      "pred_sev": 0.017834
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0105.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.03986,
-      "pred_sev": 0.00671
+      "pred_sev": 0.00531
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0209.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.006527,
-      "pred_sev": 0.026772
+      "pred_sev": 0.021233
     },
     {
       "name": "coffee_brown_eye_spot_Google_0011.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.008938,
-      "pred_sev": 0.03014
+      "pred_sev": 0.036121
     },
     {
       "name": "coffee_brown_eye_spot_Google_0016.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.137695,
-      "pred_sev": 0.168365
+      "pred_sev": 0.168327
     },
     {
       "name": "coffee_brown_eye_spot_Google_0034.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.2682,
-      "pred_sev": 0.234058
+      "pred_sev": 0.249744
     },
     {
       "name": "coffee_leaf_rust_11.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.05938,
-      "pred_sev": 0.070972
+      "pred_sev": 0.062923
     },
     {
       "name": "coffee_leaf_rust_13.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.074108,
-      "pred_sev": 0.050823
+      "pred_sev": 0.055058
     },
     {
       "name": "coffee_leaf_rust_167.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.188328,
-      "pred_sev": 0.209988
+      "pred_sev": 0.172562
     },
     {
       "name": "coffee_leaf_rust_177.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.006214,
-      "pred_sev": 0.00322
+      "pred_sev": 0.003044
     },
     {
       "name": "coffee_leaf_rust_18.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.096581,
-      "pred_sev": 0.083759
+      "pred_sev": 0.077599
     },
     {
       "name": "coffee_leaf_rust_21.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.029182,
-      "pred_sev": 0.017635
+      "pred_sev": 0.015457
     },
     {
       "name": "coffee_leaf_rust_23.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.278423,
-      "pred_sev": 0.322109
+      "pred_sev": 0.305767
     },
     {
       "name": "coffee_leaf_rust_24.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.236801,
-      "pred_sev": 0.104996
+      "pred_sev": 0.126747
     },
     {
       "name": "coffee_leaf_rust_26.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.029434,
-      "pred_sev": 0.024536
+      "pred_sev": 0.035858
     },
     {
       "name": "coffee_leaf_rust_3.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.087166,
-      "pred_sev": 0.028999
+      "pred_sev": 0.050426
     },
     {
       "name": "coffee_leaf_rust_34.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.312592,
-      "pred_sev": 0.034645
+      "pred_sev": 0.033081
     },
     {
       "name": "coffee_leaf_rust_42.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.047035,
-      "pred_sev": 0.035599
+      "pred_sev": 0.032013
     },
     {
       "name": "coffee_leaf_rust_5.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.020424,
-      "pred_sev": 0.014149
+      "pred_sev": 0.012188
     },
     {
       "name": "coffee_leaf_rust_51.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.283173,
-      "pred_sev": 0.281487
+      "pred_sev": 0.383511
     },
     {
       "name": "coffee_leaf_rust_59.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.110996,
-      "pred_sev": 0.013569
+      "pred_sev": 0.020592
     },
     {
       "name": "coffee_leaf_rust_6.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.064552,
-      "pred_sev": 0.044346
+      "pred_sev": 0.031063
     },
     {
       "name": "coffee_leaf_rust_63.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.036507,
-      "pred_sev": 0.049683
+      "pred_sev": 0.046833
     },
     {
       "name": "coffee_leaf_rust_7.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.370415,
-      "pred_sev": 0.191299
+      "pred_sev": 0.170589
     },
     {
       "name": "coffee_leaf_rust_75.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.047626,
-      "pred_sev": 0.03957
+      "pred_sev": 0.02832
     },
     {
       "name": "coffee_leaf_rust_google_0000.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.432575,
-      "pred_sev": 0.399033
+      "pred_sev": 0.436031
     },
     {
       "name": "coffee_leaf_rust_google_0002.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.115711,
-      "pred_sev": 0.12632
+      "pred_sev": 0.099907
     },
     {
       "name": "coffee_leaf_rust_google_0003.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.189377,
-      "pred_sev": 0.206722
+      "pred_sev": 0.186275
     },
     {
       "name": "coffee_leaf_rust_google_0005.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.346668,
-      "pred_sev": 0.280064
+      "pred_sev": 0.220081
     },
     {
       "name": "coffee_leaf_rust_google_0007.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.090733,
-      "pred_sev": 0.05125
+      "pred_sev": 0.052635
     },
     {
       "name": "coffee_leaf_rust_google_0009.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.031567,
-      "pred_sev": 0.017406
+      "pred_sev": 0.017433
     },
     {
       "name": "coffee_leaf_rust_google_0010.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.319622,
-      "pred_sev": 0.223194
+      "pred_sev": 0.219742
     },
     {
       "name": "coffee_leaf_rust_google_0012.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.237305,
-      "pred_sev": 0.129894
+      "pred_sev": 0.146103
     },
     {
       "name": "coffee_leaf_rust_google_0014.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.194981,
-      "pred_sev": 0.218166
+      "pred_sev": 0.186024
     },
     {
       "name": "coffee_leaf_rust_google_0017.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.343666,
-      "pred_sev": 0.176247
+      "pred_sev": 0.296703
     },
     {
       "name": "coffee_leaf_rust_google_0026.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.430935,
-      "pred_sev": 0.366871
+      "pred_sev": 0.207031
     },
     {
       "name": "coffee_leaf_rust_google_0027.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.044243,
-      "pred_sev": 0.021187
+      "pred_sev": 0.033634
     },
     {
       "name": "coffee_leaf_rust_google_0037.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.050903,
-      "pred_sev": 0.03904
+      "pred_sev": 0.035183
     },
     {
       "name": "coffee_leaf_rust_google_0038.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.044189,
-      "pred_sev": 0.077045
+      "pred_sev": 0.067841
     },
     {
       "name": "coffee_leaf_rust_google_0040.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.047966,
-      "pred_sev": 0.020988
+      "pred_sev": 0.037197
     },
     {
       "name": "coffee_leaf_rust_google_0050.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.124294,
-      "pred_sev": 0.052521
+      "pred_sev": 0.046192
     },
     {
       "name": "coffee_leaf_rust_google_0052.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.257896,
-      "pred_sev": 0.202328
+      "pred_sev": 0.196457
     },
     {
       "name": "coffee_leaf_rust_google_0055.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.323639,
-      "pred_sev": 0.169464
+      "pred_sev": 0.212181
     },
     {
       "name": "coffee_leaf_rust_google_0056.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.077583,
-      "pred_sev": 0.077534
+      "pred_sev": 0.069004
     },
     {
       "name": "coffee_leaf_rust_google_0058.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.138271,
-      "pred_sev": 0.084145
+      "pred_sev": 0.047569
     },
     {
       "name": "coffee_leaf_rust_google_0061.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.205959,
-      "pred_sev": 0.212185
+      "pred_sev": 0.204895
     },
     {
       "name": "coffee_leaf_rust_google_0062.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.004051,
-      "pred_sev": 0.003475
+      "pred_sev": 0.003773
     },
     {
       "name": "coffee_leaf_rust_google_0067.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.063892,
-      "pred_sev": 0.062836
+      "pred_sev": 0.056591
     },
     {
       "name": "coffee_leaf_rust_google_0068.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.191582,
-      "pred_sev": 0.112007
+      "pred_sev": 0.062485
     },
     {
       "name": "coffee_leaf_rust_google_0069.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.090797,
-      "pred_sev": 0.019115
+      "pred_sev": 0.029346
     },
     {
       "name": "coffee_leaf_rust_google_0071.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.260544,
-      "pred_sev": 0.140976
+      "pred_sev": 0.201023
     },
     {
       "name": "coffee_leaf_rust_google_0072.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.124168,
-      "pred_sev": 0.104622
+      "pred_sev": 0.096401
     },
     {
       "name": "coffee_leaf_rust_google_0076.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.194939,
-      "pred_sev": 0.023842
+      "pred_sev": 0.023537
     },
     {
       "name": "coffee_leaf_rust_google_0079.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.377346,
-      "pred_sev": 0.136799
+      "pred_sev": 0.169121
     },
     {
       "name": "coffee_leaf_rust_google_0082.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.339836,
-      "pred_sev": 0.091599
+      "pred_sev": 0.102039
     },
     {
       "name": "coffee_leaf_rust_google_0083.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.667141,
-      "pred_sev": 0.321125
+      "pred_sev": 0.283783
     },
     {
       "name": "coffee_leaf_rust_google_0085.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.005653,
-      "pred_sev": 0.258858
+      "pred_sev": 0.233494
     },
     {
       "name": "coffee_leaf_rust_google_0091.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.174065,
-      "pred_sev": 0.014805
+      "pred_sev": 0.007862
     },
     {
       "name": "coffee_leaf_rust_google_0093.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.207275,
-      "pred_sev": 0.082546
+      "pred_sev": 0.066917
     },
     {
       "name": "coffee_leaf_rust_google_0104.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.226173,
-      "pred_sev": 0.125439
+      "pred_sev": 0.124989
     },
     {
       "name": "coffee_leaf_rust_google_0106.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.114727,
-      "pred_sev": 0.094776
+      "pred_sev": 0.120758
     },
     {
       "name": "coffee_leaf_rust_google_0119.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.14299,
-      "pred_sev": 0.112244
+      "pred_sev": 0.12672
     },
     {
       "name": "coffee_leaf_rust_google_0120.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.283173,
-      "pred_sev": 0.072403
+      "pred_sev": 0.097767
     },
     {
       "name": "coffee_leaf_rust_google_0126.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.258801,
-      "pred_sev": 0.269394
+      "pred_sev": 0.29977
     },
     {
       "name": "coffee_leaf_rust_google_0133.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.478806,
-      "pred_sev": 0.396671
+      "pred_sev": 0.38205
     },
     {
       "name": "coffee_leaf_rust_google_0134.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.357746,
-      "pred_sev": 0.207554
+      "pred_sev": 0.24065
     },
     {
       "name": "coffee_leaf_rust_google_0136.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 1.0,
-      "pred_sev": 0.969418
+      "pred_sev": 0.948696
     },
     {
       "name": "coffee_leaf_rust_google_0137.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.320412,
-      "pred_sev": 0.183128
+      "pred_sev": 0.203308
     },
     {
       "name": "coffee_leaf_rust_google_0140.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.439522,
-      "pred_sev": 0.285923
+      "pred_sev": 0.333775
     },
     {
       "name": "coffee_leaf_rust_google_0141.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.213352,
-      "pred_sev": 0.107002
+      "pred_sev": 0.091854
     },
     {
       "name": "coffee_leaf_rust_google_0150.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.140781,
-      "pred_sev": 0.085293
+      "pred_sev": 0.071716
     },
     {
       "name": "coffee_leaf_rust_google_0153.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.274097,
-      "pred_sev": 0.18848
+      "pred_sev": 0.182323
     },
     {
       "name": "coffee_leaf_rust_google_0171.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.058071,
-      "pred_sev": 0.073154
+      "pred_sev": 0.032635
     },
     {
       "name": "coffee_leaf_rust_google_0202.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.075809,
-      "pred_sev": 0.153549
+      "pred_sev": 0.122608
     },
     {
       "name": "coffee_leaf_rust_google_0211.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.437836,
-      "pred_sev": 0.382229
+      "pred_sev": 0.38221
     },
     {
       "name": "coffee_leaf_rust_google_0229.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.058151,
-      "pred_sev": 0.012283
+      "pred_sev": 0.010139
     },
     {
       "name": "coffee_leaf_rust_google_0242.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.170193,
-      "pred_sev": 0.135643
+      "pred_sev": 0.093807
     },
     {
       "name": "coffee_leaf_rust_google_0272.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.184422,
-      "pred_sev": 0.147175
+      "pred_sev": 0.163555
     },
     {
       "name": "coffee_leaf_rust_google_0287.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.076492,
-      "pred_sev": 0.065102
+      "pred_sev": 0.060795
     },
     {
       "name": "coffee_leaf_rust_google_0317.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.020786,
-      "pred_sev": 0.033115
+      "pred_sev": 0.016491
     },
     {
       "name": "coffee_leaf_rust_google_0331.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.257923,
-      "pred_sev": 0.240864
+      "pred_sev": 0.212746
     },
     {
       "name": "coffee_berry_blotch_Bing_0026.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.024727,
-      "pred_sev": 0.02412
+      "pred_sev": 0.017117
     },
     {
       "name": "coffee_berry_blotch_Bing_0041.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.052452,
-      "pred_sev": 0.054028
+      "pred_sev": 0.059963
     },
     {
       "name": "coffee_berry_blotch_Bing_0094.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.008423,
-      "pred_sev": 0.018681
+      "pred_sev": 0.018692
     },
     {
       "name": "coffee_berry_blotch_Bing_0118.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.058174,
-      "pred_sev": 0.059135
+      "pred_sev": 0.062748
     },
     {
       "name": "coffee_berry_blotch_Bing_0127.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.059498,
-      "pred_sev": 0.070229
+      "pred_sev": 0.056091
     },
     {
       "name": "coffee_berry_blotch_Bing_0180.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.067436,
-      "pred_sev": 0.091793
+      "pred_sev": 0.095879
     },
     {
       "name": "coffee_berry_blotch_Google_0058.jpg",
       "plant": "Coffee",
       "disease": "coffee berry blotch",
       "gt_sev": 0.035698,
-      "pred_sev": 0.078465
+      "pred_sev": 0.043804
     },
     {
       "name": "coffee_black_rot_Google_0015.jpg",
       "plant": "Coffee",
       "disease": "coffee black rot",
       "gt_sev": 0.163021,
-      "pred_sev": 0.084835
+      "pred_sev": 0.124638
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0003.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.029034,
-      "pred_sev": 0.0303
+      "pred_sev": 0.034466
     },
     {
       "name": "coffee_brown_eye_spot_Bing_0008.jpg",
       "plant": "Coffee",
       "disease": "coffee brown eye spot",
       "gt_sev": 0.009468,
-      "pred_sev": 0.030655
+      "pred_sev": 0.030544
     },
     {
       "name": "coffee_leaf_rust_27.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.041267,
-      "pred_sev": 0.01395
+      "pred_sev": 0.01865
     },
     {
       "name": "coffee_leaf_rust_9.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.573097,
-      "pred_sev": 0.435535
+      "pred_sev": 0.392628
     },
     {
       "name": "coffee_leaf_rust_google_0001.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.109081,
-      "pred_sev": 0.058479
+      "pred_sev": 0.037746
     },
     {
       "name": "coffee_leaf_rust_google_0020.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.065483,
-      "pred_sev": 0.073509
+      "pred_sev": 0.067249
     },
     {
       "name": "coffee_leaf_rust_google_0023.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.32373,
-      "pred_sev": 0.300945
+      "pred_sev": 0.303711
     },
     {
       "name": "coffee_leaf_rust_google_0035.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.155132,
-      "pred_sev": 0.10117
+      "pred_sev": 0.090366
     },
     {
       "name": "coffee_leaf_rust_google_0053.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.231316,
-      "pred_sev": 0.188953
+      "pred_sev": 0.266796
     },
     {
       "name": "coffee_leaf_rust_google_0117.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.363239,
-      "pred_sev": 0.328884
+      "pred_sev": 0.322491
     },
     {
       "name": "coffee_leaf_rust_google_0155.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.062386,
-      "pred_sev": 0.025227
+      "pred_sev": 0.031666
     },
     {
       "name": "coffee_leaf_rust_google_0173.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.058353,
-      "pred_sev": 0.076763
+      "pred_sev": 0.045815
     },
     {
       "name": "coffee_leaf_rust_google_0286.jpg",
       "plant": "Coffee",
       "disease": "coffee leaf rust",
       "gt_sev": 0.216568,
-      "pred_sev": 0.343788
+      "pred_sev": 0.281693
     }
   ]
 }

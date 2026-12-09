@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Soybean_soybean_downy_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.767189951631989,
+  "best_iteration": 20000,
+  "device": "cuda",
+  "seconds": 2780.3,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 627,
+    "foreground_dice": 0.767189951631989,
+    "miou": 0.41572658402890217,
+    "macc": 0.5866840051399834,
+    "mae": 0.06863139881091444,
+    "r2": 0.668010823426177
+  }
+}

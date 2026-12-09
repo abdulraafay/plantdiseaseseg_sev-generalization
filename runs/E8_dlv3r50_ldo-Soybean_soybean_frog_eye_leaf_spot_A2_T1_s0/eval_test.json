@@ -1,0 +1,2002 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Soybean_soybean_frog_eye_leaf_spot_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Soybean::soybean frog eye leaf spot"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 18000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 140,
+    "num_classes": 59,
+    "miou": 0.3965852938522403,
+    "mdice": 0.44232857327860503,
+    "macc": 0.48193246878051427,
+    "aacc": 0.6574308395385742,
+    "n_classes_present": 2,
+    "foreground_iou": 0.49956519639974817,
+    "foreground_dice": 0.6662800625129687,
+    "foreground_precision": 0.8741107304393402,
+    "foreground_recall": 0.5382939898594395,
+    "mae": 0.1482747759137835,
+    "r2": 0.2505173838791733,
+    "bias": -0.12213968549455916,
+    "per_class": {
+      "iou": [
+        0.7931705877044806,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN
+      ],
+      "dice": [
+        0.8846571465572101,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        NaN
+      ],
+      "recall": [
+        0.9638649375610285,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        25032363,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11667797,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Soybean",
+          "n": 140,
+          "mae": 0.148275,
+          "mae_norm": 0.466387,
+          "mean_gt": 0.317922,
+          "mean_pred": 0.195783,
+          "bias": -0.12214
+        }
+      ],
+      "disease": [
+        {
+          "name": "soybean frog eye leaf spot",
+          "n": 140,
+          "mae": 0.148275,
+          "mae_norm": 0.466387,
+          "mean_gt": 0.317922,
+          "mean_pred": 0.195783,
+          "bias": -0.12214
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6651250830997884,
+      "lo": 0.6125171924832258,
+      "hi": 0.7144940110985097,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.396651407206178,
+      "lo": 0.3792336822701586,
+      "hi": 0.4134971090537629,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.14814615385872978,
+      "lo": 0.12147191320146834,
+      "hi": 0.1745131158828735,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 0,
+      "n_eval": 140,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 11667797
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0023.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.523739,
+      "pred_sev": 0.194984
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0004.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.839619,
+      "pred_sev": 0.191616
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0006.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.609741,
+      "pred_sev": 0.316914
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0012.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.118309,
+      "pred_sev": 0.034
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0016.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.444294,
+      "pred_sev": 0.367874
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0017.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.649025,
+      "pred_sev": 0.444038
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0029.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.526581,
+      "pred_sev": 0.057404
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0047.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.218899,
+      "pred_sev": 0.162426
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0056.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.507107,
+      "pred_sev": 0.555195
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0068.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.005562,
+      "pred_sev": 0.001877
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0095.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.005638,
+      "pred_sev": 0.026428
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0103.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.155617,
+      "pred_sev": 0.032574
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0126.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.066628,
+      "pred_sev": 0.004784
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0141.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.111919,
+      "pred_sev": 0.07143
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0143.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.060032,
+      "pred_sev": 0.034069
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0155.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.844074,
+      "pred_sev": 0.827438
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0216.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.700363,
+      "pred_sev": 0.728886
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0048.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.615749,
+      "pred_sev": 0.104553
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0056.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.357674,
+      "pred_sev": 0.106625
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0057.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.189354,
+      "pred_sev": 0.033222
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0061.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.963913,
+      "pred_sev": 0.464516
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0089.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.200523,
+      "pred_sev": 0.275875
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0096.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.737511,
+      "pred_sev": 0.792099
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0128.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.08865,
+      "pred_sev": 0.029713
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0221.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.094856,
+      "pred_sev": 0.030807
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0362.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.355404,
+      "pred_sev": 0.127983
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0005.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.032471,
+      "pred_sev": 0.08522
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0016.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.100693,
+      "pred_sev": 0.04298
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0017.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.366199,
+      "pred_sev": 0.158016
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0024.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.811745,
+      "pred_sev": 0.524918
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0053.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.17783,
+      "pred_sev": 0.386509
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0061.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.058662,
+      "pred_sev": 0.170349
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0148.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.046707,
+      "pred_sev": 0.009392
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0008.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.073574,
+      "pred_sev": 0.018585
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0015.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.003216,
+      "pred_sev": 0.006817
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0018.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.21714,
+      "pred_sev": 0.137375
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0019.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.713562,
+      "pred_sev": 0.524483
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0021.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.912968,
+      "pred_sev": 0.263386
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0022.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.111622,
+      "pred_sev": 0.032814
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0023.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.125225,
+      "pred_sev": 0.023502
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0024.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.005665,
+      "pred_sev": 0.029076
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0025.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.188801,
+      "pred_sev": 0.16399
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0026.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.914963,
+      "pred_sev": 0.522423
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0027.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.039066,
+      "pred_sev": 0.015629
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0030.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.315395,
+      "pred_sev": 0.125847
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0039.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.841305,
+      "pred_sev": 0.191616
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0041.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.0075,
+      "pred_sev": 0.007195
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0044.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.40258,
+      "pred_sev": 0.155029
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0046.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.594418,
+      "pred_sev": 0.084854
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0048.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.303226,
+      "pred_sev": 0.238209
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0051.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.592293,
+      "pred_sev": 0.205662
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0052.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.019527,
+      "pred_sev": 0.010754
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0057.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.387554,
+      "pred_sev": 0.446705
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0058.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.055786,
+      "pred_sev": 0.041683
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0061.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.721733,
+      "pred_sev": 0.653397
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0063.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.619263,
+      "pred_sev": 0.791935
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0073.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.09481,
+      "pred_sev": 0.072708
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0074.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.051804,
+      "pred_sev": 0.368824
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0075.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.411949,
+      "pred_sev": 0.036606
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0076.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.343437,
+      "pred_sev": 0.050274
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0077.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.323578,
+      "pred_sev": 0.302849
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0078.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.237026,
+      "pred_sev": 0.166706
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0079.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.115734,
+      "pred_sev": 0.114391
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0082.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.010246,
+      "pred_sev": 0.002335
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0083.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.358086,
+      "pred_sev": 0.1059
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0085.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.011181,
+      "pred_sev": 0.008751
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0091.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.211414,
+      "pred_sev": 0.092369
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0093.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.623936,
+      "pred_sev": 0.361626
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0094.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.430008,
+      "pred_sev": 0.474918
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0097.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.22831,
+      "pred_sev": 0.025684
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0098.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.297768,
+      "pred_sev": 0.53397
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0106.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.270149,
+      "pred_sev": 0.12133
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0107.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.560867,
+      "pred_sev": 0.563438
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0108.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.089211,
+      "pred_sev": 0.057899
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0118.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.079559,
+      "pred_sev": 0.03743
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0119.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.507866,
+      "pred_sev": 0.149784
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0122.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.017887,
+      "pred_sev": 0.011192
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0135.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.846775,
+      "pred_sev": 0.113838
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0138.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.622837,
+      "pred_sev": 0.180473
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0139.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.098129,
+      "pred_sev": 0.090893
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0140.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.416824,
+      "pred_sev": 0.089508
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0144.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.339462,
+      "pred_sev": 0.280529
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0146.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.63121,
+      "pred_sev": 0.32077
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0150.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.447243,
+      "pred_sev": 0.409729
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0151.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.251007,
+      "pred_sev": 0.125973
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0152.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.018318,
+      "pred_sev": 0.013943
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0153.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.018234,
+      "pred_sev": 0.01836
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0156.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.60001,
+      "pred_sev": 0.377956
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0159.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.727478,
+      "pred_sev": 0.538212
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0165.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.73185,
+      "pred_sev": 0.709114
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0166.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.079311,
+      "pred_sev": 0.03685
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0169.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.125004,
+      "pred_sev": 0.032269
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0170.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.09771,
+      "pred_sev": 0.064728
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0172.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.374916,
+      "pred_sev": 0.486267
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0175.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.497406,
+      "pred_sev": 0.10939
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0178.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.726887,
+      "pred_sev": 0.679943
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0179.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.250229,
+      "pred_sev": 0.013763
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0181.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.09832,
+      "pred_sev": 0.073204
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0184.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.207287,
+      "pred_sev": 0.051254
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0186.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.176983,
+      "pred_sev": 0.032143
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0218.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.482315,
+      "pred_sev": 0.101871
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0220.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.171078,
+      "pred_sev": 0.149078
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0223.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.165127,
+      "pred_sev": 0.081059
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0228.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.549946,
+      "pred_sev": 0.058075
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0234.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.003674,
+      "pred_sev": 0.002876
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0239.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.369427,
+      "pred_sev": 0.434929
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0246.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.216942,
+      "pred_sev": 0.199539
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0247.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.046696,
+      "pred_sev": 0.032608
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0257.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.508789,
+      "pred_sev": 0.459469
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0031.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.571316,
+      "pred_sev": 0.665203
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0059.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.189175,
+      "pred_sev": 0.045109
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0064.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.298531,
+      "pred_sev": 0.280651
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0070.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.007717,
+      "pred_sev": 0.034962
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0073.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.237057,
+      "pred_sev": 0.158337
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0077.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.713406,
+      "pred_sev": 0.10363
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0098.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.247513,
+      "pred_sev": 0.10994
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0139.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.107395,
+      "pred_sev": 0.013515
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0147.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.150665,
+      "pred_sev": 0.03027
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0166.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.74667,
+      "pred_sev": 0.7342
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0178.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.346958,
+      "pred_sev": 0.047279
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0214.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.636917,
+      "pred_sev": 0.643463
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0218.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.028652,
+      "pred_sev": 0.008259
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0235.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.173244,
+      "pred_sev": 0.130215
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0275.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.197281,
+      "pred_sev": 0.020447
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0277.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.390194,
+      "pred_sev": 0.169178
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0312.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.569374,
+      "pred_sev": 0.20356
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0343.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.199509,
+      "pred_sev": 0.260342
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0355.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.254131,
+      "pred_sev": 0.20211
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Baidu_0004.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.05447,
+      "pred_sev": 0.033493
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0010.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.183491,
+      "pred_sev": 0.109676
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0031.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.063702,
+      "pred_sev": 0.026569
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0040.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.063499,
+      "pred_sev": 0.014236
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0064.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.340206,
+      "pred_sev": 0.206867
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0120.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.333549,
+      "pred_sev": 0.26543
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0187.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.429897,
+      "pred_sev": 0.433868
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Bing_0226.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.072094,
+      "pred_sev": 0.039543
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0045.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.094978,
+      "pred_sev": 0.043938
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0051.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.551353,
+      "pred_sev": 0.094524
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0054.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.22612,
+      "pred_sev": 0.131344
+    },
+    {
+      "name": "soybean_frog_eye_leaf_spot_Google_0135.jpg",
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "gt_sev": 0.106331,
+      "pred_sev": 0.036121
+    }
+  ]
+}

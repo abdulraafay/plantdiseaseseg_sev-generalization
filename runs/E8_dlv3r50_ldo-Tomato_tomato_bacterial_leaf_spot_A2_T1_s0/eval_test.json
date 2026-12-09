@@ -1,0 +1,1631 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Tomato_tomato_bacterial_leaf_spot_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Tomato::tomato bacterial leaf spot"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 87,
+    "num_classes": 59,
+    "miou": 0.41517826399074803,
+    "mdice": 0.45365835305169055,
+    "macc": 0.46354296691580377,
+    "aacc": 0.7216602193898168,
+    "n_classes_present": 2,
+    "foreground_iou": 0.47029992608653726,
+    "foreground_dice": 0.6397333193620209,
+    "foreground_precision": 0.6975521105560865,
+    "foreground_recall": 0.5907658424227072,
+    "mae": 0.09979050734947467,
+    "r2": 0.32884315281093923,
+    "bias": -0.03392138426331268,
+    "per_class": {
+      "iou": [
+        0.8303565279814961,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.9073167061033811,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.9270859338316075,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        17753008,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5053520,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Tomato",
+          "n": 87,
+          "mae": 0.099791,
+          "mae_norm": 0.450354,
+          "mean_gt": 0.221582,
+          "mean_pred": 0.187661,
+          "bias": -0.033921
+        }
+      ],
+      "disease": [
+        {
+          "name": "tomato bacterial leaf spot",
+          "n": 87,
+          "mae": 0.099791,
+          "mae_norm": 0.450354,
+          "mean_gt": 0.221582,
+          "mean_pred": 0.187661,
+          "bias": -0.033921
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.6381550331570655,
+      "lo": 0.5708976261435768,
+      "hi": 0.6981487285419933,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.4149682743733749,
+      "lo": 0.3991311972520966,
+      "hi": 0.4291267409498116,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.10002987451662963,
+      "lo": 0.07572639399561389,
+      "hi": 0.12549215952555337,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 0,
+      "n_eval": 87,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 5053520
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "tomato_bacterial_leaf_spot_120.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.029137,
+      "pred_sev": 0.010887
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_14.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.098957,
+      "pred_sev": 0.115871
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_2.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.324986,
+      "pred_sev": 0.319927
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_200.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.398033,
+      "pred_sev": 0.273186
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_31.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.036449,
+      "pred_sev": 0.074913
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_70.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.032181,
+      "pred_sev": 0.017071
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_71.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.066074,
+      "pred_sev": 0.031921
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_78.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.045025,
+      "pred_sev": 0.178967
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_9.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.160397,
+      "pred_sev": 0.00795
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0014.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.088745,
+      "pred_sev": 0.127872
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0020.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.255581,
+      "pred_sev": 0.027924
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0103.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.629292,
+      "pred_sev": 0.008823
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0195.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.749352,
+      "pred_sev": 0.403561
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0319.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.603786,
+      "pred_sev": 0.600533
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0405.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.031868,
+      "pred_sev": 0.029293
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_1.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.01852,
+      "pred_sev": 0.006657
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_10.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.61668,
+      "pred_sev": 0.546021
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_102.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.523479,
+      "pred_sev": 0.521622
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_104.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.215652,
+      "pred_sev": 0.062012
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_11.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.273014,
+      "pred_sev": 0.011585
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_122.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.037556,
+      "pred_sev": 0.061409
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_127.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.006611,
+      "pred_sev": 0.058285
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_128.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.314869,
+      "pred_sev": 0.322937
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_147.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.018501,
+      "pred_sev": 0.024212
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_15.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.284309,
+      "pred_sev": 0.113178
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_153.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.028786,
+      "pred_sev": 0.031456
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_16.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.119263,
+      "pred_sev": 0.010235
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_168.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.345642,
+      "pred_sev": 0.356853
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_169.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.117313,
+      "pred_sev": 0.048492
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_17.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.273582,
+      "pred_sev": 0.246822
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_175.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.386902,
+      "pred_sev": 0.313522
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_176.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.540936,
+      "pred_sev": 0.510124
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_18.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.044804,
+      "pred_sev": 0.064171
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_184.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.05484,
+      "pred_sev": 0.077541
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_185.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.413448,
+      "pred_sev": 0.356529
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_198.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.235001,
+      "pred_sev": 0.199825
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_24.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.389538,
+      "pred_sev": 0.141048
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_32.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.120869,
+      "pred_sev": 0.48748
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_33.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.007202,
+      "pred_sev": 0.014847
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_36.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.128387,
+      "pred_sev": 0.120785
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_4.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.438396,
+      "pred_sev": 0.627693
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_42.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.475395,
+      "pred_sev": 0.486763
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_44.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.241371,
+      "pred_sev": 0.093304
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_5.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.137363,
+      "pred_sev": 0.106853
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_51.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.114017,
+      "pred_sev": 0.123096
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_57.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.024662,
+      "pred_sev": 0.018761
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_6.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.228207,
+      "pred_sev": 0.061478
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_64.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.084846,
+      "pred_sev": 0.012104
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_65.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.023792,
+      "pred_sev": 0.225365
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_7.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.422844,
+      "pred_sev": 0.362377
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_76.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.006618,
+      "pred_sev": 0.033916
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_77.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.246941,
+      "pred_sev": 0.26823
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_8.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.009731,
+      "pred_sev": 0.002087
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_80.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.017601,
+      "pred_sev": 0.011482
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_81.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.010849,
+      "pred_sev": 0.013477
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_97.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.115765,
+      "pred_sev": 0.48288
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0000.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.257755,
+      "pred_sev": 0.104084
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0004.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.318737,
+      "pred_sev": 0.334263
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0017.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.032795,
+      "pred_sev": 0.089096
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0021.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.254219,
+      "pred_sev": 0.098537
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0033.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.084454,
+      "pred_sev": 0.078636
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0034.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.23177,
+      "pred_sev": 0.049259
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0036.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.022457,
+      "pred_sev": 0.006599
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0037.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.179153,
+      "pred_sev": 0.368069
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0040.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.196663,
+      "pred_sev": 0.307983
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0050.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.276154,
+      "pred_sev": 0.200947
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0051.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.772312,
+      "pred_sev": 0.286499
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0060.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.134605,
+      "pred_sev": 0.111435
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0061.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.374821,
+      "pred_sev": 0.392872
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0091.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.515186,
+      "pred_sev": 0.385059
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0111.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.163475,
+      "pred_sev": 0.14138
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0113.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.155346,
+      "pred_sev": 0.158035
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0144.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.216686,
+      "pred_sev": 0.030098
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0150.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.052559,
+      "pred_sev": 0.057808
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0254.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.251743,
+      "pred_sev": 0.178284
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0315.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.419998,
+      "pred_sev": 0.361691
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0324.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.275719,
+      "pred_sev": 0.394817
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0338.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.193176,
+      "pred_sev": 0.09721
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0411.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.322601,
+      "pred_sev": 0.003052
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_177.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.149117,
+      "pred_sev": 0.110466
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_20.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.179241,
+      "pred_sev": 0.649609
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_22.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.024357,
+      "pred_sev": 0.106392
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_3.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.368698,
+      "pred_sev": 0.113846
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_30.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.164143,
+      "pred_sev": 0.003555
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_79.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.051025,
+      "pred_sev": 0.196465
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0066.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.170479,
+      "pred_sev": 0.167282
+    },
+    {
+      "name": "tomato_bacterial_leaf_spot_google_0188.jpg",
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "gt_sev": 0.804237,
+      "pred_sev": 0.876945
+    }
+  ]
+}

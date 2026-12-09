@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantSeg inspection</title>
+<style>
+  :root { --bg:#f6f8fa; --ink:#1f2733; --mut:#6b7684; --line:#d9dee5;
+          --card:#fff; --accent:#2f6fed; --img:#eef1f4; }
+  html[data-theme="dark"] { --bg:#14181f; --ink:#e6ebf2; --mut:#94a1b2; --line:#2a323d;
+          --card:#1b212a; --accent:#5b8cff; --img:#0f1319; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+         color:var(--ink); background:var(--bg); }
+  header { position:sticky; top:0; z-index:10; background:var(--card);
+           border-bottom:1px solid var(--line); padding:12px 18px; }
+  .topbar { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+  h1 { margin:0 0 8px; font-size:16px; }
+  .tools { display:flex; gap:8px; flex-shrink:0; }
+  .tools button { font:inherit; font-size:12px; padding:6px 12px; border:1px solid var(--line);
+                  border-radius:6px; background:var(--card); color:var(--ink); cursor:pointer; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:flex-end; }
+  label { display:flex; flex-direction:column; gap:3px; font-size:11px; color:var(--mut);
+          text-transform:uppercase; letter-spacing:.04em; }
+  select, input { font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px;
+                  background:var(--card); color:var(--ink); min-width:130px; }
+  .status { margin-top:8px; font-size:12px; color:var(--mut); }
+  .summary { margin-top:8px; display:flex; gap:22px; flex-wrap:wrap; font-size:12px; }
+  .summary b { font-size:14px; }
+  .legend { display:flex; gap:14px; font-size:11px; color:var(--mut); margin-top:8px; flex-wrap:wrap; }
+  .sw { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:4px; }
+  main { padding:18px; display:flex; flex-direction:column; gap:18px; }
+  .row { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .row-head { display:flex; justify-content:space-between; gap:12px; margin-bottom:8px;
+              font-size:12px; color:var(--mut); }
+  .row-head b { color:var(--ink); }
+  .panels { display:grid; gap:12px; align-items:start; }
+  .panel figure { margin:0; }
+  .panel img { width:100%; height:auto; background:var(--img);
+               border:1px solid var(--line); border-radius:8px; display:block; }
+  .panel figcaption { margin-top:5px; font-size:11px; color:var(--mut); text-align:center; }
+  .panel .unavail { width:100%; border:1px dashed var(--line); border-radius:8px;
+                    background:var(--img); padding:10px; font-size:10px; line-height:1.45;
+                    color:var(--mut); text-align:center; min-height:120px;
+                    display:flex; align-items:center; justify-content:center; }
+  .metrics { border:1px solid var(--line); border-radius:8px; padding:9px 10px; font-size:12px; }
+  .metrics h4 { margin:0 0 6px; font-size:11px; text-transform:uppercase; letter-spacing:.04em;
+                color:var(--mut); }
+  .metrics .kv { display:flex; justify-content:space-between; padding:1px 0; }
+  .metrics .k { color:var(--mut); }
+  .metrics .sep { border-top:1px solid var(--line); margin:6px 0; }
+  .metrics table { width:100%; border-collapse:collapse; font-size:11px; }
+  .metrics th, .metrics td { text-align:right; padding:2px 0; }
+  .metrics th:first-child, .metrics td:first-child { text-align:left; color:var(--mut); font-weight:400; }
+  .metrics thead th { color:var(--mut); font-weight:600; border-bottom:1px solid var(--line); }
+  nav.pager { display:flex; gap:8px; align-items:center; justify-content:center; padding:4px 0 30px; }
+  nav.pager button { font:inherit; padding:6px 12px; border:1px solid var(--line); border-radius:6px;
+                     background:var(--card); color:var(--ink); cursor:pointer; }
+  nav.pager button:disabled { opacity:.45; cursor:default; }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <h1>PlantSeg inspection — original · ground truth · prediction</h1>
+    <div class="tools">
+      <button id="themeBtn" type="button">☀ light</button>
+      <button id="signOut" type="button">sign out</button>
+    </div>
+  </div>
+  <div class="controls">
+    <label>Mode<select id="mode"></select></label>
+    <label>Plant<select id="plant"></select></label>
+    <label>Disease<select id="disease"></select></label>
+    <label>Image set<select id="which">
+      <option value="test">Test Set</option>
+      <option value="train+test">Train + Test Set</option>
+    </select></label>
+    <label>Per page<input id="perPage" type="number" min="1" max="50" value="10"></label>
+  </div>
+  <div class="status" id="status"></div>
+  <div class="summary" id="summary"></div>
+  <div class="legend">
+    <span><i class="sw" style="background:#00c8ff"></i>ground-truth disease</span>
+    <span><i class="sw" style="background:#e600d2"></i>predicted disease</span>
+    <span><i class="sw" style="background:#ffd700"></i>both agree</span>
+    <span id="cmpNote" style="color:var(--mut)">(“truth vs prediction” panel: cyan = truth missed, magenta = prediction with no truth behind it)</span>
+  </div>
+</header>
+
+<main id="rows"></main>
+<nav class="pager">
+  <button id="first">« first</button>
+  <button id="prev">‹ prev</button>
+  <span id="pageInfo" style="font-size:12px;color:var(--mut)"></span>
+  <button id="next">next ›</button>
+  <button id="last">last »</button>
+</nav>
+
+<script>
+const $ = id => document.getElementById(id);
+let state = { page: 1, pages: 1 };
+const getJSON = async url => (await fetch(url)).json();
+const fmt = (v, d = 3) => (v === null || v === undefined || Number.isNaN(v)) ? '—' : Number(v).toFixed(d);
+const enc = encodeURIComponent;
+
+// ---- theme (default dark) --------------------------------------------------
+const root = document.documentElement;
+function applyTheme(t) {
+  root.dataset.theme = t;
+  localStorage.setItem('theme', t);
+  $('themeBtn').textContent = t === 'dark' ? '☀ light' : '☾ dark';
+}
+applyTheme(localStorage.getItem('theme') || 'dark');
+$('themeBtn').onclick = () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+
+$('signOut').onclick = async () => {
+  await fetch('/api/logout', { method: 'POST' });
+  location.href = '/login';
+};
+
+async function init() {
+  const cfg = await getJSON('/api/config');
+  $('mode').innerHTML = cfg.modes.map(m => `<option value="${m.id}">${m.label}</option>`).join('');
+  $('mode').onchange = async () => { await loadPlants(); await load(1); };
+  $('plant').onchange = async () => { await loadDiseases(); await load(1); };
+  $('disease').onchange = () => load(1);
+  $('which').onchange = () => load(1);
+  $('perPage').onchange = () => load(1);
+  $('first').onclick = () => load(1);
+  $('prev').onclick = () => load(Math.max(1, state.page - 1));
+  $('next').onclick = () => load(Math.min(state.pages, state.page + 1));
+  $('last').onclick = () => load(state.pages);
+  await loadPlants();
+  await load(1);
+}
+
+async function loadPlants() {
+  const d = await getJSON(`/api/options?mode=${$('mode').value}`);
+  window._tree = d.plants;
+  $('plant').innerHTML = d.plants.map(p => `<option value="${p.plant}">${p.plant}</option>`).join('');
+  await loadDiseases();
+}
+
+async function loadDiseases() {
+  const p = (window._tree || []).find(x => x.plant === $('plant').value);
+  $('disease').innerHTML = (p ? p.diseases : [])
+    .map(d => `<option value="${d.disease}">${d.disease}</option>`).join('');
+}
+
+function metricsBlock(models) {
+  if (models.length === 1) {
+    const m = models[0];
+    return `<div class="kv"><span class="k">severity (GT)</span><span>${fmt(m.gt_sev)}</span></div>
+      <div class="kv"><span class="k">severity (pred)</span><span>${fmt(m.pred_sev)}</span></div>
+      <div class="kv"><span class="k">|severity error|</span><span>${fmt(m.sev_err)}</span></div>
+      <div class="sep"></div>
+      <div class="kv"><span class="k">fg Dice</span><span>${fmt(m.fg_dice)}</span></div>
+      <div class="kv"><span class="k">fg IoU</span><span>${fmt(m.fg_iou)}</span></div>`;
+  }
+  const rows = models.map(m => `<tr>
+      <td>${m.model}</td>
+      <td>${m.unavailable ? 'n/a' : fmt(m.fg_dice)}</td>
+      <td>${m.unavailable ? 'n/a' : fmt(m.fg_iou)}</td>
+      <td>${m.unavailable ? 'n/a' : fmt(m.sev_err)}</td></tr>`).join('');
+  return `<table><thead><tr><th>model</th><th>Dice</th><th>IoU</th><th>|Δsev|</th></tr></thead>
+    <tbody>${rows}</tbody></table>`;
+}
+
+async function loadMiou(mode, q) {
+  const el = $('sumMiou');
+  if (!el) return;
+  if (mode !== 'in-domain' && mode !== 'all') {
+    el.innerHTML = 'selection mIoU <span style="color:var(--mut)">— n/a under shift (use fg Dice / fg IoU)</span>';
+    return;
+  }
+  el.textContent = 'selection mIoU …';
+  try {
+    const d = await getJSON('/api/miou?' + q);
+    if (!d.available) {
+      el.innerHTML = `selection mIoU <span style="color:var(--mut)">— ${d.reason || 'n/a'}</span>`;
+    } else if (mode === 'all') {
+      // PlantSeg-rule figure intentionally hidden in the multi-model view.
+      el.innerHTML = `selection mIoU <b>${fmt(d.miou)}</b> <span style="color:var(--mut)">(${d.n_classes} classes present, ${d.n_images} images)</span>`;
+    } else {
+      el.innerHTML = `selection mIoU <b>${fmt(d.miou)}</b> <span style="color:var(--mut)">(${d.n_classes} classes present, ${d.n_images} images · PlantSeg rule ${fmt(d.miou_plantseg)} over ${d.n_classes_plantseg})</span>`;
+    }
+  } catch (e) {
+    el.textContent = 'selection mIoU — n/a';
+  }
+}
+
+async function load(page) {
+  const mode = $('mode').value;
+  const q = new URLSearchParams({
+    mode, plant: $('plant').value, disease: $('disease').value,
+    which: $('which').value, page: page, per_page: $('perPage').value,
+  });
+  const d = await getJSON('/api/rows?' + q.toString());
+  state.page = d.page; state.pages = d.pages;
+  const panels = d.panels || [{ id: mode, label: mode, available: true }];
+  const gtModel = (panels.find(p => p.available) || panels[0]).id;
+  $('status').textContent = `${d.run_id} · ${d.total} images · page ${d.page} of ${d.pages}`;
+  const s = d.summary || {};
+  $('summary').innerHTML =
+    `<span>selection MAE <b>${fmt(s.mae)}</b></span>
+     <span>selection R² <b>${fmt(s.r2)}</b></span>
+     <span>bias <b>${fmt(s.bias)}</b></span>
+     <span>n <b>${s.n ?? 0}</b></span>
+     <span id="sumMiou" style="color:var(--mut)">selection mIoU …</span>`;
+  $('pageInfo').textContent = `${d.page} / ${d.pages}`;
+  $('first').disabled = $('prev').disabled = d.page <= 1;
+  $('next').disabled = $('last').disabled = d.page >= d.pages;
+
+  // The "truth vs prediction" panel only exists for a single-model view.
+  $('cmpNote').style.display = panels.length === 1 ? '' : 'none';
+
+  const base = `mode=${mode}&plant=${enc($('plant').value)}&disease=${enc($('disease').value)}`;
+  loadMiou(mode, base + `&which=${enc($('which').value)}`);
+  const ncols = 2 + panels.length + (panels.length === 1 ? 1 : 0);
+
+  $('rows').innerHTML = d.rows.map(r => {
+    const n = enc(r.name);
+    let html = `
+      <div class="panel"><figure>
+        <img loading="lazy" src="/api/image?kind=original&${base}&name=${n}">
+        <figcaption>original</figcaption></figure></div>
+      <div class="panel"><figure>
+        <img loading="lazy" src="/api/image?kind=gt&model=${gtModel}&${base}&name=${n}">
+        <figcaption>ground truth</figcaption></figure></div>`;
+    for (const p of panels) {
+      html += p.available
+        ? `<div class="panel"><figure>
+        <img loading="lazy" src="/api/image?kind=pred&model=${p.id}&${base}&name=${n}">
+        <figcaption>${p.label}</figcaption></figure></div>`
+        : `<div class="panel"><figure>
+        <div class="unavail">${p.note}</div>
+        <figcaption>${p.label}</figcaption></figure></div>`;
+    }
+    if (panels.length === 1) {
+      html += `
+      <div class="panel"><figure>
+        <img loading="lazy" src="/api/image?kind=compare&model=${gtModel}&${base}&name=${n}">
+        <figcaption>truth vs prediction</figcaption></figure></div>`;
+    }
+    return `
+    <section class="row">
+      <div class="row-head"><span><b>${r.plant}</b> · ${r.disease}</span><span>${r.name}</span></div>
+      <div class="panels" style="grid-template-columns:repeat(${ncols},minmax(0,1fr)) 250px">
+        ${html}
+        <div class="metrics" id="m-${n}"><h4>metrics</h4><div class="loading">computing…</div></div>
+      </div>
+    </section>`;
+  }).join('');
+
+  d.rows.forEach(r => refreshMetrics(r.name, base));
+}
+
+async function refreshMetrics(name, base) {
+  const d = await getJSON(`/api/metrics?${base}&name=${enc(name)}`);
+  const box = document.getElementById('m-' + enc(name));
+  if (box) box.innerHTML = '<h4>metrics</h4>' + metricsBlock(d.models || []);
+}
+
+init();
+</script>
+</body>
+</html>

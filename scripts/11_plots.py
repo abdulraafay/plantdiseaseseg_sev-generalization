@@ -125,16 +125,19 @@ def fig02_in_domain() -> None:
     m = [metrics(IN_DOMAIN[n]) for n in names]
     panels = [("foreground_dice", "fg Dice"), ("foreground_iou", "fg IoU"),
               ("mae", "severity MAE"), ("r2", "severity R²")]
-    fig, axes = plt.subplots(1, 4, figsize=(13.5, 3.6))
-    for ax, (k, lab) in zip(axes, panels):
+    # 2x2 at roughly the 150 mm display width, so the type is not shrunk
+    # to illegibility when Word scales the image down.
+    fig, axes = plt.subplots(2, 2, figsize=(6.9, 5.6), constrained_layout=True)
+    for ax, (k, lab) in zip(axes.ravel(), panels):
         vals = [mm[k] for mm in m]
         bars = ax.bar(range(len(names)), vals, color=IN_COLORS, width=0.62)
         ax.set_xticks(range(len(names)))
-        ax.set_xticklabels(names, rotation=22, ha="right", fontsize=9)
-        ax.set_title(lab)
+        ax.set_xticklabels(names, rotation=30, ha="right", fontsize=7)
+        ax.set_title(lab, fontsize=9)
+        ax.tick_params(axis="y", labelsize=7)
         annotate_bars(ax, bars, vals)
-        ax.margins(y=0.18)
-    fig.suptitle("In-domain (standard split, 1,153 test images): four architectures", y=1.04)
+        ax.margins(y=0.20)
+    fig.suptitle("In-domain (standard split, 1,153 test images): four architectures", y=1.02, fontsize=9)
     save(fig, "fig02_in_domain")
 
 
@@ -146,7 +149,9 @@ def fig03_gap() -> None:
     loco_primary = [metrics(r) for r in primary_loco_runs()]
     loco_convnext = [metrics(r) for r in convnext_loco_runs()]
     panels = [("foreground_dice", "fg Dice"), ("mae", "severity MAE"), ("r2", "severity R²")]
-    fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.2))
+    # stacked, one metric per row: three side-by-side panels at page width
+    # shrank the 8 pt labels to about 4 pt.
+    fig, axes = plt.subplots(3, 1, figsize=(5.8, 6.9), sharex=True)
     rng = np.random.default_rng(0)
     for ax, (k, lab) in zip(axes, panels):
         lo_primary = np.array([mm[k] for mm in loco_primary])
@@ -161,15 +166,16 @@ def fig03_gap() -> None:
                    edgecolor="white", linewidth=0.5)
         ax.set_xticks(xs)
         ax.set_xticklabels(["in-dom\n(E2)", "LOCO\n(E5, 14)", "in-dom\n(E4)", "LOCO\n(E6, 9)"],
-                           fontsize=8.5)
-        ax.set_title(lab)
+                           fontsize=7.5)
+        ax.set_title(lab, fontsize=9)
+        ax.tick_params(axis="y", labelsize=7)
         ax.margins(y=0.18)
         lo_, hi_ = ax.get_ylim()
         for x, v in zip(xs, vals):
             top = {1: max(v, lo_primary.max()), 3: max(v, lo_convnext.max())}.get(x, v)
-            ax.text(x, top + 0.03 * (hi_ - lo_), f"{v:.3f}", ha="center", va="bottom", fontsize=8.5,
+            ax.text(x, top + 0.03 * (hi_ - lo_), f"{v:.3f}", ha="center", va="bottom", fontsize=7.5,
                     color=RED if x in (1, 3) else "black")
-    fig.suptitle("Detection transfers; severity ranking does not — and a stronger backbone narrows, not closes, the gap", y=1.04)
+    fig.suptitle("Detection transfers; severity ranking does not — and a stronger backbone narrows, not closes, the gap", y=1.01, fontsize=9)
     save(fig, "fig03_in_domain_vs_loco")
 
 

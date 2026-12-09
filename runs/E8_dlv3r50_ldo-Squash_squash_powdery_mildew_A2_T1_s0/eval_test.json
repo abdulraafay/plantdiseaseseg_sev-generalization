@@ -1,0 +1,1974 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Squash_squash_powdery_mildew_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Squash::squash powdery mildew"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 136,
+    "num_classes": 59,
+    "miou": 0.3493680619215036,
+    "mdice": 0.41132705311656903,
+    "macc": 0.43028772361875123,
+    "aacc": 0.3923025972702924,
+    "n_classes_present": 2,
+    "foreground_iou": 0.7216650992655331,
+    "foreground_dice": 0.8383338891790248,
+    "foreground_precision": 0.8734183579272664,
+    "foreground_recall": 0.8059591972442482,
+    "mae": 0.12159257776596967,
+    "r2": 0.2030845043555024,
+    "bias": -0.04202702466179343,
+    "per_class": {
+      "iou": [
+        0.6987361238430072,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.8226541062331381,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.8605754472375025,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN
+      ],
+      "pixels": [
+        16252159,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19399425,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Squash",
+          "n": 136,
+          "mae": 0.121593,
+          "mae_norm": 0.223459,
+          "mean_gt": 0.544139,
+          "mean_pred": 0.502112,
+          "bias": -0.042027
+        }
+      ],
+      "disease": [
+        {
+          "name": "squash powdery mildew",
+          "n": 136,
+          "mae": 0.121593,
+          "mae_norm": 0.223459,
+          "mean_gt": 0.544139,
+          "mean_pred": 0.502112,
+          "bias": -0.042027
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.8376535609522792,
+      "lo": 0.8127628513878568,
+      "hi": 0.8594409046061696,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.34934975166630294,
+      "lo": 0.3335942082086043,
+      "hi": 0.36374524975969763,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.12166554854897892,
+      "lo": 0.10322429292342243,
+      "hi": 0.14096453750834745,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 0,
+      "n_eval": 136,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 19399425
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "squash_powdery_mildew_114.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.536903,
+      "pred_sev": 0.720573
+    },
+    {
+      "name": "squash_powdery_mildew_129.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.468689,
+      "pred_sev": 0.414413
+    },
+    {
+      "name": "squash_powdery_mildew_17.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.611538,
+      "pred_sev": 0.582863
+    },
+    {
+      "name": "squash_powdery_mildew_20.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.778805,
+      "pred_sev": 0.775639
+    },
+    {
+      "name": "squash_powdery_mildew_23.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.676533,
+      "pred_sev": 0.745548
+    },
+    {
+      "name": "squash_powdery_mildew_28.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.140938,
+      "pred_sev": 0.065575
+    },
+    {
+      "name": "squash_powdery_mildew_32.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.356136,
+      "pred_sev": 0.166939
+    },
+    {
+      "name": "squash_powdery_mildew_35.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.49839,
+      "pred_sev": 0.892696
+    },
+    {
+      "name": "squash_powdery_mildew_37.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.580338,
+      "pred_sev": 0.204067
+    },
+    {
+      "name": "squash_powdery_mildew_41.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.40086,
+      "pred_sev": 0.024715
+    },
+    {
+      "name": "squash_powdery_mildew_47.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.608349,
+      "pred_sev": 0.873806
+    },
+    {
+      "name": "squash_powdery_mildew_48.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.531967,
+      "pred_sev": 0.69804
+    },
+    {
+      "name": "squash_powdery_mildew_50.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.454334,
+      "pred_sev": 0.358086
+    },
+    {
+      "name": "squash_powdery_mildew_6.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.459873,
+      "pred_sev": 0.64793
+    },
+    {
+      "name": "squash_powdery_mildew_71.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.636616,
+      "pred_sev": 0.190659
+    },
+    {
+      "name": "squash_powdery_mildew_google_0000.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.40736,
+      "pred_sev": 0.391544
+    },
+    {
+      "name": "squash_powdery_mildew_google_0001.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.624306,
+      "pred_sev": 0.502201
+    },
+    {
+      "name": "squash_powdery_mildew_google_0006.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.516048,
+      "pred_sev": 0.627209
+    },
+    {
+      "name": "squash_powdery_mildew_google_0011.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.423492,
+      "pred_sev": 0.472115
+    },
+    {
+      "name": "squash_powdery_mildew_google_0033.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.666981,
+      "pred_sev": 0.550243
+    },
+    {
+      "name": "squash_powdery_mildew_google_0035.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.843193,
+      "pred_sev": 0.839256
+    },
+    {
+      "name": "squash_powdery_mildew_google_0045.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.581425,
+      "pred_sev": 0.591454
+    },
+    {
+      "name": "squash_powdery_mildew_google_0047.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.197189,
+      "pred_sev": 0.245781
+    },
+    {
+      "name": "squash_powdery_mildew_google_0070.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.8764,
+      "pred_sev": 0.85709
+    },
+    {
+      "name": "squash_powdery_mildew_google_0079.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.658455,
+      "pred_sev": 0.57053
+    },
+    {
+      "name": "squash_powdery_mildew_google_0102.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.340252,
+      "pred_sev": 0.357124
+    },
+    {
+      "name": "squash_powdery_mildew_google_0105.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.508087,
+      "pred_sev": 0.61496
+    },
+    {
+      "name": "squash_powdery_mildew_google_0109.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.510448,
+      "pred_sev": 0.430481
+    },
+    {
+      "name": "squash_powdery_mildew_google_0119.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.457203,
+      "pred_sev": 0.772659
+    },
+    {
+      "name": "squash_powdery_mildew_google_0124.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.761627,
+      "pred_sev": 0.754402
+    },
+    {
+      "name": "squash_powdery_mildew_google_0150.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.747879,
+      "pred_sev": 0.511341
+    },
+    {
+      "name": "squash_powdery_mildew_google_0183.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.535149,
+      "pred_sev": 0.404018
+    },
+    {
+      "name": "squash_powdery_mildew_google_0191.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.310482,
+      "pred_sev": 0.158604
+    },
+    {
+      "name": "squash_powdery_mildew_google_0196.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.33577,
+      "pred_sev": 0.591595
+    },
+    {
+      "name": "squash_powdery_mildew_google_0327.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.466141,
+      "pred_sev": 0.43718
+    },
+    {
+      "name": "squash_powdery_mildew_1.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.360306,
+      "pred_sev": 0.50145
+    },
+    {
+      "name": "squash_powdery_mildew_10.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.526901,
+      "pred_sev": 0.298962
+    },
+    {
+      "name": "squash_powdery_mildew_101.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.659386,
+      "pred_sev": 0.686893
+    },
+    {
+      "name": "squash_powdery_mildew_102.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.497452,
+      "pred_sev": 0.546329
+    },
+    {
+      "name": "squash_powdery_mildew_11.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.646812,
+      "pred_sev": 0.455585
+    },
+    {
+      "name": "squash_powdery_mildew_12.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.700283,
+      "pred_sev": 0.531769
+    },
+    {
+      "name": "squash_powdery_mildew_13.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.622822,
+      "pred_sev": 0.480587
+    },
+    {
+      "name": "squash_powdery_mildew_130.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.20306,
+      "pred_sev": 0.021477
+    },
+    {
+      "name": "squash_powdery_mildew_140.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.474087,
+      "pred_sev": 0.019703
+    },
+    {
+      "name": "squash_powdery_mildew_15.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.726688,
+      "pred_sev": 0.696136
+    },
+    {
+      "name": "squash_powdery_mildew_178.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.452736,
+      "pred_sev": 0.57526
+    },
+    {
+      "name": "squash_powdery_mildew_18.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.434441,
+      "pred_sev": 0.587025
+    },
+    {
+      "name": "squash_powdery_mildew_2.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.558521,
+      "pred_sev": 0.48698
+    },
+    {
+      "name": "squash_powdery_mildew_21.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.87093,
+      "pred_sev": 0.818199
+    },
+    {
+      "name": "squash_powdery_mildew_22.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.716442,
+      "pred_sev": 0.662628
+    },
+    {
+      "name": "squash_powdery_mildew_24.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.453613,
+      "pred_sev": 0.595604
+    },
+    {
+      "name": "squash_powdery_mildew_25.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.508297,
+      "pred_sev": 0.349957
+    },
+    {
+      "name": "squash_powdery_mildew_29.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.457672,
+      "pred_sev": 0.747395
+    },
+    {
+      "name": "squash_powdery_mildew_3.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.123993,
+      "pred_sev": 0.050404
+    },
+    {
+      "name": "squash_powdery_mildew_30.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.456886,
+      "pred_sev": 0.453327
+    },
+    {
+      "name": "squash_powdery_mildew_34.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.46764,
+      "pred_sev": 0.509079
+    },
+    {
+      "name": "squash_powdery_mildew_39.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.637962,
+      "pred_sev": 0.632263
+    },
+    {
+      "name": "squash_powdery_mildew_4.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.398731,
+      "pred_sev": 0.504608
+    },
+    {
+      "name": "squash_powdery_mildew_40.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.757557,
+      "pred_sev": 0.80542
+    },
+    {
+      "name": "squash_powdery_mildew_42.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.437233,
+      "pred_sev": 0.43045
+    },
+    {
+      "name": "squash_powdery_mildew_45.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.3092,
+      "pred_sev": 0.0812
+    },
+    {
+      "name": "squash_powdery_mildew_5.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.375866,
+      "pred_sev": 0.430763
+    },
+    {
+      "name": "squash_powdery_mildew_52.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.69582,
+      "pred_sev": 0.756027
+    },
+    {
+      "name": "squash_powdery_mildew_54.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.811661,
+      "pred_sev": 0.910385
+    },
+    {
+      "name": "squash_powdery_mildew_55.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.74305,
+      "pred_sev": 0.627926
+    },
+    {
+      "name": "squash_powdery_mildew_60.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.410927,
+      "pred_sev": 0.577766
+    },
+    {
+      "name": "squash_powdery_mildew_65.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.847599,
+      "pred_sev": 0.721218
+    },
+    {
+      "name": "squash_powdery_mildew_75.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.735493,
+      "pred_sev": 0.846348
+    },
+    {
+      "name": "squash_powdery_mildew_78.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.447895,
+      "pred_sev": 0.14925
+    },
+    {
+      "name": "squash_powdery_mildew_79.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.41193,
+      "pred_sev": 0.396126
+    },
+    {
+      "name": "squash_powdery_mildew_81.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.936085,
+      "pred_sev": 0.97538
+    },
+    {
+      "name": "squash_powdery_mildew_9.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.427307,
+      "pred_sev": 0.470867
+    },
+    {
+      "name": "squash_powdery_mildew_google_0003.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.439537,
+      "pred_sev": 0.30386
+    },
+    {
+      "name": "squash_powdery_mildew_google_0004.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.340546,
+      "pred_sev": 0.201248
+    },
+    {
+      "name": "squash_powdery_mildew_google_0005.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.660053,
+      "pred_sev": 0.718834
+    },
+    {
+      "name": "squash_powdery_mildew_google_0008.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.658237,
+      "pred_sev": 0.71312
+    },
+    {
+      "name": "squash_powdery_mildew_google_0010.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.611725,
+      "pred_sev": 0.259014
+    },
+    {
+      "name": "squash_powdery_mildew_google_0013.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.712627,
+      "pred_sev": 0.658054
+    },
+    {
+      "name": "squash_powdery_mildew_google_0017.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.702332,
+      "pred_sev": 0.675682
+    },
+    {
+      "name": "squash_powdery_mildew_google_0018.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.576511,
+      "pred_sev": 0.527195
+    },
+    {
+      "name": "squash_powdery_mildew_google_0019.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.404232,
+      "pred_sev": 0.442902
+    },
+    {
+      "name": "squash_powdery_mildew_google_0024.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.575302,
+      "pred_sev": 0.545498
+    },
+    {
+      "name": "squash_powdery_mildew_google_0028.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.687988,
+      "pred_sev": 0.655983
+    },
+    {
+      "name": "squash_powdery_mildew_google_0029.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.324245,
+      "pred_sev": 0.294426
+    },
+    {
+      "name": "squash_powdery_mildew_google_0032.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.635277,
+      "pred_sev": 0.596439
+    },
+    {
+      "name": "squash_powdery_mildew_google_0036.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.54335,
+      "pred_sev": 0.63155
+    },
+    {
+      "name": "squash_powdery_mildew_google_0039.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.211914,
+      "pred_sev": 0.179535
+    },
+    {
+      "name": "squash_powdery_mildew_google_0042.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.875607,
+      "pred_sev": 0.793926
+    },
+    {
+      "name": "squash_powdery_mildew_google_0044.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.660011,
+      "pred_sev": 0.675236
+    },
+    {
+      "name": "squash_powdery_mildew_google_0050.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.382896,
+      "pred_sev": 0.365978
+    },
+    {
+      "name": "squash_powdery_mildew_google_0059.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.275547,
+      "pred_sev": 0.491982
+    },
+    {
+      "name": "squash_powdery_mildew_google_0063.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.405167,
+      "pred_sev": 0.224632
+    },
+    {
+      "name": "squash_powdery_mildew_google_0066.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.799423,
+      "pred_sev": 0.834419
+    },
+    {
+      "name": "squash_powdery_mildew_google_0069.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.600735,
+      "pred_sev": 0.558811
+    },
+    {
+      "name": "squash_powdery_mildew_google_0073.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.474159,
+      "pred_sev": 0.504974
+    },
+    {
+      "name": "squash_powdery_mildew_google_0075.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.445736,
+      "pred_sev": 0.470985
+    },
+    {
+      "name": "squash_powdery_mildew_google_0076.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.726013,
+      "pred_sev": 0.328152
+    },
+    {
+      "name": "squash_powdery_mildew_google_0093.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.425117,
+      "pred_sev": 0.390808
+    },
+    {
+      "name": "squash_powdery_mildew_google_0101.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.415684,
+      "pred_sev": 0.194725
+    },
+    {
+      "name": "squash_powdery_mildew_google_0104.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.821129,
+      "pred_sev": 0.784115
+    },
+    {
+      "name": "squash_powdery_mildew_google_0110.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.559746,
+      "pred_sev": 0.564274
+    },
+    {
+      "name": "squash_powdery_mildew_google_0122.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.91663,
+      "pred_sev": 0.814629
+    },
+    {
+      "name": "squash_powdery_mildew_google_0125.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.340523,
+      "pred_sev": 0.308029
+    },
+    {
+      "name": "squash_powdery_mildew_google_0132.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.615566,
+      "pred_sev": 0.507339
+    },
+    {
+      "name": "squash_powdery_mildew_google_0134.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.579224,
+      "pred_sev": 0.204269
+    },
+    {
+      "name": "squash_powdery_mildew_google_0142.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.424747,
+      "pred_sev": 0.363663
+    },
+    {
+      "name": "squash_powdery_mildew_google_0143.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.326881,
+      "pred_sev": 0.653656
+    },
+    {
+      "name": "squash_powdery_mildew_google_0144.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.335949,
+      "pred_sev": 0.188675
+    },
+    {
+      "name": "squash_powdery_mildew_google_0147.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.472473,
+      "pred_sev": 0.303799
+    },
+    {
+      "name": "squash_powdery_mildew_google_0159.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.488312,
+      "pred_sev": 0.071278
+    },
+    {
+      "name": "squash_powdery_mildew_google_0173.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.794212,
+      "pred_sev": 0.771004
+    },
+    {
+      "name": "squash_powdery_mildew_google_0174.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.748501,
+      "pred_sev": 0.626774
+    },
+    {
+      "name": "squash_powdery_mildew_google_0210.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.781582,
+      "pred_sev": 0.781895
+    },
+    {
+      "name": "squash_powdery_mildew_google_0227.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.852947,
+      "pred_sev": 0.571304
+    },
+    {
+      "name": "squash_powdery_mildew_google_0233.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.584641,
+      "pred_sev": 0.356819
+    },
+    {
+      "name": "squash_powdery_mildew_google_0236.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.724606,
+      "pred_sev": 0.681904
+    },
+    {
+      "name": "squash_powdery_mildew_google_0244.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.399532,
+      "pred_sev": 0.16486
+    },
+    {
+      "name": "squash_powdery_mildew_google_0275.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.692181,
+      "pred_sev": 0.75462
+    },
+    {
+      "name": "squash_powdery_mildew_google_0285.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.42691,
+      "pred_sev": 0.17255
+    },
+    {
+      "name": "squash_powdery_mildew_google_0299.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.586193,
+      "pred_sev": 0.513824
+    },
+    {
+      "name": "squash_powdery_mildew_google_0354.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.878834,
+      "pred_sev": 0.807583
+    },
+    {
+      "name": "squash_powdery_mildew_google_0365.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.428993,
+      "pred_sev": 0.415264
+    },
+    {
+      "name": "squash_powdery_mildew_google_0375.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.118336,
+      "pred_sev": 0.284355
+    },
+    {
+      "name": "squash_powdery_mildew_google_0410.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.803394,
+      "pred_sev": 0.782677
+    },
+    {
+      "name": "squash_powdery_mildew_16.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.456242,
+      "pred_sev": 0.320217
+    },
+    {
+      "name": "squash_powdery_mildew_33.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.489758,
+      "pred_sev": 0.437527
+    },
+    {
+      "name": "squash_powdery_mildew_61.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.50132,
+      "pred_sev": 0.625835
+    },
+    {
+      "name": "squash_powdery_mildew_8.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.562046,
+      "pred_sev": 0.687836
+    },
+    {
+      "name": "squash_powdery_mildew_google_0002.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.462967,
+      "pred_sev": 0.625877
+    },
+    {
+      "name": "squash_powdery_mildew_google_0014.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.190338,
+      "pred_sev": 0.172119
+    },
+    {
+      "name": "squash_powdery_mildew_google_0083.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.752613,
+      "pred_sev": 0.617085
+    },
+    {
+      "name": "squash_powdery_mildew_google_0099.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.683075,
+      "pred_sev": 0.383446
+    },
+    {
+      "name": "squash_powdery_mildew_google_0112.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.436234,
+      "pred_sev": 0.422016
+    },
+    {
+      "name": "squash_powdery_mildew_google_0155.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.882683,
+      "pred_sev": 0.563145
+    },
+    {
+      "name": "squash_powdery_mildew_google_0193.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.219543,
+      "pred_sev": 0.124794
+    },
+    {
+      "name": "squash_powdery_mildew_google_0363.jpg",
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "gt_sev": 0.282661,
+      "pred_sev": 0.188152
+    }
+  ]
+}

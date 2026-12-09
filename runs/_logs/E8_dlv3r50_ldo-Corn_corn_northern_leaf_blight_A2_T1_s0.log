@@ -1,0 +1,466 @@
+14:01:42 | INFO    | plantseg_xfer.train | run E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0 | device=cuda amp=True | train=4018 val=623 | classes=59
+14:01:42 | INFO    | plantseg_xfer.train | resume requested for E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0 but no ckpt_last.pt yet; starting fresh
+14:02:00 | INFO    | plantseg_xfer.train | iter 1/20000 | loss 4.5400 | lr 8.00e-08 | 17.7s
+14:02:04 | INFO    | plantseg_xfer.train | iter 50/20000 | loss 4.5564 | lr 2.04e-06 | 22.4s
+14:02:09 | INFO    | plantseg_xfer.train | iter 100/20000 | loss 4.4598 | lr 4.04e-06 | 27.3s
+14:02:14 | INFO    | plantseg_xfer.train | iter 150/20000 | loss 4.4673 | lr 6.04e-06 | 32.3s
+14:02:19 | INFO    | plantseg_xfer.train | iter 200/20000 | loss 4.5889 | lr 8.04e-06 | 37.3s
+14:02:24 | INFO    | plantseg_xfer.train | iter 250/20000 | loss 4.4583 | lr 1.00e-05 | 42.3s
+14:02:29 | INFO    | plantseg_xfer.train | iter 300/20000 | loss 4.4426 | lr 1.20e-05 | 47.1s
+14:02:34 | INFO    | plantseg_xfer.train | iter 350/20000 | loss 4.4401 | lr 1.40e-05 | 52.1s
+14:02:38 | INFO    | plantseg_xfer.train | iter 400/20000 | loss 4.1673 | lr 1.60e-05 | 56.5s
+14:02:42 | INFO    | plantseg_xfer.train | iter 450/20000 | loss 4.1394 | lr 1.80e-05 | 60.5s
+14:02:46 | INFO    | plantseg_xfer.train | iter 500/20000 | loss 4.0085 | lr 2.00e-05 | 64.5s
+14:03:06 | INFO    | plantseg_xfer.train | iter 550/20000 | loss 4.1840 | lr 2.20e-05 | 84.2s
+14:03:11 | INFO    | plantseg_xfer.train | iter 600/20000 | loss 4.2663 | lr 2.40e-05 | 89.1s
+14:03:16 | INFO    | plantseg_xfer.train | iter 650/20000 | loss 3.4299 | lr 2.60e-05 | 94.1s
+14:03:21 | INFO    | plantseg_xfer.train | iter 700/20000 | loss 3.9268 | lr 2.80e-05 | 99.0s
+14:03:26 | INFO    | plantseg_xfer.train | iter 750/20000 | loss 3.4931 | lr 3.00e-05 | 104.1s
+14:03:31 | INFO    | plantseg_xfer.train | iter 800/20000 | loss 3.8223 | lr 3.20e-05 | 109.1s
+14:03:36 | INFO    | plantseg_xfer.train | iter 850/20000 | loss 3.6592 | lr 3.40e-05 | 114.1s
+14:03:40 | INFO    | plantseg_xfer.train | iter 900/20000 | loss 3.0022 | lr 3.60e-05 | 118.6s
+14:03:44 | INFO    | plantseg_xfer.train | iter 950/20000 | loss 3.3388 | lr 3.80e-05 | 122.6s
+14:03:48 | INFO    | plantseg_xfer.train | iter 1000/20000 | loss 3.5924 | lr 4.00e-05 | 126.5s
+14:04:02 | INFO    | plantseg_xfer.train | eval @1000 | foreground_dice 0.5678 | fg_dice 0.5678 | mIoU 0.0817 | MAE 0.2328
+14:04:22 | INFO    | plantseg_xfer.train | iter 1050/20000 | loss 3.3209 | lr 4.20e-05 | 160.4s
+14:04:27 | INFO    | plantseg_xfer.train | iter 1100/20000 | loss 3.3253 | lr 4.40e-05 | 165.4s
+14:04:32 | INFO    | plantseg_xfer.train | iter 1150/20000 | loss 2.4385 | lr 4.60e-05 | 170.4s
+14:04:37 | INFO    | plantseg_xfer.train | iter 1200/20000 | loss 3.3663 | lr 4.80e-05 | 175.5s
+14:04:42 | INFO    | plantseg_xfer.train | iter 1250/20000 | loss 2.9177 | lr 5.00e-05 | 180.5s
+14:04:47 | INFO    | plantseg_xfer.train | iter 1300/20000 | loss 2.8105 | lr 5.20e-05 | 185.3s
+14:04:52 | INFO    | plantseg_xfer.train | iter 1350/20000 | loss 2.4276 | lr 5.40e-05 | 190.2s
+14:04:57 | INFO    | plantseg_xfer.train | iter 1400/20000 | loss 2.6193 | lr 5.60e-05 | 194.7s
+14:05:01 | INFO    | plantseg_xfer.train | iter 1450/20000 | loss 3.0921 | lr 5.80e-05 | 198.7s
+14:05:05 | INFO    | plantseg_xfer.train | iter 1500/20000 | loss 3.4369 | lr 6.00e-05 | 202.7s
+14:05:24 | INFO    | plantseg_xfer.train | iter 1550/20000 | loss 2.5594 | lr 5.99e-05 | 221.9s
+14:05:29 | INFO    | plantseg_xfer.train | iter 1600/20000 | loss 2.0990 | lr 5.97e-05 | 226.8s
+14:05:33 | INFO    | plantseg_xfer.train | iter 1650/20000 | loss 2.1617 | lr 5.96e-05 | 231.6s
+14:05:38 | INFO    | plantseg_xfer.train | iter 1700/20000 | loss 2.1462 | lr 5.94e-05 | 236.4s
+14:05:43 | INFO    | plantseg_xfer.train | iter 1750/20000 | loss 2.4333 | lr 5.93e-05 | 241.3s
+14:05:48 | INFO    | plantseg_xfer.train | iter 1800/20000 | loss 2.5563 | lr 5.91e-05 | 246.2s
+14:05:53 | INFO    | plantseg_xfer.train | iter 1850/20000 | loss 1.9273 | lr 5.90e-05 | 251.0s
+14:05:57 | INFO    | plantseg_xfer.train | iter 1900/20000 | loss 3.0132 | lr 5.88e-05 | 255.6s
+14:06:01 | INFO    | plantseg_xfer.train | iter 1950/20000 | loss 2.8923 | lr 5.87e-05 | 259.6s
+14:06:05 | INFO    | plantseg_xfer.train | iter 2000/20000 | loss 1.5253 | lr 5.85e-05 | 263.5s
+14:06:19 | INFO    | plantseg_xfer.train | eval @2000 | foreground_dice 0.5913 | fg_dice 0.5913 | mIoU 0.1755 | MAE 0.2190
+14:06:40 | INFO    | plantseg_xfer.train | iter 2050/20000 | loss 1.9821 | lr 5.84e-05 | 297.7s
+14:06:45 | INFO    | plantseg_xfer.train | iter 2100/20000 | loss 2.3051 | lr 5.82e-05 | 302.7s
+14:06:49 | INFO    | plantseg_xfer.train | iter 2150/20000 | loss 2.2178 | lr 5.81e-05 | 307.6s
+14:06:55 | INFO    | plantseg_xfer.train | iter 2200/20000 | loss 1.8512 | lr 5.80e-05 | 312.6s
+14:06:59 | INFO    | plantseg_xfer.train | iter 2250/20000 | loss 2.5531 | lr 5.78e-05 | 317.6s
+14:07:04 | INFO    | plantseg_xfer.train | iter 2300/20000 | loss 1.5432 | lr 5.77e-05 | 322.5s
+14:07:09 | INFO    | plantseg_xfer.train | iter 2350/20000 | loss 1.7555 | lr 5.75e-05 | 327.4s
+14:07:14 | INFO    | plantseg_xfer.train | iter 2400/20000 | loss 1.8079 | lr 5.74e-05 | 332.0s
+14:07:18 | INFO    | plantseg_xfer.train | iter 2450/20000 | loss 1.7995 | lr 5.72e-05 | 336.0s
+14:07:22 | INFO    | plantseg_xfer.train | iter 2500/20000 | loss 2.6727 | lr 5.71e-05 | 340.0s
+14:07:42 | INFO    | plantseg_xfer.train | iter 2550/20000 | loss 1.4124 | lr 5.69e-05 | 359.8s
+14:07:47 | INFO    | plantseg_xfer.train | iter 2600/20000 | loss 2.1646 | lr 5.68e-05 | 364.9s
+14:07:52 | INFO    | plantseg_xfer.train | iter 2650/20000 | loss 1.4111 | lr 5.66e-05 | 369.9s
+14:07:57 | INFO    | plantseg_xfer.train | iter 2700/20000 | loss 2.3537 | lr 5.65e-05 | 374.9s
+14:08:02 | INFO    | plantseg_xfer.train | iter 2750/20000 | loss 1.5144 | lr 5.63e-05 | 379.7s
+14:08:07 | INFO    | plantseg_xfer.train | iter 2800/20000 | loss 2.3442 | lr 5.62e-05 | 384.8s
+14:08:12 | INFO    | plantseg_xfer.train | iter 2850/20000 | loss 1.6316 | lr 5.60e-05 | 389.8s
+14:08:16 | INFO    | plantseg_xfer.train | iter 2900/20000 | loss 2.6585 | lr 5.59e-05 | 394.5s
+14:08:20 | INFO    | plantseg_xfer.train | iter 2950/20000 | loss 2.7378 | lr 5.58e-05 | 398.5s
+14:08:24 | INFO    | plantseg_xfer.train | iter 3000/20000 | loss 1.9626 | lr 5.56e-05 | 402.5s
+14:08:38 | INFO    | plantseg_xfer.train | eval @3000 | foreground_dice 0.6277 | fg_dice 0.6277 | mIoU 0.2223 | MAE 0.1941
+14:08:59 | INFO    | plantseg_xfer.train | iter 3050/20000 | loss 1.1781 | lr 5.55e-05 | 437.1s
+14:09:04 | INFO    | plantseg_xfer.train | iter 3100/20000 | loss 1.4158 | lr 5.53e-05 | 442.1s
+14:09:09 | INFO    | plantseg_xfer.train | iter 3150/20000 | loss 1.2260 | lr 5.52e-05 | 447.1s
+14:09:14 | INFO    | plantseg_xfer.train | iter 3200/20000 | loss 2.5591 | lr 5.50e-05 | 451.7s
+14:09:18 | INFO    | plantseg_xfer.train | iter 3250/20000 | loss 1.5030 | lr 5.49e-05 | 456.5s
+14:09:23 | INFO    | plantseg_xfer.train | iter 3300/20000 | loss 1.0360 | lr 5.47e-05 | 461.5s
+14:09:28 | INFO    | plantseg_xfer.train | iter 3350/20000 | loss 2.0263 | lr 5.46e-05 | 466.4s
+14:09:33 | INFO    | plantseg_xfer.train | iter 3400/20000 | loss 1.9424 | lr 5.44e-05 | 471.1s
+14:09:37 | INFO    | plantseg_xfer.train | iter 3450/20000 | loss 1.0725 | lr 5.43e-05 | 475.1s
+14:09:41 | INFO    | plantseg_xfer.train | iter 3500/20000 | loss 1.0752 | lr 5.41e-05 | 479.0s
+14:10:00 | INFO    | plantseg_xfer.train | iter 3550/20000 | loss 1.5840 | lr 5.40e-05 | 498.6s
+14:10:05 | INFO    | plantseg_xfer.train | iter 3600/20000 | loss 1.7717 | lr 5.38e-05 | 503.5s
+14:10:10 | INFO    | plantseg_xfer.train | iter 3650/20000 | loss 0.7878 | lr 5.37e-05 | 508.3s
+14:10:15 | INFO    | plantseg_xfer.train | iter 3700/20000 | loss 1.5519 | lr 5.35e-05 | 513.3s
+14:10:20 | INFO    | plantseg_xfer.train | iter 3750/20000 | loss 0.8943 | lr 5.34e-05 | 518.3s
+14:10:25 | INFO    | plantseg_xfer.train | iter 3800/20000 | loss 1.8729 | lr 5.32e-05 | 523.1s
+14:10:30 | INFO    | plantseg_xfer.train | iter 3850/20000 | loss 1.3687 | lr 5.31e-05 | 528.1s
+14:10:35 | INFO    | plantseg_xfer.train | iter 3900/20000 | loss 1.2541 | lr 5.29e-05 | 532.8s
+14:10:39 | INFO    | plantseg_xfer.train | iter 3950/20000 | loss 1.6672 | lr 5.28e-05 | 536.8s
+14:10:43 | INFO    | plantseg_xfer.train | iter 4000/20000 | loss 1.0779 | lr 5.27e-05 | 540.7s
+14:10:56 | INFO    | plantseg_xfer.train | eval @4000 | foreground_dice 0.6604 | fg_dice 0.6604 | mIoU 0.2770 | MAE 0.1648
+14:11:18 | INFO    | plantseg_xfer.train | iter 4050/20000 | loss 0.8913 | lr 5.25e-05 | 575.8s
+14:11:23 | INFO    | plantseg_xfer.train | iter 4100/20000 | loss 1.2102 | lr 5.24e-05 | 580.9s
+14:11:28 | INFO    | plantseg_xfer.train | iter 4150/20000 | loss 1.4406 | lr 5.22e-05 | 586.0s
+14:11:33 | INFO    | plantseg_xfer.train | iter 4200/20000 | loss 1.4884 | lr 5.21e-05 | 590.9s
+14:11:38 | INFO    | plantseg_xfer.train | iter 4250/20000 | loss 0.6776 | lr 5.19e-05 | 596.0s
+14:11:43 | INFO    | plantseg_xfer.train | iter 4300/20000 | loss 0.9835 | lr 5.18e-05 | 601.0s
+14:11:48 | INFO    | plantseg_xfer.train | iter 4350/20000 | loss 1.0483 | lr 5.16e-05 | 606.0s
+14:11:53 | INFO    | plantseg_xfer.train | iter 4400/20000 | loss 0.5702 | lr 5.15e-05 | 610.9s
+14:11:57 | INFO    | plantseg_xfer.train | iter 4450/20000 | loss 1.5151 | lr 5.13e-05 | 614.9s
+14:12:01 | INFO    | plantseg_xfer.train | iter 4500/20000 | loss 1.4432 | lr 5.12e-05 | 618.9s
+14:12:20 | INFO    | plantseg_xfer.train | iter 4550/20000 | loss 0.7590 | lr 5.10e-05 | 638.5s
+14:12:25 | INFO    | plantseg_xfer.train | iter 4600/20000 | loss 0.5795 | lr 5.09e-05 | 643.5s
+14:12:30 | INFO    | plantseg_xfer.train | iter 4650/20000 | loss 0.8894 | lr 5.07e-05 | 648.5s
+14:12:35 | INFO    | plantseg_xfer.train | iter 4700/20000 | loss 0.6563 | lr 5.06e-05 | 653.5s
+14:12:40 | INFO    | plantseg_xfer.train | iter 4750/20000 | loss 0.8310 | lr 5.04e-05 | 658.5s
+14:12:45 | INFO    | plantseg_xfer.train | iter 4800/20000 | loss 0.5875 | lr 5.03e-05 | 663.3s
+14:12:50 | INFO    | plantseg_xfer.train | iter 4850/20000 | loss 1.0068 | lr 5.01e-05 | 668.2s
+14:12:55 | INFO    | plantseg_xfer.train | iter 4900/20000 | loss 1.0588 | lr 5.00e-05 | 673.1s
+14:12:59 | INFO    | plantseg_xfer.train | iter 4950/20000 | loss 0.9811 | lr 4.98e-05 | 677.0s
+14:13:03 | INFO    | plantseg_xfer.train | iter 5000/20000 | loss 0.9997 | lr 4.97e-05 | 681.0s
+14:13:17 | INFO    | plantseg_xfer.train | eval @5000 | foreground_dice 0.6880 | fg_dice 0.6880 | mIoU 0.3186 | MAE 0.1458
+14:13:38 | INFO    | plantseg_xfer.train | iter 5050/20000 | loss 1.2778 | lr 4.95e-05 | 716.0s
+14:13:43 | INFO    | plantseg_xfer.train | iter 5100/20000 | loss 0.6128 | lr 4.94e-05 | 721.1s
+14:13:48 | INFO    | plantseg_xfer.train | iter 5150/20000 | loss 0.4605 | lr 4.92e-05 | 726.1s
+14:13:53 | INFO    | plantseg_xfer.train | iter 5200/20000 | loss 0.6017 | lr 4.91e-05 | 731.1s
+14:13:58 | INFO    | plantseg_xfer.train | iter 5250/20000 | loss 0.7195 | lr 4.89e-05 | 735.9s
+14:14:03 | INFO    | plantseg_xfer.train | iter 5300/20000 | loss 0.4531 | lr 4.88e-05 | 740.8s
+14:14:08 | INFO    | plantseg_xfer.train | iter 5350/20000 | loss 0.4889 | lr 4.86e-05 | 745.7s
+14:14:12 | INFO    | plantseg_xfer.train | iter 5400/20000 | loss 1.3054 | lr 4.85e-05 | 750.6s
+14:14:16 | INFO    | plantseg_xfer.train | iter 5450/20000 | loss 0.7706 | lr 4.83e-05 | 754.6s
+14:14:20 | INFO    | plantseg_xfer.train | iter 5500/20000 | loss 1.4909 | lr 4.82e-05 | 758.5s
+14:14:40 | INFO    | plantseg_xfer.train | iter 5550/20000 | loss 0.5434 | lr 4.80e-05 | 778.2s
+14:14:45 | INFO    | plantseg_xfer.train | iter 5600/20000 | loss 0.5778 | lr 4.79e-05 | 783.2s
+14:14:50 | INFO    | plantseg_xfer.train | iter 5650/20000 | loss 0.6950 | lr 4.77e-05 | 788.1s
+14:14:55 | INFO    | plantseg_xfer.train | iter 5700/20000 | loss 0.9535 | lr 4.76e-05 | 792.9s
+14:15:00 | INFO    | plantseg_xfer.train | iter 5750/20000 | loss 0.6765 | lr 4.74e-05 | 798.0s
+14:15:05 | INFO    | plantseg_xfer.train | iter 5800/20000 | loss 0.5860 | lr 4.73e-05 | 802.8s
+14:15:10 | INFO    | plantseg_xfer.train | iter 5850/20000 | loss 0.6671 | lr 4.71e-05 | 807.7s
+14:15:14 | INFO    | plantseg_xfer.train | iter 5900/20000 | loss 1.1575 | lr 4.70e-05 | 812.5s
+14:15:18 | INFO    | plantseg_xfer.train | iter 5950/20000 | loss 0.8304 | lr 4.68e-05 | 816.5s
+14:15:22 | INFO    | plantseg_xfer.train | iter 6000/20000 | loss 0.5485 | lr 4.67e-05 | 820.5s
+14:15:36 | INFO    | plantseg_xfer.train | eval @6000 | foreground_dice 0.6856 | fg_dice 0.6856 | mIoU 0.3302 | MAE 0.1482
+14:15:57 | INFO    | plantseg_xfer.train | iter 6050/20000 | loss 0.5481 | lr 4.65e-05 | 855.2s
+14:16:02 | INFO    | plantseg_xfer.train | iter 6100/20000 | loss 0.7320 | lr 4.64e-05 | 860.2s
+14:16:07 | INFO    | plantseg_xfer.train | iter 6150/20000 | loss 0.7522 | lr 4.62e-05 | 865.2s
+14:16:12 | INFO    | plantseg_xfer.train | iter 6200/20000 | loss 0.3954 | lr 4.61e-05 | 870.0s
+14:16:17 | INFO    | plantseg_xfer.train | iter 6250/20000 | loss 0.4007 | lr 4.59e-05 | 875.1s
+14:16:22 | INFO    | plantseg_xfer.train | iter 6300/20000 | loss 0.4343 | lr 4.58e-05 | 880.0s
+14:16:27 | INFO    | plantseg_xfer.train | iter 6350/20000 | loss 0.4763 | lr 4.56e-05 | 884.9s
+14:16:32 | INFO    | plantseg_xfer.train | iter 6400/20000 | loss 0.7827 | lr 4.55e-05 | 889.7s
+14:16:36 | INFO    | plantseg_xfer.train | iter 6450/20000 | loss 0.4605 | lr 4.53e-05 | 893.7s
+14:16:40 | INFO    | plantseg_xfer.train | iter 6500/20000 | loss 0.8391 | lr 4.52e-05 | 897.7s
+14:16:59 | INFO    | plantseg_xfer.train | iter 6550/20000 | loss 0.4120 | lr 4.50e-05 | 917.3s
+14:17:04 | INFO    | plantseg_xfer.train | iter 6600/20000 | loss 0.6496 | lr 4.49e-05 | 922.3s
+14:17:09 | INFO    | plantseg_xfer.train | iter 6650/20000 | loss 0.3672 | lr 4.47e-05 | 927.4s
+14:17:14 | INFO    | plantseg_xfer.train | iter 6700/20000 | loss 0.7944 | lr 4.46e-05 | 932.2s
+14:17:19 | INFO    | plantseg_xfer.train | iter 6750/20000 | loss 0.6560 | lr 4.44e-05 | 937.0s
+14:17:24 | INFO    | plantseg_xfer.train | iter 6800/20000 | loss 0.7799 | lr 4.43e-05 | 941.9s
+14:17:29 | INFO    | plantseg_xfer.train | iter 6850/20000 | loss 0.8966 | lr 4.41e-05 | 946.9s
+14:17:34 | INFO    | plantseg_xfer.train | iter 6900/20000 | loss 0.3124 | lr 4.40e-05 | 951.8s
+14:17:38 | INFO    | plantseg_xfer.train | iter 6950/20000 | loss 0.5118 | lr 4.38e-05 | 955.8s
+14:17:42 | INFO    | plantseg_xfer.train | iter 7000/20000 | loss 0.3734 | lr 4.37e-05 | 959.8s
+14:17:56 | INFO    | plantseg_xfer.train | eval @7000 | foreground_dice 0.6900 | fg_dice 0.6900 | mIoU 0.3402 | MAE 0.1457
+14:18:16 | INFO    | plantseg_xfer.train | iter 7050/20000 | loss 0.3491 | lr 4.35e-05 | 993.8s
+14:18:21 | INFO    | plantseg_xfer.train | iter 7100/20000 | loss 0.5956 | lr 4.34e-05 | 998.9s
+14:18:26 | INFO    | plantseg_xfer.train | iter 7150/20000 | loss 0.7615 | lr 4.32e-05 | 1003.8s
+14:18:31 | INFO    | plantseg_xfer.train | iter 7200/20000 | loss 0.6697 | lr 4.31e-05 | 1008.8s
+14:18:36 | INFO    | plantseg_xfer.train | iter 7250/20000 | loss 0.4953 | lr 4.29e-05 | 1013.7s
+14:18:40 | INFO    | plantseg_xfer.train | iter 7300/20000 | loss 0.8774 | lr 4.28e-05 | 1018.6s
+14:18:45 | INFO    | plantseg_xfer.train | iter 7350/20000 | loss 0.4338 | lr 4.26e-05 | 1023.5s
+14:18:50 | INFO    | plantseg_xfer.train | iter 7400/20000 | loss 0.4544 | lr 4.25e-05 | 1028.5s
+14:18:54 | INFO    | plantseg_xfer.train | iter 7450/20000 | loss 0.3279 | lr 4.23e-05 | 1032.6s
+14:18:58 | INFO    | plantseg_xfer.train | iter 7500/20000 | loss 0.5379 | lr 4.22e-05 | 1036.6s
+14:19:18 | INFO    | plantseg_xfer.train | iter 7550/20000 | loss 0.3085 | lr 4.20e-05 | 1055.7s
+14:19:23 | INFO    | plantseg_xfer.train | iter 7600/20000 | loss 0.6729 | lr 4.19e-05 | 1060.6s
+14:19:27 | INFO    | plantseg_xfer.train | iter 7650/20000 | loss 0.8014 | lr 4.17e-05 | 1065.6s
+14:19:32 | INFO    | plantseg_xfer.train | iter 7700/20000 | loss 0.4782 | lr 4.16e-05 | 1070.5s
+14:19:37 | INFO    | plantseg_xfer.train | iter 7750/20000 | loss 0.9971 | lr 4.14e-05 | 1075.5s
+14:19:42 | INFO    | plantseg_xfer.train | iter 7800/20000 | loss 0.3672 | lr 4.12e-05 | 1080.3s
+14:19:47 | INFO    | plantseg_xfer.train | iter 7850/20000 | loss 0.3803 | lr 4.11e-05 | 1085.2s
+14:19:52 | INFO    | plantseg_xfer.train | iter 7900/20000 | loss 0.3114 | lr 4.09e-05 | 1090.2s
+14:19:56 | INFO    | plantseg_xfer.train | iter 7950/20000 | loss 0.2833 | lr 4.08e-05 | 1094.4s
+14:20:01 | INFO    | plantseg_xfer.train | iter 8000/20000 | loss 0.2198 | lr 4.06e-05 | 1098.7s
+14:20:16 | INFO    | plantseg_xfer.train | eval @8000 | foreground_dice 0.7070 | fg_dice 0.7070 | mIoU 0.3597 | MAE 0.1300
+14:20:37 | INFO    | plantseg_xfer.train | iter 8050/20000 | loss 0.4069 | lr 4.05e-05 | 1135.2s
+14:20:42 | INFO    | plantseg_xfer.train | iter 8100/20000 | loss 0.5734 | lr 4.03e-05 | 1140.2s
+14:20:47 | INFO    | plantseg_xfer.train | iter 8150/20000 | loss 0.6611 | lr 4.02e-05 | 1145.1s
+14:20:52 | INFO    | plantseg_xfer.train | iter 8200/20000 | loss 0.2346 | lr 4.00e-05 | 1150.2s
+14:20:57 | INFO    | plantseg_xfer.train | iter 8250/20000 | loss 0.3651 | lr 3.99e-05 | 1155.3s
+14:21:02 | INFO    | plantseg_xfer.train | iter 8300/20000 | loss 0.3989 | lr 3.97e-05 | 1160.0s
+14:21:07 | INFO    | plantseg_xfer.train | iter 8350/20000 | loss 0.4369 | lr 3.96e-05 | 1164.9s
+14:21:12 | INFO    | plantseg_xfer.train | iter 8400/20000 | loss 0.3706 | lr 3.94e-05 | 1169.9s
+14:21:16 | INFO    | plantseg_xfer.train | iter 8450/20000 | loss 0.4220 | lr 3.93e-05 | 1174.0s
+14:21:20 | INFO    | plantseg_xfer.train | iter 8500/20000 | loss 0.4800 | lr 3.91e-05 | 1178.0s
+14:21:39 | INFO    | plantseg_xfer.train | iter 8550/20000 | loss 0.2907 | lr 3.90e-05 | 1197.5s
+14:21:44 | INFO    | plantseg_xfer.train | iter 8600/20000 | loss 0.5520 | lr 3.88e-05 | 1202.4s
+14:21:49 | INFO    | plantseg_xfer.train | iter 8650/20000 | loss 0.3268 | lr 3.87e-05 | 1207.4s
+14:21:54 | INFO    | plantseg_xfer.train | iter 8700/20000 | loss 0.2633 | lr 3.85e-05 | 1212.3s
+14:21:59 | INFO    | plantseg_xfer.train | iter 8750/20000 | loss 0.9381 | lr 3.83e-05 | 1217.1s
+14:22:04 | INFO    | plantseg_xfer.train | iter 8800/20000 | loss 0.4460 | lr 3.82e-05 | 1222.0s
+14:22:09 | INFO    | plantseg_xfer.train | iter 8850/20000 | loss 0.2597 | lr 3.80e-05 | 1226.8s
+14:22:13 | INFO    | plantseg_xfer.train | iter 8900/20000 | loss 0.3404 | lr 3.79e-05 | 1231.6s
+14:22:18 | INFO    | plantseg_xfer.train | iter 8950/20000 | loss 0.3593 | lr 3.77e-05 | 1235.7s
+14:22:22 | INFO    | plantseg_xfer.train | iter 9000/20000 | loss 0.5288 | lr 3.76e-05 | 1239.8s
+14:22:36 | INFO    | plantseg_xfer.train | eval @9000 | foreground_dice 0.7237 | fg_dice 0.7237 | mIoU 0.3800 | MAE 0.1098
+14:22:55 | INFO    | plantseg_xfer.train | iter 9050/20000 | loss 0.1772 | lr 3.74e-05 | 1273.6s
+14:23:00 | INFO    | plantseg_xfer.train | iter 9100/20000 | loss 0.2775 | lr 3.73e-05 | 1278.5s
+14:23:05 | INFO    | plantseg_xfer.train | iter 9150/20000 | loss 0.5214 | lr 3.71e-05 | 1283.5s
+14:23:10 | INFO    | plantseg_xfer.train | iter 9200/20000 | loss 0.3019 | lr 3.70e-05 | 1288.4s
+14:23:15 | INFO    | plantseg_xfer.train | iter 9250/20000 | loss 0.2791 | lr 3.68e-05 | 1293.2s
+14:23:20 | INFO    | plantseg_xfer.train | iter 9300/20000 | loss 0.5098 | lr 3.67e-05 | 1298.1s
+14:23:25 | INFO    | plantseg_xfer.train | iter 9350/20000 | loss 0.3948 | lr 3.65e-05 | 1303.1s
+14:23:30 | INFO    | plantseg_xfer.train | iter 9400/20000 | loss 0.2554 | lr 3.63e-05 | 1308.0s
+14:23:34 | INFO    | plantseg_xfer.train | iter 9450/20000 | loss 0.3629 | lr 3.62e-05 | 1312.2s
+14:23:38 | INFO    | plantseg_xfer.train | iter 9500/20000 | loss 0.5382 | lr 3.60e-05 | 1316.2s
+14:23:57 | INFO    | plantseg_xfer.train | iter 9550/20000 | loss 0.2621 | lr 3.59e-05 | 1335.6s
+14:24:03 | INFO    | plantseg_xfer.train | iter 9600/20000 | loss 0.2682 | lr 3.57e-05 | 1340.8s
+14:24:08 | INFO    | plantseg_xfer.train | iter 9650/20000 | loss 0.4217 | lr 3.56e-05 | 1345.8s
+14:24:13 | INFO    | plantseg_xfer.train | iter 9700/20000 | loss 0.1887 | lr 3.54e-05 | 1350.7s
+14:24:17 | INFO    | plantseg_xfer.train | iter 9750/20000 | loss 0.2569 | lr 3.53e-05 | 1355.6s
+14:24:22 | INFO    | plantseg_xfer.train | iter 9800/20000 | loss 0.3589 | lr 3.51e-05 | 1360.5s
+14:24:27 | INFO    | plantseg_xfer.train | iter 9850/20000 | loss 0.2186 | lr 3.50e-05 | 1365.3s
+14:24:32 | INFO    | plantseg_xfer.train | iter 9900/20000 | loss 0.3115 | lr 3.48e-05 | 1370.0s
+14:24:36 | INFO    | plantseg_xfer.train | iter 9950/20000 | loss 0.6162 | lr 3.46e-05 | 1374.3s
+14:24:40 | INFO    | plantseg_xfer.train | iter 10000/20000 | loss 0.1685 | lr 3.45e-05 | 1378.3s
+14:24:54 | INFO    | plantseg_xfer.train | eval @10000 | foreground_dice 0.7328 | fg_dice 0.7328 | mIoU 0.3825 | MAE 0.1021
+14:25:15 | INFO    | plantseg_xfer.train | iter 10050/20000 | loss 0.4708 | lr 3.43e-05 | 1412.9s
+14:25:20 | INFO    | plantseg_xfer.train | iter 10100/20000 | loss 0.2436 | lr 3.42e-05 | 1417.8s
+14:25:25 | INFO    | plantseg_xfer.train | iter 10150/20000 | loss 0.4315 | lr 3.40e-05 | 1422.7s
+14:25:30 | INFO    | plantseg_xfer.train | iter 10200/20000 | loss 0.3638 | lr 3.39e-05 | 1427.8s
+14:25:35 | INFO    | plantseg_xfer.train | iter 10250/20000 | loss 0.2762 | lr 3.37e-05 | 1432.7s
+14:25:39 | INFO    | plantseg_xfer.train | iter 10300/20000 | loss 0.3157 | lr 3.36e-05 | 1437.6s
+14:25:44 | INFO    | plantseg_xfer.train | iter 10350/20000 | loss 0.3087 | lr 3.34e-05 | 1442.4s
+14:25:49 | INFO    | plantseg_xfer.train | iter 10400/20000 | loss 0.2327 | lr 3.32e-05 | 1447.4s
+14:25:53 | INFO    | plantseg_xfer.train | iter 10450/20000 | loss 0.2756 | lr 3.31e-05 | 1451.6s
+14:25:57 | INFO    | plantseg_xfer.train | iter 10500/20000 | loss 0.1704 | lr 3.29e-05 | 1455.6s
+14:26:16 | INFO    | plantseg_xfer.train | iter 10550/20000 | loss 0.2001 | lr 3.28e-05 | 1474.4s
+14:26:22 | INFO    | plantseg_xfer.train | iter 10600/20000 | loss 0.3069 | lr 3.26e-05 | 1479.7s
+14:26:27 | INFO    | plantseg_xfer.train | iter 10650/20000 | loss 0.3561 | lr 3.25e-05 | 1484.8s
+14:26:32 | INFO    | plantseg_xfer.train | iter 10700/20000 | loss 0.9938 | lr 3.23e-05 | 1489.7s
+14:26:36 | INFO    | plantseg_xfer.train | iter 10750/20000 | loss 0.7068 | lr 3.22e-05 | 1494.6s
+14:26:42 | INFO    | plantseg_xfer.train | iter 10800/20000 | loss 0.2271 | lr 3.20e-05 | 1499.6s
+14:26:46 | INFO    | plantseg_xfer.train | iter 10850/20000 | loss 0.1932 | lr 3.18e-05 | 1504.6s
+14:26:51 | INFO    | plantseg_xfer.train | iter 10900/20000 | loss 0.2519 | lr 3.17e-05 | 1509.4s
+14:26:56 | INFO    | plantseg_xfer.train | iter 10950/20000 | loss 0.1829 | lr 3.15e-05 | 1513.8s
+14:27:00 | INFO    | plantseg_xfer.train | iter 11000/20000 | loss 0.3555 | lr 3.14e-05 | 1517.7s
+14:27:13 | INFO    | plantseg_xfer.train | eval @11000 | foreground_dice 0.7402 | fg_dice 0.7402 | mIoU 0.3811 | MAE 0.0941
+14:27:32 | INFO    | plantseg_xfer.train | iter 11050/20000 | loss 0.2287 | lr 3.12e-05 | 1550.2s
+14:27:38 | INFO    | plantseg_xfer.train | iter 11100/20000 | loss 0.3174 | lr 3.11e-05 | 1555.8s
+14:27:42 | INFO    | plantseg_xfer.train | iter 11150/20000 | loss 0.1583 | lr 3.09e-05 | 1560.6s
+14:27:47 | INFO    | plantseg_xfer.train | iter 11200/20000 | loss 0.4915 | lr 3.07e-05 | 1565.6s
+14:27:52 | INFO    | plantseg_xfer.train | iter 11250/20000 | loss 0.2627 | lr 3.06e-05 | 1570.3s
+14:27:57 | INFO    | plantseg_xfer.train | iter 11300/20000 | loss 0.2531 | lr 3.04e-05 | 1575.3s
+14:28:02 | INFO    | plantseg_xfer.train | iter 11350/20000 | loss 0.2745 | lr 3.03e-05 | 1580.1s
+14:28:07 | INFO    | plantseg_xfer.train | iter 11400/20000 | loss 0.2826 | lr 3.01e-05 | 1585.2s
+14:28:11 | INFO    | plantseg_xfer.train | iter 11450/20000 | loss 0.1689 | lr 3.00e-05 | 1589.5s
+14:28:15 | INFO    | plantseg_xfer.train | iter 11500/20000 | loss 0.2193 | lr 2.98e-05 | 1593.5s
+14:28:33 | INFO    | plantseg_xfer.train | iter 11550/20000 | loss 0.2018 | lr 2.96e-05 | 1610.8s
+14:28:39 | INFO    | plantseg_xfer.train | iter 11600/20000 | loss 0.2028 | lr 2.95e-05 | 1617.4s
+14:28:44 | INFO    | plantseg_xfer.train | iter 11650/20000 | loss 0.1584 | lr 2.93e-05 | 1622.4s
+14:28:49 | INFO    | plantseg_xfer.train | iter 11700/20000 | loss 0.2258 | lr 2.92e-05 | 1627.5s
+14:28:54 | INFO    | plantseg_xfer.train | iter 11750/20000 | loss 0.2813 | lr 2.90e-05 | 1632.5s
+14:28:59 | INFO    | plantseg_xfer.train | iter 11800/20000 | loss 0.2697 | lr 2.88e-05 | 1637.4s
+14:29:04 | INFO    | plantseg_xfer.train | iter 11850/20000 | loss 0.3769 | lr 2.87e-05 | 1642.3s
+14:29:09 | INFO    | plantseg_xfer.train | iter 11900/20000 | loss 0.2253 | lr 2.85e-05 | 1647.2s
+14:29:14 | INFO    | plantseg_xfer.train | iter 11950/20000 | loss 0.3225 | lr 2.84e-05 | 1651.7s
+14:29:18 | INFO    | plantseg_xfer.train | iter 12000/20000 | loss 0.3118 | lr 2.82e-05 | 1655.7s
+14:29:31 | INFO    | plantseg_xfer.train | eval @12000 | foreground_dice 0.7347 | fg_dice 0.7347 | mIoU 0.3919 | MAE 0.1013
+14:29:50 | INFO    | plantseg_xfer.train | iter 12050/20000 | loss 0.2197 | lr 2.81e-05 | 1687.8s
+14:29:56 | INFO    | plantseg_xfer.train | iter 12100/20000 | loss 0.2459 | lr 2.79e-05 | 1694.0s
+14:30:01 | INFO    | plantseg_xfer.train | iter 12150/20000 | loss 0.2473 | lr 2.77e-05 | 1698.9s
+14:30:05 | INFO    | plantseg_xfer.train | iter 12200/20000 | loss 0.1771 | lr 2.76e-05 | 1703.6s
+14:30:10 | INFO    | plantseg_xfer.train | iter 12250/20000 | loss 0.4274 | lr 2.74e-05 | 1708.5s
+14:30:15 | INFO    | plantseg_xfer.train | iter 12300/20000 | loss 0.1882 | lr 2.73e-05 | 1713.4s
+14:30:20 | INFO    | plantseg_xfer.train | iter 12350/20000 | loss 0.1789 | lr 2.71e-05 | 1718.3s
+14:30:25 | INFO    | plantseg_xfer.train | iter 12400/20000 | loss 0.3305 | lr 2.69e-05 | 1723.2s
+14:30:30 | INFO    | plantseg_xfer.train | iter 12450/20000 | loss 0.3595 | lr 2.68e-05 | 1727.8s
+14:30:34 | INFO    | plantseg_xfer.train | iter 12500/20000 | loss 0.1699 | lr 2.66e-05 | 1731.8s
+14:30:38 | INFO    | plantseg_xfer.train | iter 12550/20000 | loss 0.2396 | lr 2.65e-05 | 1735.8s
+14:30:57 | INFO    | plantseg_xfer.train | iter 12600/20000 | loss 0.3285 | lr 2.63e-05 | 1755.2s
+14:31:02 | INFO    | plantseg_xfer.train | iter 12650/20000 | loss 0.3508 | lr 2.61e-05 | 1760.0s
+14:31:07 | INFO    | plantseg_xfer.train | iter 12700/20000 | loss 0.2003 | lr 2.60e-05 | 1765.1s
+14:31:12 | INFO    | plantseg_xfer.train | iter 12750/20000 | loss 0.3174 | lr 2.58e-05 | 1770.0s
+14:31:17 | INFO    | plantseg_xfer.train | iter 12800/20000 | loss 0.2401 | lr 2.57e-05 | 1774.9s
+14:31:21 | INFO    | plantseg_xfer.train | iter 12850/20000 | loss 0.2263 | lr 2.55e-05 | 1779.6s
+14:31:27 | INFO    | plantseg_xfer.train | iter 12900/20000 | loss 0.4215 | lr 2.53e-05 | 1784.7s
+14:31:31 | INFO    | plantseg_xfer.train | iter 12950/20000 | loss 0.1745 | lr 2.52e-05 | 1789.2s
+14:31:35 | INFO    | plantseg_xfer.train | iter 13000/20000 | loss 0.1196 | lr 2.50e-05 | 1793.1s
+14:31:49 | INFO    | plantseg_xfer.train | eval @13000 | foreground_dice 0.7550 | fg_dice 0.7550 | mIoU 0.3999 | MAE 0.0848
+14:31:53 | INFO    | plantseg_xfer.train | iter 13050/20000 | loss 0.3437 | lr 2.49e-05 | 1811.1s
+14:32:13 | INFO    | plantseg_xfer.train | iter 13100/20000 | loss 0.1502 | lr 2.47e-05 | 1830.8s
+14:32:18 | INFO    | plantseg_xfer.train | iter 13150/20000 | loss 0.1559 | lr 2.45e-05 | 1835.8s
+14:32:22 | INFO    | plantseg_xfer.train | iter 13200/20000 | loss 0.1479 | lr 2.44e-05 | 1840.6s
+14:32:27 | INFO    | plantseg_xfer.train | iter 13250/20000 | loss 0.1966 | lr 2.42e-05 | 1845.6s
+14:32:32 | INFO    | plantseg_xfer.train | iter 13300/20000 | loss 0.1664 | lr 2.41e-05 | 1850.6s
+14:32:37 | INFO    | plantseg_xfer.train | iter 13350/20000 | loss 0.3421 | lr 2.39e-05 | 1855.4s
+14:32:42 | INFO    | plantseg_xfer.train | iter 13400/20000 | loss 0.4397 | lr 2.37e-05 | 1860.3s
+14:32:47 | INFO    | plantseg_xfer.train | iter 13450/20000 | loss 0.2320 | lr 2.36e-05 | 1864.8s
+14:32:51 | INFO    | plantseg_xfer.train | iter 13500/20000 | loss 0.2115 | lr 2.34e-05 | 1868.8s
+14:32:55 | INFO    | plantseg_xfer.train | iter 13550/20000 | loss 0.2323 | lr 2.32e-05 | 1872.8s
+14:33:14 | INFO    | plantseg_xfer.train | iter 13600/20000 | loss 0.1999 | lr 2.31e-05 | 1892.4s
+14:33:19 | INFO    | plantseg_xfer.train | iter 13650/20000 | loss 0.3102 | lr 2.29e-05 | 1897.4s
+14:33:24 | INFO    | plantseg_xfer.train | iter 13700/20000 | loss 0.2109 | lr 2.28e-05 | 1902.3s
+14:33:29 | INFO    | plantseg_xfer.train | iter 13750/20000 | loss 0.1358 | lr 2.26e-05 | 1906.8s
+14:33:34 | INFO    | plantseg_xfer.train | iter 13800/20000 | loss 0.2116 | lr 2.24e-05 | 1911.7s
+14:33:39 | INFO    | plantseg_xfer.train | iter 13850/20000 | loss 0.1609 | lr 2.23e-05 | 1916.7s
+14:33:43 | INFO    | plantseg_xfer.train | iter 13900/20000 | loss 0.1951 | lr 2.21e-05 | 1921.6s
+14:33:48 | INFO    | plantseg_xfer.train | iter 13950/20000 | loss 0.1651 | lr 2.19e-05 | 1926.1s
+14:33:52 | INFO    | plantseg_xfer.train | iter 14000/20000 | loss 0.2249 | lr 2.18e-05 | 1930.1s
+14:34:06 | INFO    | plantseg_xfer.train | eval @14000 | foreground_dice 0.7541 | fg_dice 0.7541 | mIoU 0.3947 | MAE 0.0822
+14:34:11 | INFO    | plantseg_xfer.train | iter 14050/20000 | loss 0.2124 | lr 2.16e-05 | 1948.7s
+14:34:30 | INFO    | plantseg_xfer.train | iter 14100/20000 | loss 0.3201 | lr 2.15e-05 | 1968.3s
+14:34:35 | INFO    | plantseg_xfer.train | iter 14150/20000 | loss 0.2775 | lr 2.13e-05 | 1973.2s
+14:34:40 | INFO    | plantseg_xfer.train | iter 14200/20000 | loss 0.2235 | lr 2.11e-05 | 1978.2s
+14:34:45 | INFO    | plantseg_xfer.train | iter 14250/20000 | loss 0.1294 | lr 2.10e-05 | 1983.1s
+14:34:50 | INFO    | plantseg_xfer.train | iter 14300/20000 | loss 0.2527 | lr 2.08e-05 | 1988.0s
+14:34:55 | INFO    | plantseg_xfer.train | iter 14350/20000 | loss 0.0951 | lr 2.06e-05 | 1992.9s
+14:35:00 | INFO    | plantseg_xfer.train | iter 14400/20000 | loss 0.2816 | lr 2.05e-05 | 1997.8s
+14:35:04 | INFO    | plantseg_xfer.train | iter 14450/20000 | loss 0.1590 | lr 2.03e-05 | 2002.4s
+14:35:08 | INFO    | plantseg_xfer.train | iter 14500/20000 | loss 0.2975 | lr 2.01e-05 | 2006.4s
+14:35:12 | INFO    | plantseg_xfer.train | iter 14550/20000 | loss 0.1310 | lr 2.00e-05 | 2010.3s
+14:35:32 | INFO    | plantseg_xfer.train | iter 14600/20000 | loss 0.1605 | lr 1.98e-05 | 2030.0s
+14:35:37 | INFO    | plantseg_xfer.train | iter 14650/20000 | loss 0.2178 | lr 1.96e-05 | 2034.8s
+14:35:42 | INFO    | plantseg_xfer.train | iter 14700/20000 | loss 0.2177 | lr 1.95e-05 | 2039.7s
+14:35:47 | INFO    | plantseg_xfer.train | iter 14750/20000 | loss 0.2531 | lr 1.93e-05 | 2044.7s
+14:35:51 | INFO    | plantseg_xfer.train | iter 14800/20000 | loss 0.1814 | lr 1.91e-05 | 2049.6s
+14:35:56 | INFO    | plantseg_xfer.train | iter 14850/20000 | loss 0.1658 | lr 1.90e-05 | 2054.2s
+14:36:01 | INFO    | plantseg_xfer.train | iter 14900/20000 | loss 0.1604 | lr 1.88e-05 | 2059.2s
+14:36:06 | INFO    | plantseg_xfer.train | iter 14950/20000 | loss 0.5223 | lr 1.86e-05 | 2063.9s
+14:36:10 | INFO    | plantseg_xfer.train | iter 15000/20000 | loss 0.1159 | lr 1.85e-05 | 2068.0s
+14:36:23 | INFO    | plantseg_xfer.train | eval @15000 | foreground_dice 0.7549 | fg_dice 0.7549 | mIoU 0.3953 | MAE 0.0837
+14:36:27 | INFO    | plantseg_xfer.train | iter 15050/20000 | loss 0.2814 | lr 1.83e-05 | 2085.6s
+14:36:48 | INFO    | plantseg_xfer.train | iter 15100/20000 | loss 0.1380 | lr 1.81e-05 | 2105.7s
+14:36:53 | INFO    | plantseg_xfer.train | iter 15150/20000 | loss 0.1509 | lr 1.80e-05 | 2110.9s
+14:36:58 | INFO    | plantseg_xfer.train | iter 15200/20000 | loss 0.1819 | lr 1.78e-05 | 2115.8s
+14:37:02 | INFO    | plantseg_xfer.train | iter 15250/20000 | loss 0.1431 | lr 1.76e-05 | 2120.4s
+14:37:07 | INFO    | plantseg_xfer.train | iter 15300/20000 | loss 0.1540 | lr 1.75e-05 | 2125.2s
+14:37:12 | INFO    | plantseg_xfer.train | iter 15350/20000 | loss 0.1153 | lr 1.73e-05 | 2130.1s
+14:37:17 | INFO    | plantseg_xfer.train | iter 15400/20000 | loss 0.1557 | lr 1.71e-05 | 2135.0s
+14:37:21 | INFO    | plantseg_xfer.train | iter 15450/20000 | loss 0.1732 | lr 1.70e-05 | 2139.6s
+14:37:26 | INFO    | plantseg_xfer.train | iter 15500/20000 | loss 0.1114 | lr 1.68e-05 | 2143.6s
+14:37:29 | INFO    | plantseg_xfer.train | iter 15550/20000 | loss 0.1616 | lr 1.66e-05 | 2147.6s
+14:37:49 | INFO    | plantseg_xfer.train | iter 15600/20000 | loss 0.1561 | lr 1.65e-05 | 2167.1s
+14:37:54 | INFO    | plantseg_xfer.train | iter 15650/20000 | loss 0.1395 | lr 1.63e-05 | 2172.1s
+14:37:59 | INFO    | plantseg_xfer.train | iter 15700/20000 | loss 0.2000 | lr 1.61e-05 | 2177.0s
+14:38:04 | INFO    | plantseg_xfer.train | iter 15750/20000 | loss 0.1467 | lr 1.60e-05 | 2182.0s
+14:38:09 | INFO    | plantseg_xfer.train | iter 15800/20000 | loss 0.1842 | lr 1.58e-05 | 2186.9s
+14:38:14 | INFO    | plantseg_xfer.train | iter 15850/20000 | loss 0.2052 | lr 1.56e-05 | 2191.9s
+14:38:19 | INFO    | plantseg_xfer.train | iter 15900/20000 | loss 0.2762 | lr 1.55e-05 | 2196.9s
+14:38:24 | INFO    | plantseg_xfer.train | iter 15950/20000 | loss 0.1691 | lr 1.53e-05 | 2201.7s
+14:38:28 | INFO    | plantseg_xfer.train | iter 16000/20000 | loss 0.1472 | lr 1.51e-05 | 2205.7s
+14:38:41 | INFO    | plantseg_xfer.train | eval @16000 | foreground_dice 0.7601 | fg_dice 0.7601 | mIoU 0.3942 | MAE 0.0751
+14:38:46 | INFO    | plantseg_xfer.train | iter 16050/20000 | loss 0.2400 | lr 1.49e-05 | 2224.4s
+14:39:06 | INFO    | plantseg_xfer.train | iter 16100/20000 | loss 0.2497 | lr 1.48e-05 | 2244.1s
+14:39:11 | INFO    | plantseg_xfer.train | iter 16150/20000 | loss 0.2199 | lr 1.46e-05 | 2248.9s
+14:39:16 | INFO    | plantseg_xfer.train | iter 16200/20000 | loss 0.1383 | lr 1.44e-05 | 2254.1s
+14:39:21 | INFO    | plantseg_xfer.train | iter 16250/20000 | loss 0.1282 | lr 1.43e-05 | 2259.2s
+14:39:26 | INFO    | plantseg_xfer.train | iter 16300/20000 | loss 0.1946 | lr 1.41e-05 | 2264.2s
+14:39:31 | INFO    | plantseg_xfer.train | iter 16350/20000 | loss 0.1582 | lr 1.39e-05 | 2269.2s
+14:39:36 | INFO    | plantseg_xfer.train | iter 16400/20000 | loss 0.1278 | lr 1.38e-05 | 2274.1s
+14:39:41 | INFO    | plantseg_xfer.train | iter 16450/20000 | loss 0.1142 | lr 1.36e-05 | 2279.0s
+14:39:45 | INFO    | plantseg_xfer.train | iter 16500/20000 | loss 0.1500 | lr 1.34e-05 | 2282.9s
+14:39:49 | INFO    | plantseg_xfer.train | iter 16550/20000 | loss 0.1081 | lr 1.32e-05 | 2286.9s
+14:40:08 | INFO    | plantseg_xfer.train | iter 16600/20000 | loss 0.1527 | lr 1.31e-05 | 2306.3s
+14:40:13 | INFO    | plantseg_xfer.train | iter 16650/20000 | loss 0.1819 | lr 1.29e-05 | 2311.4s
+14:40:18 | INFO    | plantseg_xfer.train | iter 16700/20000 | loss 0.1581 | lr 1.27e-05 | 2316.3s
+14:40:23 | INFO    | plantseg_xfer.train | iter 16750/20000 | loss 0.1261 | lr 1.25e-05 | 2321.2s
+14:40:28 | INFO    | plantseg_xfer.train | iter 16800/20000 | loss 0.1474 | lr 1.24e-05 | 2326.1s
+14:40:33 | INFO    | plantseg_xfer.train | iter 16850/20000 | loss 0.1192 | lr 1.22e-05 | 2331.0s
+14:40:38 | INFO    | plantseg_xfer.train | iter 16900/20000 | loss 0.1901 | lr 1.20e-05 | 2335.9s
+14:40:43 | INFO    | plantseg_xfer.train | iter 16950/20000 | loss 0.1596 | lr 1.18e-05 | 2340.8s
+14:40:47 | INFO    | plantseg_xfer.train | iter 17000/20000 | loss 0.3285 | lr 1.17e-05 | 2344.8s
+14:41:00 | INFO    | plantseg_xfer.train | eval @17000 | foreground_dice 0.7623 | fg_dice 0.7623 | mIoU 0.3998 | MAE 0.0783
+14:41:05 | INFO    | plantseg_xfer.train | iter 17050/20000 | loss 0.1980 | lr 1.15e-05 | 2362.9s
+14:41:24 | INFO    | plantseg_xfer.train | iter 17100/20000 | loss 0.1959 | lr 1.13e-05 | 2382.6s
+14:41:29 | INFO    | plantseg_xfer.train | iter 17150/20000 | loss 0.1531 | lr 1.11e-05 | 2387.5s
+14:41:34 | INFO    | plantseg_xfer.train | iter 17200/20000 | loss 0.1609 | lr 1.10e-05 | 2392.3s
+14:41:39 | INFO    | plantseg_xfer.train | iter 17250/20000 | loss 0.1883 | lr 1.08e-05 | 2397.3s
+14:41:44 | INFO    | plantseg_xfer.train | iter 17300/20000 | loss 0.1532 | lr 1.06e-05 | 2402.3s
+14:41:49 | INFO    | plantseg_xfer.train | iter 17350/20000 | loss 0.1502 | lr 1.04e-05 | 2407.1s
+14:41:54 | INFO    | plantseg_xfer.train | iter 17400/20000 | loss 0.1281 | lr 1.03e-05 | 2412.0s
+14:41:59 | INFO    | plantseg_xfer.train | iter 17450/20000 | loss 0.1560 | lr 1.01e-05 | 2416.7s
+14:42:03 | INFO    | plantseg_xfer.train | iter 17500/20000 | loss 0.1154 | lr 9.90e-06 | 2420.7s
+14:42:07 | INFO    | plantseg_xfer.train | iter 17550/20000 | loss 0.1526 | lr 9.73e-06 | 2424.7s
+14:42:27 | INFO    | plantseg_xfer.train | iter 17600/20000 | loss 0.0791 | lr 9.55e-06 | 2444.7s
+14:42:31 | INFO    | plantseg_xfer.train | iter 17650/20000 | loss 0.1299 | lr 9.37e-06 | 2449.6s
+14:42:36 | INFO    | plantseg_xfer.train | iter 17700/20000 | loss 0.1451 | lr 9.19e-06 | 2454.5s
+14:42:41 | INFO    | plantseg_xfer.train | iter 17750/20000 | loss 0.1726 | lr 9.01e-06 | 2459.3s
+14:42:46 | INFO    | plantseg_xfer.train | iter 17800/20000 | loss 0.1539 | lr 8.83e-06 | 2464.2s
+14:42:51 | INFO    | plantseg_xfer.train | iter 17850/20000 | loss 0.1881 | lr 8.65e-06 | 2469.0s
+14:42:56 | INFO    | plantseg_xfer.train | iter 17900/20000 | loss 0.1280 | lr 8.47e-06 | 2474.0s
+14:43:01 | INFO    | plantseg_xfer.train | iter 17950/20000 | loss 0.1127 | lr 8.28e-06 | 2478.9s
+14:43:05 | INFO    | plantseg_xfer.train | iter 18000/20000 | loss 0.1769 | lr 8.10e-06 | 2482.9s
+14:43:19 | INFO    | plantseg_xfer.train | eval @18000 | foreground_dice 0.7665 | fg_dice 0.7665 | mIoU 0.4105 | MAE 0.0740
+14:43:24 | INFO    | plantseg_xfer.train | iter 18050/20000 | loss 0.2012 | lr 7.92e-06 | 2501.9s
+14:43:43 | INFO    | plantseg_xfer.train | iter 18100/20000 | loss 0.0728 | lr 7.74e-06 | 2521.6s
+14:43:49 | INFO    | plantseg_xfer.train | iter 18150/20000 | loss 0.0879 | lr 7.55e-06 | 2526.7s
+14:43:53 | INFO    | plantseg_xfer.train | iter 18200/20000 | loss 0.1216 | lr 7.37e-06 | 2531.5s
+14:43:58 | INFO    | plantseg_xfer.train | iter 18250/20000 | loss 0.1314 | lr 7.19e-06 | 2536.4s
+14:44:03 | INFO    | plantseg_xfer.train | iter 18300/20000 | loss 0.1666 | lr 7.00e-06 | 2541.3s
+14:44:08 | INFO    | plantseg_xfer.train | iter 18350/20000 | loss 0.1285 | lr 6.81e-06 | 2546.2s
+14:44:13 | INFO    | plantseg_xfer.train | iter 18400/20000 | loss 0.1370 | lr 6.63e-06 | 2551.0s
+14:44:18 | INFO    | plantseg_xfer.train | iter 18450/20000 | loss 0.1440 | lr 6.44e-06 | 2555.9s
+14:44:22 | INFO    | plantseg_xfer.train | iter 18500/20000 | loss 0.1277 | lr 6.25e-06 | 2559.9s
+14:44:26 | INFO    | plantseg_xfer.train | iter 18550/20000 | loss 0.1245 | lr 6.07e-06 | 2563.9s
+14:44:46 | INFO    | plantseg_xfer.train | iter 18600/20000 | loss 0.2060 | lr 5.88e-06 | 2584.2s
+14:44:51 | INFO    | plantseg_xfer.train | iter 18650/20000 | loss 0.3129 | lr 5.69e-06 | 2589.1s
+14:44:56 | INFO    | plantseg_xfer.train | iter 18700/20000 | loss 0.1741 | lr 5.50e-06 | 2594.0s
+14:45:01 | INFO    | plantseg_xfer.train | iter 18750/20000 | loss 0.2161 | lr 5.31e-06 | 2599.1s
+14:45:06 | INFO    | plantseg_xfer.train | iter 18800/20000 | loss 0.1377 | lr 5.12e-06 | 2604.0s
+14:45:11 | INFO    | plantseg_xfer.train | iter 18850/20000 | loss 0.1788 | lr 4.92e-06 | 2608.9s
+14:45:16 | INFO    | plantseg_xfer.train | iter 18900/20000 | loss 0.1621 | lr 4.73e-06 | 2613.7s
+14:45:21 | INFO    | plantseg_xfer.train | iter 18950/20000 | loss 0.1144 | lr 4.54e-06 | 2618.7s
+14:45:25 | INFO    | plantseg_xfer.train | iter 19000/20000 | loss 0.1029 | lr 4.34e-06 | 2622.7s
+14:45:38 | INFO    | plantseg_xfer.train | eval @19000 | foreground_dice 0.7664 | fg_dice 0.7664 | mIoU 0.4009 | MAE 0.0745
+14:45:42 | INFO    | plantseg_xfer.train | iter 19050/20000 | loss 0.1931 | lr 4.15e-06 | 2640.4s
+14:46:02 | INFO    | plantseg_xfer.train | iter 19100/20000 | loss 0.1472 | lr 3.95e-06 | 2659.9s
+14:46:07 | INFO    | plantseg_xfer.train | iter 19150/20000 | loss 0.2183 | lr 3.75e-06 | 2664.9s
+14:46:12 | INFO    | plantseg_xfer.train | iter 19200/20000 | loss 0.1183 | lr 3.55e-06 | 2669.9s
+14:46:17 | INFO    | plantseg_xfer.train | iter 19250/20000 | loss 0.1543 | lr 3.35e-06 | 2674.8s
+14:46:22 | INFO    | plantseg_xfer.train | iter 19300/20000 | loss 0.1495 | lr 3.15e-06 | 2679.8s
+14:46:26 | INFO    | plantseg_xfer.train | iter 19350/20000 | loss 0.1551 | lr 2.95e-06 | 2684.5s
+14:46:31 | INFO    | plantseg_xfer.train | iter 19400/20000 | loss 0.2351 | lr 2.74e-06 | 2689.4s
+14:46:36 | INFO    | plantseg_xfer.train | iter 19450/20000 | loss 0.1509 | lr 2.54e-06 | 2694.3s
+14:46:40 | INFO    | plantseg_xfer.train | iter 19500/20000 | loss 0.1868 | lr 2.33e-06 | 2698.4s
+14:46:44 | INFO    | plantseg_xfer.train | iter 19550/20000 | loss 0.1646 | lr 2.12e-06 | 2702.4s
+14:47:04 | INFO    | plantseg_xfer.train | iter 19600/20000 | loss 0.0933 | lr 1.90e-06 | 2722.3s
+14:47:09 | INFO    | plantseg_xfer.train | iter 19650/20000 | loss 0.2029 | lr 1.69e-06 | 2727.1s
+14:47:14 | INFO    | plantseg_xfer.train | iter 19700/20000 | loss 0.1089 | lr 1.47e-06 | 2732.2s
+14:47:19 | INFO    | plantseg_xfer.train | iter 19750/20000 | loss 0.1385 | lr 1.25e-06 | 2737.1s
+14:47:24 | INFO    | plantseg_xfer.train | iter 19800/20000 | loss 0.2744 | lr 1.02e-06 | 2742.0s
+14:47:29 | INFO    | plantseg_xfer.train | iter 19850/20000 | loss 0.1188 | lr 7.87e-07 | 2747.0s
+14:47:34 | INFO    | plantseg_xfer.train | iter 19900/20000 | loss 0.1209 | lr 5.47e-07 | 2752.0s
+14:47:39 | INFO    | plantseg_xfer.train | iter 19950/20000 | loss 0.1343 | lr 2.93e-07 | 2757.0s
+14:47:43 | INFO    | plantseg_xfer.train | iter 20000/20000 | loss 0.1385 | lr 0.00e+00 | 2761.1s
+14:47:57 | INFO    | plantseg_xfer.train | eval @20000 | foreground_dice 0.7678 | fg_dice 0.7678 | mIoU 0.4029 | MAE 0.0737
+14:48:24 | INFO    | plantseg_xfer.train | done E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0 | best foreground_dice 0.7678 @20000 | 2802.3s
+{
+  "run_id": "E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0",
+  "device": "cuda",
+  "amp": true,
+  "best": {
+    "iteration": 20000,
+    "score": 0.7678114081134915,
+    "selection_metric": "foreground_dice"
+  },
+  "seconds": 2802.2
+}
+E8_dlv3r50_ldo-Corn_corn_northern_leaf_blight_A2_T1_s0  [leave_disease_out/Corn::corn northern leaf blight] test
+   n_images         92
+   foreground_dice  0.6499
+   foreground_iou   0.4813
+   miou             0.4532
+   mdice            0.4755
+   macc             0.4678
+   aacc             0.834
+   mae              0.0545
+   r2               0.2388
+   bias             0.0287
+
+   per-class (31 present, worst IoU first)
+   disease                          n_train n_eval     IoU    Dice  recall
+   apple mosaic virus                    52      0   0.000   0.000     nan
+   apple rust                            64      0   0.000   0.000     nan
+   apple scab                           113      0   0.000   0.000     nan
+   banana black leaf streak              77      0   0.000   0.000     nan
+   banana bunchy top                     54      0   0.000   0.000     nan
+   bell pepper blossom end rot           53      0   0.000   0.000     nan
+   cabbage black rot                     59      0   0.000   0.000     nan
+   citrus canker                        224      0   0.000   0.000     nan
+   citrus greening disease               66      0   0.000   0.000     nan
+   corn gray leaf spot                   49      0   0.000   0.000     nan
+   corn northern leaf blight              0     92   0.000   0.000   0.000
+   corn rust                             84      0   0.000   0.000     nan
+   ... (19 more)
+
+   per-crop severity
+   crop                    n      MAE   MAE/GT     bias
+   Corn                   92    0.055     0.50   +0.029

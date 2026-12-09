@@ -1,6 +1,6 @@
 .PHONY: help venv test manifest duplicates splits preregister verify \
         configs plan report measure eval eval-run freeze torch-cuda \
-        cloud-bootstrap cloud-run pack-data clean
+        cloud-bootstrap cloud-run pack-data thesis clean
 
 PY := uv run python
 TIER ?= core
@@ -28,6 +28,8 @@ help:
 	@echo "  make pack-data      tar the dataset for upload"
 	@echo "  make cloud-bootstrap"
 	@echo "  make cloud-run TIER=core|recommended|full"
+	@echo "writing"
+	@echo "  make thesis         build both thesis docx profiles (full + supervisor)"
 
 venv:
 	uv venv --python 3.11 .venv
@@ -83,6 +85,10 @@ cloud-bootstrap:
 
 cloud-run:
 	bash scripts/cloud/run_matrix.sh $(TIER)
+
+thesis:
+	uv run --with python-docx python scripts/15_build_thesis_docx.py --profile full
+	uv run --with python-docx python scripts/15_build_thesis_docx.py --profile supervisor
 
 clean:
 	rm -rf .pytest_cache

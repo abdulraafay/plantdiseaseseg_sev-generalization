@@ -1,0 +1,5 @@
+condition,n_images,n_folds,ci_unit,ccc,ccc_lo,ccc_hi,precision,bias_coef,scale_shift,location_shift
+in-domain (DeepLabV3+/R50),1153,1,images,0.831,0.7956,0.8623,0.8374,0.9923,0.9666,-0.12
+"crop shift (E5, DeepLabV3+/R50)",5552,14,folds,0.6169,0.4769,0.7232,0.6257,0.9859,1.0329,0.1658
+"crop shift (E6, ConvNeXt-B)",3960,9,folds,0.6866,0.5264,0.8037,0.7036,0.9758,1.1227,0.1905
+"disease shift (E8, 56 clean)",5675,56,folds,0.6765,0.5515,0.7665,0.6839,0.9892,1.0396,0.1428

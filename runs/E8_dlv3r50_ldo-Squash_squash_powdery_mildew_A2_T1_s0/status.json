@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Squash_squash_powdery_mildew_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.767501585346215,
+  "best_iteration": 19000,
+  "device": "cuda",
+  "seconds": 2800.3,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 620,
+    "foreground_dice": 0.7667438601011932,
+    "miou": 0.4186361043733572,
+    "macc": 0.6047009925873527,
+    "mae": 0.06903751742455268,
+    "r2": 0.6402737207781629
+  }
+}

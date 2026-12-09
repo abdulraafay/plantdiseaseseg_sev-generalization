@@ -1,10 +1,19 @@
 {
   "run_id": "E8_dlv3r50_ldo-Citrus_citrus_greening_disease_A2_T1_s0",
-  "state": "running",
-  "iteration": 2000,
+  "state": "done",
+  "iteration": 20000,
   "max_iters": 20000,
-  "best_score": 0.6084710427546863,
-  "best_iteration": 2000,
+  "best_score": 0.7715602254515328,
+  "best_iteration": 20000,
   "device": "cuda",
-  "seconds": 266.5
+  "seconds": 1707.0,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 623,
+    "foreground_dice": 0.7715602254515328,
+    "miou": 0.4284527651167646,
+    "macc": 0.6109170986850223,
+    "mae": 0.07009416828186134,
+    "r2": 0.6512403675598772
+  }
 }

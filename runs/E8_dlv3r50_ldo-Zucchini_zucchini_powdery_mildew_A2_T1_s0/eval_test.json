@@ -1,0 +1,1890 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Zucchini_zucchini_powdery_mildew_A2_T1_s0",
+  "split": {
+    "name": "leave_disease_out",
+    "fold": "Zucchini::zucchini powdery mildew"
+  },
+  "which": "test",
+  "model": {
+    "arch": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "checkpoint": "ckpt_best.pt",
+  "checkpoint_iteration": 19000,
+  "device": "cuda",
+  "metrics": {
+    "n_images": 124,
+    "num_classes": 59,
+    "miou": 0.322052094666466,
+    "mdice": 0.3917660410525848,
+    "macc": 0.33629340252722795,
+    "aacc": 0.43083861566359,
+    "n_classes_present": 2,
+    "foreground_iou": 0.5817403721015608,
+    "foreground_dice": 0.7355699865315295,
+    "foreground_precision": 0.6122091041982373,
+    "foreground_recall": 0.9211911231089402,
+    "mae": 0.21700059213945944,
+    "r2": -0.33999309428273605,
+    "bias": 0.18140460598853328,
+    "per_class": {
+      "iou": [
+        0.644104189332932,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dice": [
+        0.7835320821051696,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        NaN,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "recall": [
+        0.6725868050544559,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        NaN,
+        0.0,
+        NaN
+      ],
+      "pixels": [
+        20822261,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11683595,
+        0
+      ]
+    },
+    "per_group": {
+      "crop": [
+        {
+          "name": "Zucchini",
+          "n": 124,
+          "mae": 0.217001,
+          "mae_norm": 0.603735,
+          "mean_gt": 0.35943,
+          "mean_pred": 0.540835,
+          "bias": 0.181405
+        }
+      ],
+      "disease": [
+        {
+          "name": "zucchini powdery mildew",
+          "n": 124,
+          "mae": 0.217001,
+          "mae_norm": 0.603735,
+          "mean_gt": 0.35943,
+          "mean_pred": 0.540835,
+          "bias": 0.181405
+        }
+      ]
+    },
+    "foreground_dice_ci": {
+      "mean": 0.7350969118878615,
+      "lo": 0.6918534870859491,
+      "hi": 0.7729006926890817,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "miou_ci": {
+      "mean": 0.32180152198438894,
+      "lo": 0.3020174406941976,
+      "hi": 0.3418202886221109,
+      "n_boot": 1000,
+      "alpha": 0.05
+    },
+    "mae_ci": {
+      "mean": 0.21721892842938825,
+      "lo": 0.1868054343808082,
+      "hi": 0.24920635607934766,
+      "n_boot": 1000,
+      "alpha": 0.05
+    }
+  },
+  "per_class": [
+    {
+      "index": 0,
+      "class_id": 1,
+      "plant": "Apple",
+      "disease": "apple black rot",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 1,
+      "class_id": 2,
+      "plant": "Apple",
+      "disease": "apple mosaic virus",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 2,
+      "class_id": 3,
+      "plant": "Apple",
+      "disease": "apple rust",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 3,
+      "class_id": 4,
+      "plant": "Apple",
+      "disease": "apple scab",
+      "n_train": 113,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 5,
+      "class_id": 5,
+      "plant": "Banana",
+      "disease": "banana black leaf streak",
+      "n_train": 77,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 6,
+      "class_id": 6,
+      "plant": "Banana",
+      "disease": "banana bunchy top",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 13,
+      "class_id": 7,
+      "plant": "Bean",
+      "disease": "bean rust",
+      "n_train": 52,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 15,
+      "class_id": 8,
+      "plant": "Bell pepper",
+      "disease": "bell pepper blossom end rot",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 27,
+      "class_id": 9,
+      "plant": "Cabbage",
+      "disease": "cabbage black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 36,
+      "class_id": 10,
+      "plant": "Cherry",
+      "disease": "cherry leaf spot",
+      "n_train": 46,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 38,
+      "class_id": 11,
+      "plant": "Citrus",
+      "disease": "citrus canker",
+      "n_train": 224,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 39,
+      "class_id": 12,
+      "plant": "Citrus",
+      "disease": "citrus greening disease",
+      "n_train": 66,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 40,
+      "class_id": 13,
+      "plant": "Coffee",
+      "disease": "coffee berry blotch",
+      "n_train": 45,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 43,
+      "class_id": 14,
+      "plant": "Coffee",
+      "disease": "coffee leaf rust",
+      "n_train": 75,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 44,
+      "class_id": 15,
+      "plant": "Corn",
+      "disease": "corn gray leaf spot",
+      "n_train": 49,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 45,
+      "class_id": 16,
+      "plant": "Corn",
+      "disease": "corn northern leaf blight",
+      "n_train": 65,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 46,
+      "class_id": 17,
+      "plant": "Corn",
+      "disease": "corn rust",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 47,
+      "class_id": 18,
+      "plant": "Corn",
+      "disease": "corn smut",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 48,
+      "class_id": 19,
+      "plant": "Cucumber",
+      "disease": "cucumber angular leaf spot",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 49,
+      "class_id": 20,
+      "plant": "Cucumber",
+      "disease": "cucumber bacterial wilt",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 50,
+      "class_id": 21,
+      "plant": "Cucumber",
+      "disease": "cucumber powdery mildew",
+      "n_train": 104,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 54,
+      "class_id": 22,
+      "plant": "Garlic",
+      "disease": "garlic leaf blight",
+      "n_train": 57,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 55,
+      "class_id": 23,
+      "plant": "Garlic",
+      "disease": "garlic rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 57,
+      "class_id": 24,
+      "plant": "Ginger",
+      "disease": "ginger sheath blight",
+      "n_train": 34,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 58,
+      "class_id": 25,
+      "plant": "Grape",
+      "disease": "grape black rot",
+      "n_train": 59,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 59,
+      "class_id": 26,
+      "plant": "Grape",
+      "disease": "grape downy mildew",
+      "n_train": 147,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 60,
+      "class_id": 27,
+      "plant": "Grape",
+      "disease": "grape leaf spot",
+      "n_train": 47,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 62,
+      "class_id": 28,
+      "plant": "Lettuce",
+      "disease": "lettuce downy mildew",
+      "n_train": 35,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 64,
+      "class_id": 29,
+      "plant": "Maple",
+      "disease": "maple tar spot",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 66,
+      "class_id": 30,
+      "plant": "Peach",
+      "disease": "peach brown rot",
+      "n_train": 63,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 67,
+      "class_id": 31,
+      "plant": "Peach",
+      "disease": "peach leaf curl",
+      "n_train": 79,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 69,
+      "class_id": 32,
+      "plant": "Peach",
+      "disease": "peach scab",
+      "n_train": 37,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 75,
+      "class_id": 33,
+      "plant": "Potato",
+      "disease": "potato early blight",
+      "n_train": 44,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 76,
+      "class_id": 34,
+      "plant": "Potato",
+      "disease": "potato late blight",
+      "n_train": 51,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 81,
+      "class_id": 35,
+      "plant": "Rice",
+      "disease": "rice blast",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 83,
+      "class_id": 36,
+      "plant": "Soybean",
+      "disease": "soybean bacterial blight",
+      "n_train": 41,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 85,
+      "class_id": 37,
+      "plant": "Soybean",
+      "disease": "soybean downy mildew",
+      "n_train": 54,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 86,
+      "class_id": 38,
+      "plant": "Soybean",
+      "disease": "soybean frog eye leaf spot",
+      "n_train": 102,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 87,
+      "class_id": 39,
+      "plant": "Soybean",
+      "disease": "soybean mosaic",
+      "n_train": 61,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 88,
+      "class_id": 40,
+      "plant": "Soybean",
+      "disease": "soybean rust",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 89,
+      "class_id": 41,
+      "plant": "Squash",
+      "disease": "squash powdery mildew",
+      "n_train": 89,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 96,
+      "class_id": 42,
+      "plant": "Tomato",
+      "disease": "tomato bacterial leaf spot",
+      "n_train": 64,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 97,
+      "class_id": 43,
+      "plant": "Tomato",
+      "disease": "tomato early blight",
+      "n_train": 97,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 98,
+      "class_id": 44,
+      "plant": "Tomato",
+      "disease": "tomato late blight",
+      "n_train": 84,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 99,
+      "class_id": 45,
+      "plant": "Tomato",
+      "disease": "tomato leaf mold",
+      "n_train": 71,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 101,
+      "class_id": 46,
+      "plant": "Tomato",
+      "disease": "tomato septoria leaf spot",
+      "n_train": 62,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 102,
+      "class_id": 47,
+      "plant": "Tomato",
+      "disease": "tomato yellow leaf curl virus",
+      "n_train": 42,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 103,
+      "class_id": 48,
+      "plant": "Wheat",
+      "disease": "wheat bacterial leaf streak (black chaff)",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 104,
+      "class_id": 49,
+      "plant": "Wheat",
+      "disease": "wheat head scab",
+      "n_train": 149,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 105,
+      "class_id": 50,
+      "plant": "Wheat",
+      "disease": "wheat leaf rust",
+      "n_train": 53,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 106,
+      "class_id": 51,
+      "plant": "Wheat",
+      "disease": "wheat loose smut",
+      "n_train": 93,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 107,
+      "class_id": 52,
+      "plant": "Wheat",
+      "disease": "wheat powdery mildew",
+      "n_train": 117,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 108,
+      "class_id": 53,
+      "plant": "Wheat",
+      "disease": "wheat septoria blotch",
+      "n_train": 91,
+      "n_eval": 0,
+      "iou": NaN,
+      "dice": NaN,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 109,
+      "class_id": 54,
+      "plant": "Wheat",
+      "disease": "wheat stem rust",
+      "n_train": 55,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 110,
+      "class_id": 55,
+      "plant": "Wheat",
+      "disease": "wheat stripe rust",
+      "n_train": 153,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 111,
+      "class_id": 56,
+      "plant": "Zucchini",
+      "disease": "zucchini bacterial wilt",
+      "n_train": 36,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    },
+    {
+      "index": 113,
+      "class_id": 57,
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "n_train": 0,
+      "n_eval": 124,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": 0.0,
+      "pixels": 11683595
+    },
+    {
+      "index": 114,
+      "class_id": 58,
+      "plant": "Zucchini",
+      "disease": "zucchini yellow mosaic virus",
+      "n_train": 39,
+      "n_eval": 0,
+      "iou": 0.0,
+      "dice": 0.0,
+      "recall": NaN,
+      "pixels": 0
+    }
+  ],
+  "per_image": [
+    {
+      "name": "zucchini_powdery_mildew_Bing_0002.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.380486,
+      "pred_sev": 0.608036
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0004.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.670326,
+      "pred_sev": 0.976868
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0009.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.192329,
+      "pred_sev": 0.410931
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0010.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.053165,
+      "pred_sev": 0.948673
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0020.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.263565,
+      "pred_sev": 0.284828
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0046.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.077732,
+      "pred_sev": 0.333549
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0052.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.905937,
+      "pred_sev": 0.291882
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0054.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.753124,
+      "pred_sev": 0.850307
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0109.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.037464,
+      "pred_sev": 0.431843
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0155.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.273029,
+      "pred_sev": 0.317051
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0170.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.294609,
+      "pred_sev": 0.218353
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0194.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.100826,
+      "pred_sev": 0.51926
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0218.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.178307,
+      "pred_sev": 0.261471
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0233.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.487312,
+      "pred_sev": 0.81448
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0239.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.439678,
+      "pred_sev": 0.495579
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0248.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.315105,
+      "pred_sev": 0.008987
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0336.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.91872,
+      "pred_sev": 0.978855
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0045.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.202747,
+      "pred_sev": 0.096733
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0118.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.197071,
+      "pred_sev": 0.748589
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0157.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.543823,
+      "pred_sev": 0.656036
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0186.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.415783,
+      "pred_sev": 0.513077
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0282.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.340675,
+      "pred_sev": 0.580734
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0314.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.382572,
+      "pred_sev": 0.614128
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0327.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.229305,
+      "pred_sev": 0.55257
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0389.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.025551,
+      "pred_sev": 0.576485
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0000.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.479385,
+      "pred_sev": 0.694363
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0006.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.287224,
+      "pred_sev": 0.500271
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0007.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.201946,
+      "pred_sev": 0.38324
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0008.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.013592,
+      "pred_sev": 0.329269
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0011.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.114361,
+      "pred_sev": 0.164463
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0013.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.132442,
+      "pred_sev": 0.261795
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0016.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.014763,
+      "pred_sev": 0.543579
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0028.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.596397,
+      "pred_sev": 0.788498
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0031.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.733562,
+      "pred_sev": 0.788872
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0036.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.457821,
+      "pred_sev": 0.51931
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0037.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.345081,
+      "pred_sev": 0.609783
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0043.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.480225,
+      "pred_sev": 0.904881
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0045.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.380356,
+      "pred_sev": 0.103424
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0053.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.227638,
+      "pred_sev": 0.288933
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0058.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.393909,
+      "pred_sev": 0.318668
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0062.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.012222,
+      "pred_sev": 0.019035
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0073.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.569801,
+      "pred_sev": 0.677879
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0075.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.821293,
+      "pred_sev": 0.861706
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0079.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.040092,
+      "pred_sev": 0.312233
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0081.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.591286,
+      "pred_sev": 0.854012
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0083.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.012222,
+      "pred_sev": 0.024231
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0084.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.096024,
+      "pred_sev": 0.452599
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0086.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.490067,
+      "pred_sev": 0.752895
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0087.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.301952,
+      "pred_sev": 0.310574
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0095.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.283733,
+      "pred_sev": 0.802078
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0096.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.227638,
+      "pred_sev": 0.290405
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0097.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.919533,
+      "pred_sev": 0.202065
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0112.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.327091,
+      "pred_sev": 0.472919
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0113.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.263401,
+      "pred_sev": 0.418362
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0122.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.536137,
+      "pred_sev": 0.857338
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0140.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.037552,
+      "pred_sev": 0.546585
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0143.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.327091,
+      "pred_sev": 0.591331
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0148.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.354431,
+      "pred_sev": 0.600929
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0169.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.39687,
+      "pred_sev": 0.466972
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0171.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.841263,
+      "pred_sev": 0.876225
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0173.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.049454,
+      "pred_sev": 0.296688
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0175.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.477371,
+      "pred_sev": 0.750942
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0176.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.560844,
+      "pred_sev": 0.653522
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0177.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.252357,
+      "pred_sev": 0.530087
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0179.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.047001,
+      "pred_sev": 0.316387
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0180.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.307774,
+      "pred_sev": 0.470558
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0188.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.454098,
+      "pred_sev": 0.530956
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0189.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.393871,
+      "pred_sev": 0.508778
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0192.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.042057,
+      "pred_sev": 0.065861
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0193.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.413609,
+      "pred_sev": 0.678017
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0202.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.52467,
+      "pred_sev": 0.859581
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0219.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.009628,
+      "pred_sev": 0.538036
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0230.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.903587,
+      "pred_sev": 0.970242
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0232.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.543888,
+      "pred_sev": 0.714218
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0247.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.30447,
+      "pred_sev": 0.397587
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0254.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.230358,
+      "pred_sev": 0.518112
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0259.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.312073,
+      "pred_sev": 0.408337
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0265.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.467598,
+      "pred_sev": 0.672504
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0281.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.379681,
+      "pred_sev": 0.561577
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0282.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.920837,
+      "pred_sev": 0.977707
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0283.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.61034,
+      "pred_sev": 0.791908
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0292.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.692379,
+      "pred_sev": 0.826439
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0297.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.652668,
+      "pred_sev": 0.617863
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0298.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.728714,
+      "pred_sev": 0.851994
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0299.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.400578,
+      "pred_sev": 0.635483
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0309.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.115246,
+      "pred_sev": 0.123215
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0329.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.439754,
+      "pred_sev": 0.756783
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0343.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.571892,
+      "pred_sev": 0.678288
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0355.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.411282,
+      "pred_sev": 0.516129
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0357.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.900887,
+      "pred_sev": 0.978855
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0019.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.4986,
+      "pred_sev": 0.734135
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0066.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.272835,
+      "pred_sev": 0.32806
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0090.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.405964,
+      "pred_sev": 0.563034
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0128.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.367863,
+      "pred_sev": 0.47126
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0178.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.002823,
+      "pred_sev": 0.254715
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0202.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.015388,
+      "pred_sev": 0.400303
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0205.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.379436,
+      "pred_sev": 0.513424
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0208.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.216282,
+      "pred_sev": 0.34343
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0212.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.0793,
+      "pred_sev": 0.386677
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0234.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.162643,
+      "pred_sev": 0.679855
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0276.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.484562,
+      "pred_sev": 0.710957
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0300.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.36071,
+      "pred_sev": 0.360649
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0351.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.182053,
+      "pred_sev": 0.270939
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0355.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.250683,
+      "pred_sev": 0.387863
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0358.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.346817,
+      "pred_sev": 0.592464
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0367.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.273884,
+      "pred_sev": 0.342159
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0387.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.048656,
+      "pred_sev": 0.717899
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0390.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.422459,
+      "pred_sev": 0.552368
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0393.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.214127,
+      "pred_sev": 0.441513
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0001.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.117081,
+      "pred_sev": 0.92712
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0015.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.451698,
+      "pred_sev": 0.56744
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0019.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.108459,
+      "pred_sev": 0.225742
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0074.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.278557,
+      "pred_sev": 0.511047
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0183.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.037724,
+      "pred_sev": 0.316471
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0203.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.827274,
+      "pred_sev": 0.864014
+    },
+    {
+      "name": "zucchini_powdery_mildew_Bing_0330.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.370438,
+      "pred_sev": 0.838818
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0069.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.477352,
+      "pred_sev": 0.956524
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0080.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.14465,
+      "pred_sev": 0.268021
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0086.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.395958,
+      "pred_sev": 0.594971
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0096.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.516815,
+      "pred_sev": 0.64967
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0123.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.139854,
+      "pred_sev": 0.308311
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0192.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.191635,
+      "pred_sev": 0.439125
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0283.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.629349,
+      "pred_sev": 0.81176
+    },
+    {
+      "name": "zucchini_powdery_mildew_Google_0310.jpg",
+      "plant": "Zucchini",
+      "disease": "zucchini powdery mildew",
+      "gt_sev": 0.790836,
+      "pred_sev": 0.857132
+    }
+  ]
+}

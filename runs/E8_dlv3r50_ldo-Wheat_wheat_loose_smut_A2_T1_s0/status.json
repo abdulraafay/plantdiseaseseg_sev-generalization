@@ -1,0 +1,19 @@
+{
+  "run_id": "E8_dlv3r50_ldo-Wheat_wheat_loose_smut_A2_T1_s0",
+  "state": "done",
+  "iteration": 20000,
+  "max_iters": 20000,
+  "best_score": 0.7611534961567713,
+  "best_iteration": 18000,
+  "device": "cuda",
+  "seconds": 2782.1,
+  "selection_metric": "foreground_dice",
+  "final_val": {
+    "n_images": 619,
+    "foreground_dice": 0.7582469393315491,
+    "miou": 0.410048222704588,
+    "macc": 0.5811344381642268,
+    "mae": 0.0764920384125101,
+    "r2": 0.5797183167178506
+  }
+}

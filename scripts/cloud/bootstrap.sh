@@ -46,7 +46,15 @@ echo "uv $(uv --version)"
 # symlink it into the repo so `uv run` still finds it. Defaults to the normal
 # in-repo .venv, so a plain local install is unaffected.
 VENV_DIR="${VENV_DIR:-$REPO_ROOT/.venv}"
-uv venv --python 3.11 "$VENV_DIR"
+# `uv venv` errors when the target already exists (uv >= 0.13; older versions
+# were a no-op), which breaks the idempotency the docs promise -- a second
+# bootstrap, or a pre-created venv, would abort here. Reuse what exists; the
+# install below reconciles the packages.
+if [[ -d "$VENV_DIR" ]]; then
+  echo "venv exists: $VENV_DIR (reusing)"
+else
+  uv venv --python 3.11 "$VENV_DIR"
+fi
 if [[ "$VENV_DIR" != "$REPO_ROOT/.venv" ]]; then
   rm -rf "$REPO_ROOT/.venv"
   ln -sfn "$VENV_DIR" "$REPO_ROOT/.venv"

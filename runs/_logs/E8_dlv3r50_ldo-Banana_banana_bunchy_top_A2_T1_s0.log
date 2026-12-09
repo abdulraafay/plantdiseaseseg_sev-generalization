@@ -1,0 +1,88 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+08:38:07 | INFO    | plantseg_xfer.train | run E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0 | device=cuda amp=True | train=4029 val=625 | classes=59
+08:38:08 | INFO    | plantseg_xfer.train | resumed E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0 at iteration 18000 (best 0.7665 @18000, 18 eval records)
+08:38:24 | INFO    | plantseg_xfer.train | iter 18050/20000 | loss 0.1317 | lr 7.92e-06 | 16.1s
+08:38:29 | INFO    | plantseg_xfer.train | iter 18100/20000 | loss 0.1818 | lr 7.74e-06 | 21.8s
+08:38:35 | INFO    | plantseg_xfer.train | iter 18150/20000 | loss 0.1569 | lr 7.55e-06 | 27.7s
+08:38:41 | INFO    | plantseg_xfer.train | iter 18200/20000 | loss 0.1396 | lr 7.37e-06 | 33.5s
+08:38:47 | INFO    | plantseg_xfer.train | iter 18250/20000 | loss 0.1128 | lr 7.19e-06 | 39.2s
+08:38:52 | INFO    | plantseg_xfer.train | iter 18300/20000 | loss 0.1588 | lr 7.00e-06 | 45.1s
+08:38:58 | INFO    | plantseg_xfer.train | iter 18350/20000 | loss 0.1550 | lr 6.81e-06 | 50.9s
+08:39:04 | INFO    | plantseg_xfer.train | iter 18400/20000 | loss 0.1522 | lr 6.63e-06 | 56.7s
+08:39:10 | INFO    | plantseg_xfer.train | iter 18450/20000 | loss 0.1070 | lr 6.44e-06 | 62.5s
+08:39:15 | INFO    | plantseg_xfer.train | iter 18500/20000 | loss 0.1012 | lr 6.25e-06 | 67.3s
+08:39:26 | INFO    | plantseg_xfer.train | iter 18550/20000 | loss 0.1413 | lr 6.07e-06 | 78.9s
+08:39:32 | INFO    | plantseg_xfer.train | iter 18600/20000 | loss 0.1361 | lr 5.88e-06 | 84.7s
+08:39:38 | INFO    | plantseg_xfer.train | iter 18650/20000 | loss 0.1653 | lr 5.69e-06 | 90.6s
+08:39:44 | INFO    | plantseg_xfer.train | iter 18700/20000 | loss 0.1999 | lr 5.50e-06 | 96.6s
+08:39:50 | INFO    | plantseg_xfer.train | iter 18750/20000 | loss 0.2363 | lr 5.31e-06 | 102.4s
+08:39:56 | INFO    | plantseg_xfer.train | iter 18800/20000 | loss 0.1358 | lr 5.12e-06 | 108.3s
+08:40:01 | INFO    | plantseg_xfer.train | iter 18850/20000 | loss 0.1334 | lr 4.92e-06 | 114.0s
+08:40:07 | INFO    | plantseg_xfer.train | iter 18900/20000 | loss 0.1234 | lr 4.73e-06 | 119.6s
+08:40:13 | INFO    | plantseg_xfer.train | iter 18950/20000 | loss 0.1589 | lr 4.54e-06 | 125.4s
+08:40:18 | INFO    | plantseg_xfer.train | iter 19000/20000 | loss 0.1459 | lr 4.34e-06 | 130.1s
+08:40:28 | INFO    | plantseg_xfer.train | eval @19000 | foreground_dice 0.7740 | fg_dice 0.7740 | mIoU 0.4214 | MAE 0.0708
+08:40:40 | INFO    | plantseg_xfer.train | iter 19050/20000 | loss 0.1686 | lr 4.15e-06 | 152.8s
+08:40:46 | INFO    | plantseg_xfer.train | iter 19100/20000 | loss 0.2218 | lr 3.95e-06 | 158.7s
+08:40:52 | INFO    | plantseg_xfer.train | iter 19150/20000 | loss 0.1634 | lr 3.75e-06 | 164.7s
+08:40:58 | INFO    | plantseg_xfer.train | iter 19200/20000 | loss 0.1214 | lr 3.55e-06 | 170.7s
+08:41:04 | INFO    | plantseg_xfer.train | iter 19250/20000 | loss 0.1141 | lr 3.35e-06 | 176.7s
+08:41:10 | INFO    | plantseg_xfer.train | iter 19300/20000 | loss 0.1040 | lr 3.15e-06 | 182.7s
+08:41:16 | INFO    | plantseg_xfer.train | iter 19350/20000 | loss 0.1317 | lr 2.95e-06 | 188.6s
+08:41:22 | INFO    | plantseg_xfer.train | iter 19400/20000 | loss 0.1195 | lr 2.74e-06 | 194.5s
+08:41:28 | INFO    | plantseg_xfer.train | iter 19450/20000 | loss 0.1341 | lr 2.54e-06 | 200.5s
+08:41:33 | INFO    | plantseg_xfer.train | iter 19500/20000 | loss 0.0753 | lr 2.33e-06 | 205.3s
+08:41:45 | INFO    | plantseg_xfer.train | iter 19550/20000 | loss 0.1444 | lr 2.12e-06 | 217.7s
+08:41:51 | INFO    | plantseg_xfer.train | iter 19600/20000 | loss 0.0794 | lr 1.90e-06 | 223.6s
+08:41:57 | INFO    | plantseg_xfer.train | iter 19650/20000 | loss 0.1145 | lr 1.69e-06 | 229.4s
+08:42:03 | INFO    | plantseg_xfer.train | iter 19700/20000 | loss 0.1835 | lr 1.47e-06 | 235.2s
+08:42:08 | INFO    | plantseg_xfer.train | iter 19750/20000 | loss 0.1483 | lr 1.25e-06 | 241.1s
+08:42:14 | INFO    | plantseg_xfer.train | iter 19800/20000 | loss 0.0689 | lr 1.02e-06 | 246.8s
+08:42:20 | INFO    | plantseg_xfer.train | iter 19850/20000 | loss 0.1742 | lr 7.87e-07 | 252.9s
+08:42:26 | INFO    | plantseg_xfer.train | iter 19900/20000 | loss 0.0787 | lr 5.47e-07 | 258.8s
+08:42:32 | INFO    | plantseg_xfer.train | iter 19950/20000 | loss 0.1959 | lr 2.93e-07 | 264.6s
+08:42:37 | INFO    | plantseg_xfer.train | iter 20000/20000 | loss 0.0726 | lr 0.00e+00 | 269.5s
+08:42:47 | INFO    | plantseg_xfer.train | eval @20000 | foreground_dice 0.7714 | fg_dice 0.7714 | mIoU 0.4147 | MAE 0.0725
+08:43:13 | INFO    | plantseg_xfer.train | done E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0 | best foreground_dice 0.7740 @19000 | 305.2s
+{
+  "run_id": "E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0",
+  "device": "cuda",
+  "amp": true,
+  "best": {
+    "iteration": 19000,
+    "score": 0.7739615920074759,
+    "selection_metric": "foreground_dice"
+  },
+  "seconds": 305.2
+}
+E8_dlv3r50_ldo-Banana_banana_bunchy_top_A2_T1_s0  [leave_disease_out/Banana::banana bunchy top] test
+   n_images         73
+   foreground_dice  0.1679
+   foreground_iou   0.0916
+   miou             0.4319
+   mdice            0.4635
+   macc             0.4797
+   aacc             0.8522
+   mae              0.0816
+   r2               -0.9993
+   bias             -0.0621
+
+   per-class (45 present, worst IoU first)
+   disease                          n_train n_eval     IoU    Dice  recall
+   apple black rot                       42      0   0.000   0.000     nan
+   apple mosaic virus                    52      0   0.000   0.000     nan
+   apple scab                           113      0   0.000   0.000     nan
+   banana black leaf streak              77      0   0.000   0.000     nan
+   banana bunchy top                      0     73   0.000   0.000   0.000
+   bean rust                             52      0   0.000   0.000     nan
+   bell pepper blossom end rot           53      0   0.000   0.000     nan
+   cabbage black rot                     59      0   0.000   0.000     nan
+   cherry leaf spot                      46      0   0.000   0.000     nan
+   citrus canker                        224      0   0.000   0.000     nan
+   citrus greening disease               66      0   0.000   0.000     nan
+   coffee berry blotch                   45      0   0.000   0.000     nan
+   ... (33 more)
+
+   per-crop severity
+   crop                    n      MAE   MAE/GT     bias
+   Banana                 73    0.082     0.73   -0.062
