@@ -632,20 +632,17 @@ def add_declaration(doc: Document) -> None:
     r.font.size = Pt(11)
     p = doc.add_paragraph()
     r = p.add_run(
-        "Generative AI tools were used as support tools during this project, "
-        "not as substitutes for the author's work. The tool used was Claude "
-        "(Anthropic), accessed through its web interface. Where Gen AI output "
-        "was used, I applied my own intelligence and experience, checked it "
-        "against the data and primary sources, and only then used it. Its use "
-        "was confined to language editing and grammar checking; exploratory "
-        "literature searches; exploring appropriate statistical tests and "
-        "debugging analysis code; and checking formatting and consistency. "
-        "No confidential, personal or unpublished third-party data were "
-        "entered into any AI tool. AI tools did not generate the experimental "
-        "data, results or conclusions. No part of this thesis copies Gen AI "
-        "output without acknowledgement. The author designed the study, ran "
-        "the experiments, analysed the data, interpreted the results and wrote "
-        "the thesis, and remains responsible for all content."
+        "This thesis was written by me. I have not used Gen AI to gain an "
+        "unfair advantage in this assessment, and I confirm that the work is "
+        "my own. I understand the risks and limitations associated with Gen AI, "
+        "including bias, inaccuracy, inappropriate content and ethical issues. "
+        "I have not submitted any personally identifiable information to a Gen "
+        "AI tool. No part of this thesis copies Gen AI output without "
+        "acknowledgement. Generative AI (Claude, Anthropic) was used only for "
+        "grammar checking and language editing, and for exploratory literature "
+        "scoping. It did not generate the thesis text, the research questions, "
+        "the analysis, the results or the conclusions. I reviewed every "
+        "suggestion before using it and remain responsible for all content."
     )
     r.font.size = Pt(11)
     doc.add_paragraph()

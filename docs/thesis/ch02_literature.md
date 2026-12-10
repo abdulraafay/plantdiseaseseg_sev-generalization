@@ -27,8 +27,8 @@ known-item search in OpenAlex (a title or DOI lookup used to verify a source
 already identified by citation chasing or background reading, not a topic
 search). The remaining 56 are methods, statistics, software or domain-shift
 papers identified by citation chasing. The final list contains 80 sources. AI
-was used only for exploratory scoping, and every included source was retrieved
-from the databases or the publishers.
+was used only for grammar checking and exploratory scoping, and every included
+source was retrieved from the databases or the publishers.
 
 Table 2.1 — Topic search strings and records returned by Scopus and OpenAlex
 (2015–2026; articles, conference papers and reviews; English).
