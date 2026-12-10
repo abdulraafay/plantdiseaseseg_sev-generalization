@@ -353,6 +353,8 @@ def main() -> int:
     decl = (ROOT / "scripts/15_build_thesis_docx.py").read_text(encoding="utf-8")
     want(decl, "10.5281/zenodo.25042368", "code DOI")
     want(decl, "Claude", "AI tool named")
+    want(decl, "intelligence and experience", "AI form alignment")
+    want(decl, "No part of this thesis copies", "AI acknowledgement")
     want(decl, "10 December 2026", "access date")
     appendix = (ROOT / "docs/thesis/appendix.md").read_text(encoding="utf-8")
     want(appendix, "10.5281/zenodo.25042368", "appendix code DOI")

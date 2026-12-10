@@ -634,18 +634,18 @@ def add_declaration(doc: Document) -> None:
     r = p.add_run(
         "Generative AI tools were used as support tools during this project, "
         "not as substitutes for the author's work. The tool used was Claude "
-        "(Anthropic), accessed through its web interface. Their use was confined to "
-        "language editing and grammar checking; exploratory literature "
-        "searches, with every cited claim checked against "
-        "the primary source; exploring appropriate statistical tests and "
+        "(Anthropic), accessed through its web interface. Where Gen AI output "
+        "was used, I applied my own intelligence and experience, checked it "
+        "against the data and primary sources, and only then used it. Its use "
+        "was confined to language editing and grammar checking; exploratory "
+        "literature searches; exploring appropriate statistical tests and "
         "debugging analysis code; and checking formatting and consistency. "
         "No confidential, personal or unpublished third-party data were "
         "entered into any AI tool. AI tools did not generate the experimental "
-        "data, results or conclusions. Where an AI tool suggested an analysis "
-        "or wording, the author reviewed it against the data and sources "
-        "before adoption. The author designed the study, ran the experiments, "
-        "analysed the data, interpreted the results and wrote the thesis, and "
-        "remains responsible for all content."
+        "data, results or conclusions. No part of this thesis copies Gen AI "
+        "output without acknowledgement. The author designed the study, ran "
+        "the experiments, analysed the data, interpreted the results and wrote "
+        "the thesis, and remains responsible for all content."
     )
     r.font.size = Pt(11)
     doc.add_paragraph()
