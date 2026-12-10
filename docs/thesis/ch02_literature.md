@@ -26,7 +26,9 @@ chasing, background reading and a targeted 2026 scan, and each was verified by a
 known-item search in OpenAlex (a title or DOI lookup used to verify a source
 already identified by citation chasing or background reading, not a topic
 search). The remaining 56 are methods, statistics, software or domain-shift
-papers identified by citation chasing. The final list contains 80 sources.
+papers identified by citation chasing. The final list contains 80 sources. AI
+was used only for exploratory scoping, and every included source was retrieved
+from the databases or the publishers.
 
 Table 2.1 — Topic search strings and records returned by Scopus and OpenAlex
 (2015–2026; articles, conference papers and reviews; English).
@@ -45,10 +47,16 @@ Table 2.2 — Search flow across Scopus and OpenAlex.
 | Records identified | 9,943 |
 | Duplicates removed | 4,055 |
 | Records screened (title/abstract) | 5,888 |
+| Full texts assessed | 80 |
 | Included from the topic search | 11 |
 | Verified by known-item search | 13 |
 | Citation-chased methods, statistics, software and domain-shift sources | 56 |
 | Total included in the review | 80 |
+
+Inclusion criteria: peer-reviewed journal articles, conference papers and reviews,
+2015–2026, English, reporting image-based plant-disease recognition, segmentation,
+severity estimation or cross-domain evaluation. Seminal methods, statistical
+sources and software papers were added by citation chasing.
 
 ## 2.2 Plant-disease recognition from images
 

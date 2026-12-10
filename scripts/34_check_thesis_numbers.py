@@ -327,7 +327,7 @@ def main() -> int:
         for needle, label in pairs:
             want(s, needle, label)
 
-    print("Corrections and reference versions in v53")
+    print("Corrections and reference versions in v54")
     ch1 = (ROOT / "docs/thesis/ch01_introduction.md").read_text(encoding="utf-8")
     ch2 = (ROOT / "docs/thesis/ch02_literature.md").read_text(encoding="utf-8")
     abstract = (ROOT / "docs/thesis/abstract.md").read_text(encoding="utf-8")
@@ -346,6 +346,16 @@ def main() -> int:
     want(ch2, "Included from the topic search", "ch02 topic included")
     want(ch2, "Verified by known-item search", "ch02 known-item")
     want(ch2, "Citation-chased methods", "ch02 citation chasing")
+    want(ch2, "Full texts assessed", "ch02 full texts")
+    want(ch2, "Inclusion criteria", "ch02 inclusion criteria")
+    want(ch2, "exploratory scoping", "ch02 AI scoping")
+
+    decl = (ROOT / "scripts/15_build_thesis_docx.py").read_text(encoding="utf-8")
+    want(decl, "10.5281/zenodo.25042368", "code DOI")
+    want(decl, "Claude", "AI tool named")
+    want(decl, "10 December 2026", "access date")
+    appendix = (ROOT / "docs/thesis/appendix.md").read_text(encoding="utf-8")
+    want(appendix, "10.5281/zenodo.25042368", "appendix code DOI")
     want(abstract, "did not help in this setup", "abstract augmentation caveat")
     want(abstract, "warn moderately", "abstract uncertainty caveat")
     want(ch4, "Spearman(entropy", "Table 5.12 header")

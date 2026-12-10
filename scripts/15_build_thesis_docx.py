@@ -618,10 +618,11 @@ def add_declaration(doc: Document) -> None:
         "the work of others, it is clearly attributed. The experimental code, "
         "configuration files and result records that support every number in "
         "this thesis are available at "
-        "https://github.com/abdulraafay/plantdiseaseseg_sev-generalization. "
+        "https://doi.org/10.5281/zenodo.25042368 (archived from "
+        "https://github.com/abdulraafay/plantdiseaseseg_sev-generalization). "
         "The PlantSeg v7 dataset is available at "
         "https://doi.org/10.5281/zenodo.17719108. "
-        "Both resources were accessed on 9 December 2026."
+        "Both resources were accessed on 10 December 2026."
     )
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     doc.add_paragraph()
@@ -632,7 +633,8 @@ def add_declaration(doc: Document) -> None:
     p = doc.add_paragraph()
     r = p.add_run(
         "Generative AI tools were used as support tools during this project, "
-        "not as substitutes for the author's work. Their use was confined to "
+        "not as substitutes for the author's work. The tool used was Claude "
+        "(Anthropic), accessed through its web interface. Their use was confined to "
         "language editing and grammar checking; exploratory literature "
         "searches, with every cited claim checked against "
         "the primary source; exploring appropriate statistical tests and "
